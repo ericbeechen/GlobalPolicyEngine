@@ -5,7 +5,7 @@ comes from the rows run here, and every sentence is a template filled from
 them. Numbers are from the build of 2026-09-29 (reports/robustness.md).
 
 **What is run.** Every row of ``robustness.choices`` (`strategy/robustness.py`,
-13 rows over 8 choices) is the headline book (`report/portfolio.py`
+18 rows over 8 choices) is the headline book (`report/portfolio.py`
 `headline`: the configured construction, shrunk, every sleeve, no drawdown
 control, at the chosen ELB treatment and the configured costs) on the row's
 signal, and each sleeve alone as `report/costs.py` runs it (`simulate`:
@@ -76,6 +76,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from policypath import regimes
+from policypath.backtest import metrics
 from policypath.report import costs as sleeves
 from policypath.report import portfolio as books
 from policypath.report.coverage import table
@@ -267,6 +268,19 @@ def cells(g, mask=None, own=False, net=True):
     return out
 
 
+def split(g):
+    """Every cell inside the book's ``robustness.split`` window (an ``evaluation.exclude`` name) and without it, over
+    the common samples, the positions not re-run: {name, first, last, inside, without}, the last two `cells`'
+    shape; None where the book names no window. Inside and without together are the common sample."""
+    name = g.book["robustness"].get("split")
+    if name is None:
+        return None
+    lo, hi = metrics.window(name, g.book)
+    inside = {n: pd.Series((m.index >= lo) & (m.index <= hi), index=m.index) for n, m in g.common.items()}
+    return {"name": name, "first": lo, "last": hi, "inside": cells(g, inside),
+            "without": cells(g, {n: ~m for n, m in inside.items()})}
+
+
 def _rate(i):
     """A sleeve's rate component of unit P&L by session (bp): what its IC is on."""
     return i.u.groupby("session")["rate"].sum(min_count=1).reindex(i.sleeve.sessions)
@@ -324,7 +338,8 @@ def summary(g, published=None):
     return {"periods": per, "net": cells(g), "gross": cells(g, net=False), "own": own,
             "own_gross": cells(g, own=True, net=False), "paired": paired, "paired_hac": hac, "ic": ics(g),
             "ic_offsets": ics(g, robustness.ic_offsets), "ic_persistence": ics(g, robustness.ic_persistence)[BASE],
-            "estimated": {"keys": keys, "start": start, "cells": est}, "sample": samples, "published": published}
+            "estimated": {"keys": keys, "start": start, "cells": est}, "sample": samples, "published": published,
+            "split": split(g)}
 
 
 def published_headline(root, book):
@@ -620,8 +635,9 @@ def _rstar_words(g, s):
         rows = [r for r, c in moving if c == ccy]
         m = {r.key: g.moves[r.key][ccy] for r in rows}
         out = _outright(g, ccy)
+        other = "other " if any(c == ccy for _, c in constant) else ""
         lines.append(
-            f"- **In {ccy}, the r\\* rows are not constant offsets of the chosen {choices_chosen(g, rows[0])}** "
+            f"- **In {ccy}, the {other}r\\* rows are not constant offsets of the chosen {choices_chosen(g, rows[0])}** "
             "(the offset's sd over the sample: " + _and(f"{m[r.key]['rstar_offset_sd']:.2f}pp at {r.label}" for r in rows)
             + "), so the z has a moving offset to absorb: corr(z) " + _and(f"{m[r.key]['corr_z']:.2f}" for r in rows)
             + ", sign changes " + _and(pct1(m[r.key]['sign_changes']) for r in rows)
@@ -665,7 +681,8 @@ def _traded_rstar_words(g, rows, ccy, out):
 
 def _vintage_words(g, rows, ccy):
     """For a row whose r* is a vintaged series: the share of the currency's outright's common sample on the stand-in
-    before the first vintage, or on a vintage that stood for more than a year (a gap in the source)."""
+    before the first vintage, or on a vintage that stood for more than a year (a gap in the source). For a schedule
+    of a central bank's estimates, which stand until the next by design: the share before its first."""
     out = _outright(g, ccy)
     if out is None:
         return ""
@@ -674,6 +691,13 @@ def _vintage_words(g, rows, ccy):
     parts = []
     for r in rows:
         spec = r.currencies[ccy]["rule"]["rstar"]
+        if "schedule" in spec:
+            first = pd.Timestamp(spec["schedule"][0]["from"])
+            n = int((days < first).sum())
+            if n:
+                parts.append(f"{r.label} reads {spec['before_first_label']} before {spec['label']} first estimate "
+                             f"({first:%Y-%m-%d}) on {n:,} ({n / len(days):.1%})")
+            continue
         if "source" not in spec:
             continue
         m = g.models[r.key][ccy].set_index("session")
@@ -782,6 +806,50 @@ def _estimated_words(g, s):
             + _and(f"{c[r.key][sleeve][0]:+.2f} {r.label}" for r in rows) + ".")
 
 
+def _window_words(sp):
+    return f"{sp['first']:%b %Y} to {sp['last']:%b %Y}"
+
+
+def _split_verdict(inside, without):
+    """How many specifications earn inside the window and without it, in words."""
+    n, k_in, k_out = len(inside), sum(v > 0 for v in inside), sum(v > 0 for v in without)
+    first = "every specification earns inside the window" if k_in == n else f"{k_in} of {n} earn inside the window"
+    return first + (" and none without it" if k_out == 0 else
+                    f", and {'every one' if k_out == n else f'{k_out} of {n}'} without it")
+
+
+def _split_words(g, s):
+    """The book, then each sleeve, inside the split window and without it: the range over every specification."""
+    sp = s["split"]
+    if sp is None:
+        return None
+    n = len(g.rows)
+
+    def spans(name):
+        inside = [sp["inside"][r.key][name][0] for r in g.rows]
+        without = [sp["without"][r.key][name][0] for r in g.rows]
+        return inside, without
+
+    inside, without = spans("book")
+    if any(pd.isna(v) for v in inside + without):
+        return None
+    base_in, base_out = sp["inside"][BASE]["book"], sp["without"][BASE]["book"]
+    sleeves_ = []
+    for name in g.runs[BASE]:
+        i, o = spans(name)
+        if any(pd.isna(v) for v in i + o):
+            sleeves_.append(f"{name} n/a (its common sample is not on both sides of the window)")
+            continue
+        sleeves_.append(f"{name} {min(i):+.2f} to {max(i):+.2f} inside and {min(o):+.2f} to {max(o):+.2f} without "
+                        f"({_split_verdict(i, o)})")
+    return (f"- **Inside and without {_window_words(sp)}** (`evaluation.exclude.{sp['name']}`, the positions not "
+            f"re-run, over each common sample: {base_in[2]:,} of the book's {s['sample']['book']['sessions']:,} "
+            f"sessions are inside). Inside it the book nets {min(inside):+.2f} to {max(inside):+.2f} across the {n} "
+            f"specifications (chosen {sr(*base_in[:2])}), and without it {min(without):+.2f} to {max(without):+.2f} "
+            f"(chosen {sr(*base_out[:2])}): {_split_verdict(inside, without)}. Each sleeve alone: "
+            + "; ".join(sleeves_) + ".")
+
+
 def _own_words(g, s):
     base = s["own"][BASE]["book"]
     far = [r for r in g.rows if abs(s["own"][r.key]["book"][2] - base[2]) > 0.02 * base[2]]
@@ -820,7 +888,7 @@ def range_lines(g, s):
 def answer(g, s):
     """The report's opening: the verdict and the bullets, each worded by what the numbers say."""
     lines = [_design_words(g, s), _move_words(g, s), _reading(g, s), _sleeve_words(g, s), _slope_words(g, s),
-             _gross_words(g, s),
+             _gross_words(g, s), _split_words(g, s),
              *(_rstar_words(g, s) or []), _ic_words(g, s), _estimated_words(g, s), _own_words(g, s)]
     return [_head(g, s), "", *[x for x in lines if x]]
 
@@ -895,6 +963,42 @@ def _estimated_table(g, s):
     rows = [{"row": r.words(), **{n: _cell(e["cells"][r.key][n], n == "book") for n in names}}
             for r in g.rows if r.key == BASE or r.key in e["keys"]]
     return pd.DataFrame(rows)
+
+
+def _split_table(g, s, part):
+    """Every row's cells inside the split window or without it (`part`), the book's SE in brackets."""
+    sp = s["split"]
+    names = ["book", *g.runs[BASE]]
+    return pd.DataFrame([{"row": r.words(), **{n: _cell(sp[part][r.key][n], n == "book") for n in names}}
+                         for r in g.rows])
+
+
+def _split_lines(g, s):
+    """The report's split section, or nothing where the book names no window."""
+    sp = s["split"]
+    if sp is None:
+        return []
+    names = ["book", *g.runs[BASE]]
+    counts = {part: _and(f"{n} {sp[part][BASE][n][2]:,}" for n in names) for part in ("inside", "without")}
+    book_in = sp["inside"][BASE]["book"]
+    return [
+        f"## Inside and without {_window_words(sp)}",
+        "",
+        f"Net Sharpe over each common sample's sessions inside `evaluation.exclude.{sp['name']}` "
+        f"({sp['first']:%Y-%m-%d} to {sp['last']:%Y-%m-%d}) and over the rest, the positions not re-run: the sessions "
+        "are those of the grid above, split in two, so every row is over the same days in each. Sessions inside: "
+        f"{counts['inside']}; without: {counts['without']}. Inside, the chosen book's Sharpe rests on "
+        f"{book_in[2] / s['periods']['book']:.1f} years, and its SE is {book_in[1]:.2f}. The book's SE in brackets.",
+        "",
+        "Inside the window:",
+        "",
+        table(_split_table(g, s, "inside")),
+        "",
+        "Without it:",
+        "",
+        table(_split_table(g, s, "without")),
+        "",
+    ]
 
 
 def _moves_table(g):
@@ -994,6 +1098,7 @@ def markdown(g, s):
         "",
         table(_own_table(g, s)),
         "",
+        *_split_lines(g, s),
         f"## IC({h}) on the rate component",
         "",
         f"The rank IC of each sleeve's z with the next {h} sessions of the rate component of its unit P&L, after the "
@@ -1132,12 +1237,15 @@ def results(g, s):
                    "first_estimate": g.first[k]}
         if e["keys"] and (k == BASE or k in e["keys"]):
             rows[k]["from_first_estimate"] = _cells_json(e["cells"][k])
+        if s["split"] is not None:
+            rows[k]["split"] = {part: _cells_json(s["split"][part][k]) for part in ("inside", "without")}
     two, one, mid = _choice_verdicts(g, s)
     return _plain({
         "spec": {"headline": g.book["portfolio"]["headline"], "treatment": g.setups[BASE].spec.treatment,
                  "ic_horizon": g.book["robustness"]["ic_horizon"], "paired_se_lags": robustness.PAIRED_LAGS,
                  "design": "one at a time"},
         "ic_persistence": s["ic_persistence"],
+        "split": None if s["split"] is None else {k: s["split"][k] for k in ("name", "first", "last")},
         "sample": s["sample"],
         "choices": [{"name": n, "chosen": c, "rows": [r.key for r in rs]} for n, c, rs in choices(g)],
         "sensitive": {"over_two_paired_se": two, "one_to_two": mid, "under_one_paired_se": one},

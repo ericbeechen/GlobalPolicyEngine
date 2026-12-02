@@ -16,7 +16,7 @@ from policypath.curves import nss
 from policypath.model import estimate
 from policypath.model.path import converge_goals, model_path, projected_path
 from policypath.model.reaction import inertial_path, notional
-from policypath.model.rstar import rstar
+from policypath.model.rstar import average_real_log, rstar
 
 T = pd.Timestamp
 USD_RULE = config.currency("USD")["rule"]
@@ -60,6 +60,37 @@ def test_an_rstar_override_replaces_the_block_and_one_the_config_cannot_serve_ra
         regress.fixture_outputs("GBP", overrides={"rule": {"rstar": HLW}})
     with pytest.raises(config.ConfigError, match="market.curve.method"):
         regress.fixture_outputs("GBP", overrides={"market": {"curve": {"method": "NSS"}}})
+
+
+def test_a_schedule_with_a_published_stand_in_reaches_the_gbp_model():
+    """The Bank's-own row's shape on the fixtures: the dot less 2% until the first estimate, and no dot after it."""
+    sep = pd.DataFrame({"date": pd.to_datetime(["2021-09-22", "2022-06-15", "2024-06-12"]), "value": [3.0, 3.5, 9.0],
+                        "published": pd.to_datetime(["2021-09-22", "2022-06-15", "2024-06-12"]),
+                        "retrieved": fixtures.RETRIEVED})
+    rs = {"schedule": [{"from": "2023-01-01", "value": 0.5}, {"from": "2025-02-06", "value": 1.0}], "real": True,
+          "label": "the Bank's", "before_first_label": "SEP",
+          "before_first": {"source": "fred", "series": "FEDTARMDLR", "label": "SEP", "before_first": 2.0,
+                           "before_first_label": "Taylor's 2%"}}
+    logs = {**fixtures.logs("GBP"), ("fred", "FEDTARMDLR"): sep}
+    model = regress.fixture_outputs("GBP", logs=logs, overrides={"rule": {"rstar": rs}})["model"].set_index("session")
+    def want(day):
+        for start, value in [("2025-02-06", 1.0), ("2023-01-01", 0.5), ("2022-06-15", 1.5), ("2021-09-22", 1.0)]:
+            if day >= T(start):
+                return value
+        return 2.0                                                    # Taylor's 2%, before the first dot
+    assert model["rstar"].to_dict() == pytest.approx({d: want(d) for d in model.index})
+    assert {want(d) for d in model.index} >= {1.5, 0.5}                # sessions on the stand-in and on the schedule
+
+
+def test_the_average_real_rate_reaches_the_gbp_model_as_its_log_reads():
+    rs = {"average_real": {"inflation": {"source": "ons", "series": "D7G7"}, "from": "2009-08-01"},
+          "label": "average", "before_first": 2.0, "before_first_label": "Taylor's 2%"}
+    model = regress.fixture_outputs("GBP", overrides={"rule": {"rstar": rs}})["model"].set_index("session")
+    policy = fixtures.logs("GBP")[("boe", "IUDBEDR")][["date", "value", "published"]]
+    log = average_real_log(policy, fixtures.vintages("GBP")[("ons", "D7G7")], "2009-08-01")
+    spec = {**config.currency("GBP")["rule"], "rstar": rs}
+    assert len(log) and model["rstar"].to_dict() == {d: rstar(log, d, spec)["rstar"] for d in model.index}
+    assert model["rstar"].nunique() > 1
 
 
 def test_real_true_skips_the_target_subtraction():

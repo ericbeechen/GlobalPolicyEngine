@@ -52,9 +52,12 @@ evaluation:
 # overrides currency blocks (every: the same for each currency the book trades; currencies: {ccy: ...}), merged as
 # regress.merge does (an r* block replaces rule.rstar whole), and/or this file (book:). It moves the signal only:
 # rule, signal and market.curve.method in a currency block, signal and positions.carry_filter here
-# (config.ROBUSTNESS_*_PATHS). Marks, instruments, carry, roll and costs are the baseline's. Rows: V11-V14.
+# (config.ROBUSTNESS_*_PATHS). Marks, instruments, carry, roll and costs are the baseline's. Rows: V11-V14, V19-V21.
 robustness:
   ic_horizon: 21              # sessions: IC(21) on the rate component, the grid's signal-level number (one of ic_horizons)
+  # Each row is also read inside this evaluation.exclude window and without it, the positions not re-run: the window
+  # the book's and the GBP outright's gains sit in (V23). Optional; without it the report has no split.
+  split: ex_2022_23
   choices:
     - name: r* (USD)
       chosen: SEP longer-run dot
@@ -66,11 +69,43 @@ robustness:
         - key: usd_rstar_constant
           label: constant 1.1     # the SEP r*'s full-sample mean (V3): hindsight, as GBP's -1.6 is
           currencies: {USD: {rule: {rstar: {constant: 1.1}}}}
-    - name: r* (GBP)            # no HLW row: the UK real-time vintages end in 2020Q2 (V2)
+    - name: r* (GBP)
       chosen: constant -1.6
       rows:
         - {key: gbp_rstar_low, label: constant -2.6, currencies: {GBP: {rule: {rstar: {constant: -2.6}}}}}
         - {key: gbp_rstar_high, label: constant -0.6, currencies: {GBP: {rule: {rstar: {constant: -0.6}}}}}
+        # The rows below are real time, and were added after an in-memory run of them (V19): a reading, not a
+        # re-choice. First, the chosen constant's own definition, the average of Bank Rate less CPI from 2009-08,
+        # over the months published by each session.
+        - key: gbp_rstar_average
+          label: average real Bank Rate, real time
+          currencies: {GBP: {rule: {rstar: {average_real: {inflation: {source: ons, series: D7G7}, from: "2009-08-01"},
+                                             label: average real Bank Rate, before_first: 2.0,
+                                             before_first_label: "Taylor's 2%"}}}}
+        # The Bank's own published estimates, as midpoints, from the day each was published: 0-1% in the August
+        # 2018 Inflation Report, then 25-75bp higher in the February 2025 MPR's box (V20). Before the first, the
+        # FOMC's longer-run dot less 2%, with Taylor's 2% before the first dot; or Taylor's 2% throughout.
+        - key: gbp_rstar_bank
+          label: the Bank's own, SEP before
+          currencies: {GBP: {rule: {rstar: {schedule: [{from: "2018-08-02", value: 0.5}, {from: "2025-02-06", value: 1.0}],
+                                             real: true, label: the Bank's, before_first_label: SEP,
+                                             before_first: {source: fred, series: FEDTARMDLR, label: SEP,
+                                                            before_first: 2.0, before_first_label: "Taylor's 2%"}}}}}
+        - key: gbp_rstar_bank_taylor
+          label: the Bank's own, Taylor's 2% before
+          currencies: {GBP: {rule: {rstar: {schedule: [{from: "2018-08-02", value: 0.5}, {from: "2025-02-06", value: 1.0}],
+                                             real: true, label: the Bank's, before_first: 2.0,
+                                             before_first_label: "Taylor's 2%"}}}}
+        # HLW's UK vintages, 2015Q4-2020Q2: the 2020Q2 one stands to the end (V21).
+        - key: gbp_rstar_hlw
+          label: HLW, real time
+          currencies: {GBP: {rule: {rstar: {source: nyfed, series: HLW_RSTAR_UK, label: HLW, real: true,
+                                             before_first: 2.0, before_first_label: "Taylor's 2%"}}}}
+        # The FOMC's longer-run dot less 2%, as USD's own r*: one committee's published number, for the UK.
+        - key: gbp_rstar_sep
+          label: the FOMC's longer-run dot
+          currencies: {GBP: {rule: {rstar: {source: fred, series: FEDTARMDLR, label: SEP, before_first: 2.0,
+                                             before_first_label: "Taylor's 2%"}}}}
     - name: coefficients
       chosen: imposed
       rows:

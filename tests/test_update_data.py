@@ -68,10 +68,17 @@ def test_only_refuses_a_series_the_block_does_not_list_and_goes_without_macro_on
     assert pulled == []
 
 
+def listed(ccy):
+    """Every series the block caches daily, as estimates or as curves."""
+    sources = config.currency(ccy)["sources"]
+    return {s for kind in ("daily", "estimates", "curves") for group in sources.get(kind, {}).values() for s in group}
+
+
 def test_with_no_ccy_every_enabled_currency_is_updated(monkeypatch, pulled):
-    wanted = [s for ccy in config.enabled() for s in one_of_each(ccy)]
-    run(monkeypatch, "--only", *wanted)
-    assert sorted(pulled) == sorted(wanted)
+    """Each currency pulls every named series it lists: one both list (the SEP's longer-run median) is pulled twice."""
+    named = list(dict.fromkeys(s for ccy in config.enabled() for s in one_of_each(ccy)))
+    run(monkeypatch, "--only", *named)
+    assert sorted(pulled) == sorted(s for ccy in config.enabled() for s in named if s in listed(ccy))
 
 
 @pytest.fixture

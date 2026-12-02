@@ -27,6 +27,7 @@ fingerprint.
 """
 
 import copy
+import dataclasses
 import json
 import pickle
 import numpy as np
@@ -258,6 +259,32 @@ def test_the_report_is_generated_whole(grid, tmp_path):
     numbers = json.loads(paths["json"].read_text())
     assert set(numbers["rows"]) == {r.key for r in g.rows} and numbers["spec"]["design"] == "one at a time"
     assert all(paths[f"figure_{t}"].stat().st_size > 0 for t in ("light", "dark"))
+
+
+def test_the_split_cuts_every_common_sample_in_two_at_its_window(grid):
+    """Inside and without the window are the common sample in two pieces, each cell the one `cells` gives there; no
+    window named, no split."""
+    _, g, _, _ = grid
+    assert report.split(g) is None and "Inside and without" not in report.markdown(g, report.summary(g))
+    cut = dataclasses.replace(g, book={**g.book, "robustness": {**g.book["robustness"], "split": "ex_2022"}})
+    sp, per = report.split(cut), report.periods(cut)
+    lo, hi = metrics.window("ex_2022", cut.book)
+    for r in cut.rows:
+        for n, common in cut.common.items():
+            window = pd.Series((common.index >= lo) & (common.index <= hi), index=common.index)
+            inside, without = (common & window).sum(), (common & ~window).sum()
+            assert inside + without == common.sum() and (n != "book" or (inside > 0 and without > 0))
+            assert sp["inside"][r.key][n][2] == inside and sp["without"][r.key][n][2] == without
+            want = robustness.cell(report._pnl(cut, r.key, n), common & window, per[n])
+            assert sp["inside"][r.key][n] == pytest.approx(want, nan_ok=True)
+    s = report.summary(cut)
+    md = report.markdown(cut, s)
+    assert "## Inside and without Jan 2022 to Dec 2022" in md and "- **Inside and without Jan 2022 to Dec 2022**" in md
+    assert "nan" not in md.lower().split() and "inf" not in md.split()
+    assert "USD 2s10s n/a (its common sample is not on both sides of the window)" in md   # all of it after 2022
+    numbers = report.results(cut, s)
+    assert numbers["split"]["name"] == "ex_2022"
+    assert set(numbers["rows"][BASELINE.key]["split"]) == {"inside", "without"}
 
 
 # ---- the rebuild is the chain's own --------------------------------------------------

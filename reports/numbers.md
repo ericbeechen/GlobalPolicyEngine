@@ -8,7 +8,7 @@ Every value below is formatted from the JSON or a generated report and found aga
 
 | Item | Value | Source | Sample / definition |
 |---|---|---|---|
-| Book sample | 2014-01-13 to 2026-11-27, 3,018 sessions, 12.0 years | [metrics.md:3](metrics.md:3) | The book runs from 2011-03-04; sessions count from 2014-01-13, the first session it could hold a position ([DECISIONS.md:209](../notes/DECISIONS.md:209)). |
+| Book sample | 2014-01-13 to 2026-11-27, 3,018 sessions, 12.0 years | [metrics.md:3](metrics.md:3) | The book runs from 2011-03-04; sessions count from 2014-01-13, the first session it could hold a position ([DECISIONS.md:217](../notes/DECISIONS.md:217)). |
 | Trades, book | 106 | [metrics.md:27](metrics.md:27) | A run of one side, from the close that opens it. By sleeve: USD outright 19, GBP outright 16, USD 2s10s 35, GBP 2s10s 24, GBP - USD 2y 12. |
 | Entries, book (the carry filter's count) | 106 | [metrics.md:107](metrics.md:107) | An entry is decided at a close and becomes a trade from the next session. Every entry is a trade. |
 
@@ -89,7 +89,7 @@ The t is Newey-West, Bartlett weights to lag h. A persistent z keeps the product
 | Re-strikes, the par legs | 0.31% of capital a year, 13% of cost | metrics.json costs[book].cost.restrike | Quarterly, from marking a constant-maturity bond. |
 | USD outright's rolls | 0.58% a year | [metrics.md:11](metrics.md:11) |  |
 | Calendar-spread sensitivity | Rolls at half price save 0.4% a year: net -3.32% → -2.92%; gross stays -0.86% | metrics.json costs[book].cost.roll / 2 | Rolls are charged as two outright one-ways, the conservative end. Gross is before costs, so no cost treatment moves it. |
-| Hand check (static) | USD outright 2018, contract by contract: 58,462 contracts, $1,276,426, the cost charged to the dollar | [DECISIONS.md:230](../notes/DECISIONS.md:230) | Done 2026-09-29, before the 2026-09-30 regeneration. It's not in any report. |
+| Hand check (static) | USD outright 2018, contract by contract: 58,462 contracts, $1,276,426, the cost charged to the dollar | [DECISIONS.md:238](../notes/DECISIONS.md:238) | Done 2026-09-29, before the 2026-09-30 regeneration. It's not in any report. |
 
 ## Breakeven
 
@@ -104,15 +104,15 @@ The t is Newey-West, Bartlett weights to lag h. A persistent z keeps the product
 | Item | Value | Source | Sample / definition |
 |---|---|---|---|
 | Entries skipped | 17 of 106 (16%): USD outright 4 of 19, GBP outright 2 of 16, USD 2s10s 8 of 35, GBP 2s10s 0 of 24, GBP - USD 2y 3 of 12 | [metrics.md:107](metrics.md:107) |  |
-| Effect on the book, common sample | net -0.63 → -0.53 (+0.10, paired SE 0.05) | [robustness.md:34](robustness.md:34) | The grid's common sample: 2,914 sessions from 2014-05-05. |
-| Effect on the book, its own sample | net -0.53 (0.31) | [robustness.md:117](robustness.md:117) | 3,018 sessions |
+| Effect on the book, common sample | net -0.63 → -0.53 (+0.10, paired SE 0.05) | [robustness.md:36](robustness.md:36) | The grid's common sample: 2,914 sessions from 2014-05-05. |
+| Effect on the book, its own sample | net -0.53 (0.31) | [robustness.md:134](robustness.md:134) | 3,018 sessions |
 
 ## Robustness
 
 | Item | Value | Source | Sample / definition |
 |---|---|---|---|
-| Every row loses net | best row slope: raw 8th minus 1st, -0.33; largest move slope: raw 8th minus 1st, +0.302 against one SE 0.322 | [robustness.md:11](robustness.md:11) | 13 rows, one choice at a time, common sample |
-| HLW real-time r* (USD) | net -0.55 (0.31) | [robustness.md:105](robustness.md:105) | 3,018 sessions |
+| Every row loses net | best row slope: raw 8th minus 1st, -0.33; largest move slope: raw 8th minus 1st, +0.302 against one SE 0.322 | [robustness.md:11](robustness.md:11) | 18 rows, one choice at a time, common sample |
+| HLW real-time r* (USD) | net -0.55 (0.31) | [robustness.md:117](robustness.md:117) | 3,018 sessions |
 
 ## Runs: the span each report was generated for
 

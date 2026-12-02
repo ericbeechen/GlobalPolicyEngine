@@ -339,12 +339,23 @@ GBP:
     # London business days to publication: SONIA at 9:00 the next day; Bank Rate
     # in force on d was announced by noon on d at the latest. DEXUSUK (Fed business
     # days) is the H.10 noon New York rate: a market price, known on its day, though
-    # FRED posts it a week at a time.
+    # FRED posts it a week at a time. FEDTARMDLR is the FOMC's SEP median longer-run
+    # funds rate, dated on its release day: read only by the robustness rows that put
+    # the FOMC's dot under the GBP rule (notes/DECISIONS.md, V19-V20).
     daily:
       boe: {IUDSOIA: 1, IUDBEDR: 0}   # SONIA, Bank Rate
-      fred: {DEXUSUK: 0}              # USD per GBP
+      fred: {DEXUSUK: 0, FEDTARMDLR: 0}   # USD per GBP; the SEP's longer-run median
     curves:
       boe: [OIS_SPOT, GLC_SPOT]       # OIS short end, gilt long end: each by noon the next business day
+    # HLW's UK r*, one real-time vintage a quarter from 2015Q4 to 2020Q2, where the
+    # NY Fed's 2023 model stopped estimating the UK (sources/nyfed.py): a robustness r*,
+    # never the model's own (V21). 65 days, as for USD's.
+    estimates:
+      nyfed: {HLW_RSTAR_UK: 65}
+    tags:
+      HLW_RSTAR_UK:
+        lag: "an HLW r* vintage is known 65 days after its quarter (HLW's schedules run 58-65)"
+        quality: "HLW's UK r* has real-time vintages only for 2015Q4-2020Q2, known from 2016-03-05: the NY Fed's 2023 model does not estimate the UK, so the 2020Q2 vintage, 1.55%, stands from 2020-09-03 to the end of the sample"
 
   path:
     start: "2009-08-03"
