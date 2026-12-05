@@ -31,8 +31,8 @@ reproduces ``data/panel/``'s model and signal bit for bit: what a row moves is
 then its override's doing. A rebuilt row is kept in `Store` under a
 fingerprint of everything it read (the merged block, the input panels, the
 cache files of its currency, the chain's code), so the build reruns a row
-only when one of them changed. Rebuilt cold, the 17 row-currency signals take
-about 95s (an r* or conditioning row 5s a currency, an estimated one 10s,
+only when one of them changed. Rebuilt cold, the 22 row-currency signals take
+about 120s (an r* or conditioning row 5s a currency, an estimated one 10s,
 the NSS row 16s with its market path, a z window under 0.1s), and the check 5s
 a currency; from the store the whole grid runs in 9s.
 

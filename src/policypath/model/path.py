@@ -31,7 +31,7 @@ import pandas as pd
 from policypath import config
 from policypath.model import estimate
 from policypath.model.reaction import floor_at_elb, inertial_path, lower_bound, notional, on
-from policypath.model.rstar import rstar
+from policypath.model.rstar import average_real_log, is_real, rstar, schedule_log, with_stand_in
 from policypath.sources import cache
 
 DAY = pd.Timedelta(days=1)
@@ -87,19 +87,41 @@ def inputs(ccy, root=cache.CACHE_DIR, rule=None):
     """The rule's non-macro inputs from the cache, as full vintage logs.
 
     ``target`` is the policy rate in force (`policy_rate_log`); ``sep`` is the
-    log r* is read from (the SEP's, or HLW's under a robustness override), None
-    where r* is a constant; ``projected`` the real-time vintages of the
+    log r* is read from (the SEP's, or another under a robustness override:
+    `rstar_log`), None where r* is a constant; ``projected`` the real-time vintages of the
     projected policy rate under ``rule.projected``, else None. `rule` replaces
     the config's ``rule`` block (a variant's, merged by the caller); by default
     the config's own.
     """
     cfg = config.currency(ccy)
     rule = cfg["rule"] if rule is None else rule
-    rs, pr = rule["rstar"], rule.get("projected")
-    return {"sep": None if "constant" in rs else cache.log(rs["source"], rs["series"], ccy, root),
-            "target": policy_rate_log(rule["policy_rate"], ccy, root),
+    pr = rule.get("projected")
+    target = policy_rate_log(rule["policy_rate"], ccy, root)
+    return {"sep": rstar_log(rule["rstar"], target, ccy, root), "target": target,
             "fixings": cache.log(cfg["overnight"]["source"], cfg["overnight"]["series"], ccy, root),
             "projected": None if pr is None else cache.vintages(pr["source"], pr["series"], ccy, root)}
+
+
+def rstar_log(rs, target, ccy, root=cache.CACHE_DIR):
+    """The log `rstar` reads for the r* block `rs`, None for a constant: a published series' own, a schedule's
+    entries (`rstar.schedule_log`), or the average real policy rate built from `target`, the policy rate's log, and
+    the inflation series' vintages (`rstar.average_real_log`); with a published stand-in before its first entry
+    (`rstar.with_stand_in`) where ``before_first`` names one."""
+    if "constant" in rs:
+        return None
+    if "schedule" in rs:
+        log = schedule_log(rs["schedule"])
+    elif "average_real" in rs:
+        avg = rs["average_real"]
+        inflation = cache.vintages(avg["inflation"]["source"], avg["inflation"]["series"], ccy, root)
+        log = average_real_log(target, inflation, avg["from"])
+    else:
+        log = cache.log(rs["source"], rs["series"], ccy, root)
+    stand_in = rs["before_first"]
+    if not isinstance(stand_in, dict):
+        return log
+    return with_stand_in(log, cache.log(stand_in["source"], stand_in["series"], ccy, root), is_real(rs),
+                         is_real(stand_in))
 
 
 def policy_rate(target, as_of, seen=None):

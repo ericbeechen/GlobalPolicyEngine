@@ -12,10 +12,19 @@ from policypath import config
 from policypath.model.path import model_path, operating_spread, policy_rate
 from policypath.model.reaction import (floor_at_elb, inertial_path, lower_bound, notional, on,
                                        per_meeting_inertia)
-from policypath.model.rstar import rstar
+from policypath.model.rstar import average_real_log, rstar, schedule_log, with_stand_in
 
 T = pd.Timestamp
 RULE = config.currency("USD")["rule"]
+# The Bank's own estimates as the GBP robustness rows type them (notes/DECISIONS.md, V20).
+BANK = {"schedule": [{"from": "2018-08-02", "value": 0.5}, {"from": "2025-02-06", "value": 1.0}], "real": True,
+        "label": "the Bank's", "before_first": 2.0, "before_first_label": "Taylor's 2%"}
+SEP_STAND_IN = {"source": "fred", "series": "FEDTARMDLR", "label": "SEP", "before_first": 2.0,
+                "before_first_label": "Taylor's 2%"}
+
+
+def gbp_rule(rs):
+    return {**config.currency("GBP")["rule"], "rstar": rs}
 
 
 @pytest.fixture(autouse=True)
@@ -51,6 +60,79 @@ def test_the_cancelled_march_2020_sep_leaves_december_2019_in_force(sep):
 def test_a_later_sep_does_not_reach_back(sep):
     poisoned = sep.assign(value=sep["value"].mask(sep["published"] > T("2023-06-13"), 99.0))
     assert rstar(poisoned, "2023-06-13", RULE) == rstar(sep, "2023-06-13", RULE)
+
+
+# ---- r*: the shapes only the robustness rows read (V19-V21) -------------------------
+
+def test_a_schedule_counts_each_estimate_from_the_day_it_was_published():
+    log, spec = schedule_log(BANK["schedule"]), gbp_rule(BANK)
+    before = rstar(log, "2018-08-01", spec)
+    assert before["rstar"] == 2.0 and pd.isna(before["sep_date"])
+    assert rstar(log, "2018-08-02", spec)["rstar"] == rstar(log, "2025-02-05", spec)["rstar"] == 0.5
+    on = rstar(log, "2025-02-06", spec)
+    assert on["rstar"] == 1.0 and on["sep_date"] == T("2025-02-06")
+    nominal = gbp_rule({**BANK, "real": False})                     # a schedule of nominal rates loses the target
+    assert rstar(log, "2025-02-06", nominal)["rstar"] == pytest.approx(1.0 - 2.0)
+
+
+def test_a_published_stand_in_reads_until_the_first_estimate_and_never_after(sep):
+    """The FOMC's dot, nominal so less the target, before the Bank's first estimate; Taylor's 2% before the first
+    dot; and no SEP after 2018-08-02 brings it back."""
+    rs = {**BANK, "before_first": SEP_STAND_IN, "before_first_label": "SEP"}
+    log, spec = with_stand_in(schedule_log(rs["schedule"]), sep, True, False), gbp_rule(rs)
+    assert rstar(log, "2012-01-24", spec)["rstar"] == 2.0
+    for day in ["2012-01-25", "2016-03-17", "2018-08-01"]:
+        assert rstar(log, day, spec)["rstar"] == pytest.approx(rstar(sep, day, RULE)["rstar"])
+    assert rstar(log, "2018-08-01", spec)["sep_date"] == rstar(sep, "2018-08-01", RULE)["sep_date"]
+    for day in ["2018-08-02", "2019-12-12", "2024-09-18"]:
+        assert rstar(log, day, spec)["rstar"] == 0.5
+    assert rstar(log, "2026-09-21", spec)["rstar"] == 1.0
+
+
+def test_a_stand_in_row_dated_after_the_first_entry_is_left_out():
+    """`rstar` takes the latest row by date: a stand-in dated after an entry that is published later than it is
+    dated would outlive the entry."""
+    log = pd.DataFrame({"date": [T("2020-01-01")], "value": [0.7], "published": [T("2020-02-15")]})
+    stand_in = pd.DataFrame({"date": [T("2019-06-01"), T("2020-01-10")], "value": [3.0, 3.5],
+                             "published": [T("2019-06-01"), T("2020-01-10")]})
+    both = with_stand_in(log, stand_in, True, True)
+    assert both["value"].tolist() == [3.0, 0.7]
+    spec = gbp_rule({**BANK, "before_first": SEP_STAND_IN})
+    assert rstar(both, "2020-02-14", spec)["rstar"] == 3.0 and rstar(both, "2020-02-15", spec)["rstar"] == 0.7
+
+
+def average_inputs():
+    """Bank Rate 1% in January and February 2020 and 0.5% in March; CPI 3%, 2% (later revised to 9.9) and 1.5%."""
+    days = pd.bdate_range("2020-01-01", "2020-03-31")
+    policy = pd.DataFrame({"date": days, "value": np.where(days < T("2020-03-01"), 1.0, 0.5), "published": days})
+    inflation = pd.DataFrame({"date": pd.to_datetime(["2020-01-01", "2020-02-01", "2020-02-01", "2020-03-01"]),
+                              "value": [3.0, 2.0, 9.9, 1.5],
+                              "realtime_start": pd.to_datetime(["2020-02-19", "2020-03-25", "2020-06-01",
+                                                                "2020-04-22"])})
+    return policy, inflation
+
+
+def test_the_average_real_rate_counts_each_month_from_its_inflation_print_as_first_printed():
+    log = average_real_log(*average_inputs(), "2020-01-01")
+    assert log["date"].tolist() == [T("2020-01-01"), T("2020-02-01"), T("2020-03-01")]
+    assert log["value"].tolist() == pytest.approx([-2.0, (-2.0 - 1.0) / 2, (-2.0 - 1.0 - 1.0) / 3])
+    assert log["published"].tolist() == [T("2020-02-19"), T("2020-03-25"), T("2020-04-22")]
+    assert average_real_log(*average_inputs(), "2020-02-01")["value"].tolist() == pytest.approx([-1.0, -1.0])
+    spec = gbp_rule({"average_real": {"inflation": {"source": "ons", "series": "D7G7"}, "from": "2020-01-01"},
+                     "label": "x", "before_first": 2.0, "before_first_label": "x"})
+    assert rstar(log, "2020-02-18", spec)["rstar"] == 2.0
+    assert rstar(log, "2020-03-24", spec)["rstar"] == pytest.approx(-2.0)      # a real rate: no target taken off
+
+
+def test_the_average_real_rate_does_not_reach_forward():
+    policy, inflation = average_inputs()
+    cut = T("2020-03-25")
+    poisoned = average_real_log(policy.assign(value=policy["value"].mask(policy["date"] > T("2020-02-29"), 99.0)),
+                                inflation.assign(value=inflation["value"].mask(inflation["realtime_start"] > cut, 99.0)),
+                                "2020-01-01")
+    log = average_real_log(policy, inflation, "2020-01-01")
+    known = log["published"] <= cut
+    assert known.sum() == 2 and poisoned[known].equals(log[known])
 
 
 # ---- the rule ------------------------------------------------------------------

@@ -8,6 +8,10 @@ are the HLW (2017) model; 2022Q4 on are HLW (2023). There are no vintages
 2020Q3-2022Q3: the NY Fed suspended the estimates over COVID-19 and resumed with
 2022Q4. A reader that holds a vintage until the next keeps 2020Q2 through the gap.
 
+The 2017 model estimated four economies and HLW (2023) three: the UK's last
+vintage is 2020Q2. A series stops at its economy's last vintage (`LAST`), and
+every sheet up to it must have the economy's column.
+
 One observation per vintage: its last quarter's r* (the column under the
 "Natural Rate (r*)" group whose country header is the series' economy, `SERIES`),
 dated that quarter's first day. It is the number the NY Fed published that
@@ -44,7 +48,10 @@ from policypath.sources.base import Source
 DATA = "https://www.newyorkfed.org/medialibrary/media/research/economists/williams/data/"
 HEADERS = {"User-Agent": "Mozilla/5.0 (policypath research)"}
 # Per series: the workbook, the group of columns, and the economy under it.
-SERIES = {"HLW_RSTAR": ("Holston_Laubach_Williams_real_time_estimates.xlsx", "Natural Rate (r*)", "US")}
+SERIES = {"HLW_RSTAR": ("Holston_Laubach_Williams_real_time_estimates.xlsx", "Natural Rate (r*)", "US"),
+          "HLW_RSTAR_UK": ("Holston_Laubach_Williams_real_time_estimates.xlsx", "Natural Rate (r*)", "UK")}
+# The last vintage that estimates a series' economy, where a later model dropped it: HLW (2023) has no UK.
+LAST = {"HLW_RSTAR_UK": "2020Q2"}
 # Vintages released later than their quarter's end plus the usual lag: vintage -> release day.
 RELEASED_LATE = {"2022Q4": "2023-05-19", "2025Q3": "2025-12-29", "2025Q4": "2026-03-20"}
 
@@ -82,10 +89,13 @@ def parse_vintage(ws, group, country):
     return quarter.start_time, float(last[col])
 
 
-def parse_vintages(data, group, country):
-    """Every vintage sheet ("YYYYQn") of a real-time workbook: date (the last quarter's start), value."""
+def parse_vintages(data, group, country, last=None):
+    """Every vintage sheet ("YYYYQn") of a real-time workbook, up to `last` if given: date (the last quarter's
+    start), value."""
     wb = openpyxl.load_workbook(io.BytesIO(data), read_only=True, data_only=True)
     names = [n for n in wb.sheetnames if re.fullmatch(r"\d{4}Q[1-4]", n)]
+    if last is not None:
+        names = [n for n in names if pd.Period(n, freq="Q") <= pd.Period(last, freq="Q")]
     if not names:
         raise RuntimeError("no vintage sheets (YYYYQn) in the workbook")
     df = pd.DataFrame([parse_vintage(wb[n], group, country) for n in names], columns=["date", "value"])
@@ -112,7 +122,7 @@ class Hlw(Source):
     def fetch(self, series, start, end):
         if series not in self._parsed:
             workbook, group, country = SERIES[series]
-            self._parsed[series] = parse_vintages(_get(DATA + workbook).content, group, country)
+            self._parsed[series] = parse_vintages(_get(DATA + workbook).content, group, country, LAST.get(series))
         df = self._parsed[series]
         df = df[(df["date"] >= pd.Timestamp(start)) & (df["date"] <= pd.Timestamp(end))].reset_index(drop=True)
         return df.assign(published=published(df["date"], self.lag_days))

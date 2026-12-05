@@ -197,7 +197,7 @@ Costs and the hysteresis grid, per sleeve (`reports/costs.md`):
 uv run python scripts/build_strategy.py
 ```
 
-The book, then the robustness grid. The grid stops unless its baseline equals the book's headline in `reports/results/portfolio.json`, so the book goes first. A first grid build rebuilds every row's signal (about 100s); after that it reuses the ones whose inputs have not changed, and `--rows` rebuilds only the rows it names:
+The book, then the robustness grid. The grid stops unless its baseline equals the book's headline in `reports/results/portfolio.json`, so the book goes first. A first grid build rebuilds every row's signal (about two minutes); after that it reuses the ones whose inputs have not changed, and `--rows` rebuilds only the rows it names:
 
 ```bash
 uv run python scripts/build_portfolio.py

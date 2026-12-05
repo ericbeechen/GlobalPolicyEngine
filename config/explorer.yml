@@ -196,7 +196,7 @@ stages:
     numbers:
       - item: "Every row loses net"
       - item: "HLW real-time r* (USD)"
-    decisions: [Model variants and robustness, "The Fed's projected path as the reference"]
+    decisions: [Model variants and robustness, "The Fed's projected path as the reference", "Real-time r* for GBP"]
     tests: [tests/test_robustness.py, tests/test_variants.py]
     feeds: [evaluation]
 

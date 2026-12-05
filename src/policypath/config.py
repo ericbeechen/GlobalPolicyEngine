@@ -337,12 +337,45 @@ INFLATION_SCHEMA = {
                "report.labels.inflation_bridge": str},
 }
 
-# By the shape of ``rule.rstar``: a constant, or a published longer-run rate.
+def _estimates(v):
+    """Published estimates as a dated schedule, [{from: date, value: x}, ...], in date order: never one number."""
+    if not isinstance(v, list) or not v:
+        return f"{v!r} is not a dated schedule of estimates"
+    for s in v:
+        if not isinstance(s, dict) or set(s) != {"from", "value"} or _date(s["from"]) or not _number(s["value"]):
+            return f"schedule entry {s!r} is not {{from: date, value: x}}"
+    dates = [pd.Timestamp(s["from"]) for s in v]
+    return None if dates == sorted(dates) and len(set(dates)) == len(dates) else "schedule dates are not in order"
+
+
+def _stand_in(v):
+    """What stands in before an r*'s first value: a number, or a published series with its own number before it."""
+    if _number(v):
+        return None
+    if not isinstance(v, dict):
+        return f"{v!r} is neither a number nor a published r*"
+    problems = _check({"s": v}, {"s.source": str, "s.series": str, "s.label": str, "s.before_first": NUMBER,
+                                 "s.before_first_label": str, **({"s.real": bool} if "real" in v else {})})
+    return "; ".join(p.replace("s.", "", 1) for p in problems) or None
+
+
+# By the shape of ``rule.rstar``: a constant, a published longer-run rate, a central bank's estimates typed as a
+# dated schedule, or the average real policy rate (model/rstar.py).
 RSTAR_SCHEMA = {
     "constant": {"rule.rstar.constant": NUMBER},
     "published": {"rule.rstar.source": str, "rule.rstar.series": str, "rule.rstar.label": str,
-                  "rule.rstar.before_first": NUMBER, "rule.rstar.before_first_label": str},
+                  "rule.rstar.before_first": _stand_in, "rule.rstar.before_first_label": str},
+    "schedule": {"rule.rstar.schedule": _estimates, "rule.rstar.label": str,
+                 "rule.rstar.before_first": _stand_in, "rule.rstar.before_first_label": str},
+    "average_real": {"rule.rstar.average_real.inflation": _series_ref, "rule.rstar.average_real.from": _date,
+                     "rule.rstar.label": str, "rule.rstar.before_first": _stand_in,
+                     "rule.rstar.before_first_label": str},
 }
+
+
+def rstar_shape(rstar):
+    """Which `RSTAR_SCHEMA` shape an r* block is."""
+    return next((k for k in ("constant", "schedule", "average_real") if k in rstar), "published")
 
 # Checked where a block has them.
 # ``sources.vintages``: series pulled whole with every real-time vintage (the macro sources' pullers), for
@@ -475,11 +508,14 @@ def _expressions(block):
 
 
 def _cached(block):
-    """Every (source, series) the block's sources cache."""
+    """Every (source, series) the block's sources cache, and the macro series the nowcast's puller caches."""
     out = set()
     for kind in ("daily", "curves", "futures", "estimates", "vintages"):
         for source, series in block.get("sources", {}).get(kind, {}).items():
             out |= {(source, s) for s in series}
+    macro = block.get("macro", {})
+    if isinstance(macro.get("source"), str) and isinstance(macro.get("series"), list):
+        out |= {(macro["source"], s) for s in macro["series"]}
     return out
 
 
@@ -495,8 +531,13 @@ def _refs(block):
         names = [r["series"]] if isinstance(r["series"], str) else r["series"]
         out += [("rule.policy_rate", r["source"], s) for s in names]
     rstar = block["rule"]["rstar"]
-    if "constant" not in rstar:
+    if "source" in rstar:
         out.append(("rule.rstar", rstar["source"], rstar["series"]))
+    if isinstance(rstar.get("before_first"), dict):
+        out.append(("rule.rstar.before_first", rstar["before_first"]["source"], rstar["before_first"]["series"]))
+    if "average_real" in rstar:
+        inflation = rstar["average_real"]["inflation"]
+        out.append(("rule.rstar.average_real.inflation", inflation["source"], inflation["series"]))
     if "projected" in block["rule"]:
         out.append(("rule.projected", block["rule"]["projected"]["source"], block["rule"]["projected"]["series"]))
     if "sofr" in block:
@@ -592,7 +633,7 @@ def validate(ccy, block):
         problems += _check(block, INFLATION_SCHEMA["rate" if "rate" in inflation else "target"])
     rstar = block.get("rule", {}).get("rstar")
     if isinstance(rstar, dict):
-        problems += _check(block, RSTAR_SCHEMA["constant" if "constant" in rstar else "published"])
+        problems += _check(block, RSTAR_SCHEMA[rstar_shape(rstar)])
     problems += _check(block, {path: want for path, want in OPTIONAL_SCHEMA.items() if _has(block, path)})
     problems += _check(block, {path: want for path, want in VARIANT_OPTIONS.items() if _has(block, path)})
     problems += _check(block, {path: want for key, table in VARIANT_SCHEMA.items() if _has(block, key)
@@ -750,6 +791,9 @@ def _robustness_problems(book, blocks):
     r, problems = book["robustness"], []
     if r["ic_horizon"] not in book["evaluation"]["ic_horizons"]:
         problems.append(f"robustness.ic_horizon {r['ic_horizon']} is not one of evaluation.ic_horizons")
+    if "split" in r and not (isinstance(r["split"], str) and r["split"] in book["evaluation"]["exclude"]):
+        problems.append(f"robustness.split {r['split']!r} is not one of evaluation.exclude "
+                        f"{sorted(book['evaluation']['exclude'])}")
     traded = list(dict.fromkeys(c for s in book["sleeves"] for c in _sleeve_ccys(s)))
     schema = {p: w for p, w in STRATEGY_SCHEMA.items() if not p.startswith("robustness")}
     for row in (row for c in r["choices"] for row in c["rows"]):

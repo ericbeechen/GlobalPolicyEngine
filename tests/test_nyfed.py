@@ -31,7 +31,7 @@ HLW_SCHEDULE = {"2018Q2": "2018-08-31", "2018Q3": "2018-12-03", "2018Q4": "2019-
                 "2026Q1": "2026-06-01", "2026Q2": "2026-08-28"}
 
 
-def vintage_rows(vintage, layout, rstar, banner=None):
+def vintage_rows(vintage, layout, rstar, banner=None, country="US"):
     groups, countries = layout
     width = len(countries) + 1                                    # a blank column after each group
     group_row, country_row = [None, None], ["Date", None]
@@ -44,8 +44,8 @@ def vintage_rows(vintage, layout, rstar, banner=None):
     for q in pd.period_range(last - 2, last, freq="Q"):
         row = [q.start_time.to_pydatetime(), None]
         for g in groups:
-            us = rstar if (g == R_STAR and q == last) else (-9.9 if g == "Output Gap" else 3.3)
-            row += [us] + ["NA"] * (len(countries) - 1) + [None]
+            value = rstar if (g == R_STAR and q == last) else (-9.9 if g == "Output Gap" else 3.3)
+            row += [value if c == country else "NA" for c in countries] + [None]
         rows.append(row)
     return rows
 
@@ -82,6 +82,22 @@ def test_a_sheet_whose_last_row_is_not_its_quarter_or_has_no_number_there_fails(
         nyfed.parse_vintages(real_time_file(), R_STAR, "Canada")
     with pytest.raises(RuntimeError, match="no 'UK' column"):   # the 2023 model has no UK
         nyfed.parse_vintages(workbook({"2022Q4": vintage_rows("2022Q4", LAYOUT_2023, 0.70)}), R_STAR, "UK")
+
+
+def test_a_series_stops_at_its_economys_last_vintage():
+    """HLW (2023) does not estimate the UK: the UK's series ends with 2020Q2, and a sheet up to it without the UK
+    still fails, as any sheet without its economy does."""
+    sheets = {"2019Q4": vintage_rows("2019Q4", LAYOUT_2017, 1.35, country="UK"),
+              "2020Q2": vintage_rows("2020Q2", LAYOUT_2017, 1.55, country="UK"),
+              "2022Q4": vintage_rows("2022Q4", LAYOUT_2023, 0.70)}
+    df = nyfed.parse_vintages(workbook(sheets), R_STAR, "UK", last=nyfed.LAST["HLW_RSTAR_UK"])
+    assert df["date"].tolist() == [T("2019-10-01"), T("2020-04-01")] and df["value"].tolist() == [1.35, 1.55]
+    with pytest.raises(RuntimeError, match="no 'UK' column"):
+        nyfed.parse_vintages(workbook(sheets), R_STAR, "UK")
+    with pytest.raises(RuntimeError, match="no 'UK' column"):
+        nyfed.parse_vintages(workbook({**sheets, "2020Q1": vintage_rows("2020Q1", LAYOUT_2023, 0.53)}), R_STAR, "UK",
+                             last="2020Q2")
+    assert nyfed.SERIES["HLW_RSTAR_UK"][1:] == (R_STAR, "UK") and "HLW_RSTAR" not in nyfed.LAST
 
 
 def test_a_vintage_is_published_65_days_after_its_quarter_or_on_a_later_release_day():

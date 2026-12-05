@@ -19,7 +19,7 @@ with open(config.CONFIG_DIR / "strategy.yml") as f:
 
 
 # Removing one of these switches the block to the other branch of the schema, whose fields it then lacks.
-DISCRIMINATORS = {"macro.inflation.rate", "macro.inflation.target", "rule.rstar.constant"}
+DISCRIMINATORS = {"macro.inflation.rate", "macro.inflation.target", "rule.rstar.constant", "rule.rstar.schedule"}
 
 
 def required(block):
@@ -28,7 +28,7 @@ def required(block):
     paths = list(config.SCHEMA)
     paths += list(config.EXTRACTOR_SCHEMA[block["market"]["extractor"]])
     paths += list(config.INFLATION_SCHEMA["rate" if "rate" in block["macro"]["inflation"] else "target"])
-    paths += list(config.RSTAR_SCHEMA["constant" if "constant" in block["rule"]["rstar"] else "published"])
+    paths += list(config.RSTAR_SCHEMA[config.rstar_shape(block["rule"]["rstar"])])
     for e in config._expressions(block):
         x = block["expression"][e]
         paths += [f"expression.{e}.instrument", *(p.format(e=e) for p in config.INSTRUMENT_SCHEMA[x["instrument"]])]
@@ -297,6 +297,14 @@ VARIANTS = {
     "nss": {"market": {"curve": {"method": "nss"}}},
     "window_365": {"signal": {"window": "365D", "min_periods": 125}},
     "projected": {"rule": {"projected": {"source": "alfred", "series": "FEDTARMD", "label": "SEP median"}}},
+    # The GBP r* rows' shapes (V19-V20): the Bank's own estimates with the FOMC's dot before them, and the
+    # average real policy rate.
+    "bank": {"rule": {"rstar": {"schedule": [{"from": "2018-08-02", "value": 0.5}, {"from": "2025-02-06", "value": 1.0}],
+                                "real": True, "label": "the Bank's", "before_first_label": "SEP",
+                                "before_first": {"source": "fred", "series": "FEDTARMDLR", "label": "SEP",
+                                                 "before_first": 2.0, "before_first_label": "Taylor's 2%"}}}},
+    "average": {"rule": {"rstar": {"average_real": {"inflation": {"source": "ons", "series": "D7G7"}, "from": "2009-08-01"},
+                                   "label": "average", "before_first": 2.0, "before_first_label": "Taylor's 2%"}}},
 }
 
 
@@ -309,7 +317,9 @@ def variant_blocks():
     """(currency, variant, block with the variant) for every variant that applies to the currency's block."""
     applies = {"hlw": lambda b: ("nyfed", "HLW_RSTAR") in config._cached(b),
                "nss": lambda b: b["market"]["extractor"] == "forward_curve",
-               "projected": lambda b: ("alfred", "FEDTARMD") in config._cached(b)}
+               "projected": lambda b: ("alfred", "FEDTARMD") in config._cached(b),
+               "bank": lambda b: ("fred", "FEDTARMDLR") in config._cached(b),
+               "average": lambda b: ("ons", "D7G7") in config._cached(b)}
     return [(c, name, with_variant(BLOCKS[c], over)) for c in ENABLED for name, over in VARIANTS.items()
             if applies.get(name, lambda b: True)(BLOCKS[c])]
 
@@ -331,7 +341,13 @@ def test_a_variant_key_needs_the_paths_under_it(ccy, name, block, path):
                                              ("estimated", "rule.estimate.drop_cuts_to_floor", "yes"),
                                              ("converge", "rule.conditioning.converge.half_life_quarters", 0),
                                              ("nss", "market.curve.method", "cubic_spline"),
-                                             ("projected", "rule.projected.series", 7)])
+                                             ("projected", "rule.projected.series", 7),
+                                             ("bank", "rule.rstar.schedule", [{"from": "2018-08-02", "value": "half"}]),
+                                             ("bank", "rule.rstar.schedule", [{"from": "2025-02-06", "value": 1.0},
+                                                                              {"from": "2018-08-02", "value": 0.5}]),
+                                             ("bank", "rule.rstar.before_first", "SEP"),
+                                             ("bank", "rule.rstar.before_first", {"source": "fred", "label": "SEP"}),
+                                             ("average", "rule.rstar.average_real.from", "2009-13-01")])
 def test_a_bad_variant_value_is_named(name, path, bad):
     ccy, _, block = copy.deepcopy(next(v for v in variant_blocks() if v[1] == name))
     *parents, last = path.split(".")
@@ -340,7 +356,7 @@ def test_a_bad_variant_value_is_named(name, path, bad):
 
 
 def test_a_currency_that_caches_no_hlw_cannot_take_the_hlw_override():
-    """GBP's real-time HLW vintages end in 2020Q2, and nothing caches them: the override is refused, by name."""
+    """The US series, read by a currency that caches no copy of it (GBP caches the UK's): refused, by name."""
     for ccy in [c for c in ENABLED if ("nyfed", "HLW_RSTAR") not in config._cached(BLOCKS[c])]:
         problems = config.validate(ccy, with_variant(BLOCKS[ccy], VARIANTS["hlw"]))
         assert any("rule.rstar reads nyfed/HLW_RSTAR" in p for p in problems)
@@ -497,6 +513,8 @@ def first_row(book):
     (lambda b: b["robustness"]["choices"][0]["rows"].append({"key": "empty", "label": "nothing"}),
      "overrides nothing"),
     (lambda b: b["robustness"].update(ic_horizon=10), "robustness.ic_horizon"),
+    (lambda b: b["robustness"].update(split="ex_2099"), "robustness.split"),
+    (lambda b: b["robustness"].update(split=["2022-01-01", "2022-12-31"]), "robustness.split"),
 ])
 def test_a_robustness_row_that_reaches_past_the_signal_or_breaks_a_block_is_named(change, message):
     """A row moves the signal and nothing else, and the block it leaves must meet its own schema."""
@@ -541,3 +559,19 @@ def test_a_broken_book_fails_on_load_naming_the_file(monkeypatch, tmp_path):
     finally:
         config._currencies.cache_clear()
         config.strategy.cache_clear()
+
+
+def test_a_stand_in_series_nothing_caches_is_refused_by_name():
+    over = copy.deepcopy(VARIANTS["bank"])
+    over["rule"]["rstar"]["before_first"]["series"] = "NOT_CACHED"
+    problems = config.validate("GBP", with_variant(BLOCKS["GBP"], over))
+    assert any("rule.rstar.before_first reads fred/NOT_CACHED" in p for p in problems)
+
+
+def test_the_average_real_rate_reads_a_series_the_nowcast_caches():
+    """The inflation it averages must be one the nowcast's puller caches (``macro.series``): else refused, by name."""
+    over = copy.deepcopy(VARIANTS["average"])
+    assert config.validate("GBP", with_variant(BLOCKS["GBP"], over)) == []
+    over["rule"]["rstar"]["average_real"]["inflation"]["series"] = "NOT_CACHED"
+    problems = config.validate("GBP", with_variant(BLOCKS["GBP"], over))
+    assert any("rule.rstar.average_real.inflation reads ons/NOT_CACHED" in p for p in problems)
