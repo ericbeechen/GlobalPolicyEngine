@@ -7,53 +7,48 @@
   "design": "one at a time"
  },
  "ic_persistence": {
-  "USD outright": 0.301301,
-  "GBP outright": 0.169665,
-  "USD 2s10s": -0.00445974,
-  "GBP 2s10s": -0.0715536,
-  "GBP - USD 2y": -0.048652
- },
- "split": {
-  "name": "ex_2022_23",
-  "first": "2021-12-01",
-  "last": "2023-08-31"
+  "USD outright": 0.291696,
+  "GBP outright": 0.173954,
+  "USD 2s10s": -0.00405295,
+  "GBP 2s10s": -0.071372,
+  "GBP - USD 2y": -0.0483727
  },
  "sample": {
   "book": {
-   "sessions": 2914,
+   "sessions": 2919,
    "first": "2014-05-05",
-   "last": "2026-11-27",
-   "years": 11.5528
+   "last": "2026-12-04",
+   "years": 11.5721
   },
   "USD outright": {
-   "sessions": 2914,
+   "sessions": 2919,
    "first": "2014-05-05",
-   "last": "2026-11-27",
-   "years": 11.5561
+   "last": "2026-12-04",
+   "years": 11.5754
   },
   "GBP outright": {
-   "sessions": 2252,
+   "sessions": 2257,
    "first": "2016-08-05",
-   "last": "2026-11-26",
-   "years": 8.91179
+   "last": "2026-12-03",
+   "years": 8.93121
   },
   "USD 2s10s": {
-   "sessions": 2914,
+   "sessions": 2919,
    "first": "2014-05-05",
-   "last": "2026-11-27",
-   "years": 11.5564
+   "last": "2026-12-04",
+   "years": 11.5757
   },
   "GBP 2s10s": {
-   "sessions": 2252,
+   "sessions": 2257,
    "first": "2016-08-05",
-   "last": "2026-11-26",
-   "years": 8.90896
+   "last": "2026-12-03",
+   "years": 8.92836
   },
   "GBP - USD 2y": {
-   "sessions": 2199,
+   "sessions": 2204,
    "first": "2016-08-05",
-   "last": "2026-11-25",
-   "years": 8.89502
+   "last": "2026-12-03",
+   "years": 8.91626
   }
  },
  "choices": [
@@ -70,12 +65,7 @@
    "chosen": "constant -1.6",
    "rows": [
     "gbp_rstar_low",
-    "gbp_rstar_high",
-    "gbp_rstar_average",
-    "gbp_rstar_bank",
-    "gbp_rstar_bank_taylor",
-    "gbp_rstar_hlw",
-    "gbp_rstar_sep"
+    "gbp_rstar_high"
    ]
   },
   {
@@ -153,130 +143,130 @@
    "label": "the chosen specification",
    "net": {
     "book": {
-     "sr": -0.630636,
-     "se": 0.322136,
-     "sessions": 2914
+     "sr": -0.636475,
+     "se": 0.322363,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
+     "sr": -0.942207,
+     "se": 0.35318,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.63566,
-     "se": 0.367262,
-     "sessions": 2252
+     "sr": 0.630834,
+     "se": 0.366395,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
+     "sr": -0.10093,
+     "se": 0.294666,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.43444,
-     "se": 0.350484,
-     "sessions": 2252
+     "sr": -0.443805,
+     "se": 0.35076,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.252738,
-     "se": 0.340607,
-     "sessions": 2199
+     "sr": -0.252436,
+     "se": 0.340188,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.184057,
-     "se": 0.296691,
-     "sessions": 2914
+     "sr": -0.190674,
+     "se": 0.296624,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
+     "sr": -0.626604,
+     "se": 0.32148,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.858563,
-     "se": 0.391877,
-     "sessions": 2252
+     "sr": 0.853522,
+     "se": 0.390833,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
+     "sr": 0.0190707,
+     "se": 0.293945,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.174778,
-     "se": 0.337581,
-     "sessions": 2252
+     "sr": -0.184648,
+     "se": 0.337509,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.153315,
-     "se": 0.337259,
-     "sessions": 2199
+     "sr": -0.153132,
+     "se": 0.336852,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.627708,
-     "se": 0.316294,
-     "sessions": 3018
+     "sr": -0.633415,
+     "se": 0.316514,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
+     "sr": -0.959412,
+     "se": 0.350523,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.585337,
-     "se": 0.355808,
-     "sessions": 2338
+     "sr": 0.580707,
+     "se": 0.355025,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
+     "sr": -0.122496,
+     "se": 0.291155,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.532898,
-     "se": 0.351382,
-     "sessions": 2338
+     "sr": -0.5418,
+     "se": 0.351749,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.256367,
-     "se": 0.336278,
-     "sessions": 2258
+     "sr": -0.256069,
+     "se": 0.335875,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.163613,
-     "se": 0.291024,
-     "sessions": 3018
+     "sr": -0.170114,
+     "se": 0.290945,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
+     "sr": -0.574408,
+     "se": 0.313086,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.827834,
-     "se": 0.380944,
-     "sessions": 2338
+     "sr": 0.822965,
+     "se": 0.379975,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
+     "sr": -0.00356877,
+     "se": 0.29007,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.269551,
-     "se": 0.334732,
-     "sessions": 2338
+     "sr": -0.278943,
+     "se": 0.334797,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.150949,
-     "se": 0.332765,
-     "sessions": 2258
+     "sr": -0.150773,
+     "se": 0.332373,
+     "sessions": 2263
     }
    },
    "paired_se": {
@@ -305,59 +295,59 @@
    },
    "ic": {
     "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
+     "ic": -0.117553,
+     "t": -1.70443,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.357465,
-     "t": 4.33712,
-     "sessions": 2230
+     "ic": 0.353212,
+     "t": 4.27812,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
+     "ic": 0.0884669,
+     "t": 1.31001,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0624035,
-     "t": 0.863131,
-     "sessions": 2230
+     "ic": 0.0633592,
+     "t": 0.877239,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0294237,
-     "t": -0.378644,
-     "sessions": 2177
+     "ic": -0.0298512,
+     "t": -0.384718,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.113104,
+     "mean": -0.116484,
      "low": -0.200441,
      "high": -0.0541726,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.356339,
+     "mean": 0.352143,
      "low": 0.294405,
      "high": 0.392831,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
+     "mean": 0.0890202,
+     "low": 0.0126327,
      "high": 0.177262,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0632351,
+     "mean": 0.0641397,
      "low": -0.0437117,
-     "high": 0.131602,
+     "high": 0.135367,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0259846,
-     "low": -0.0906753,
+     "mean": -0.026288,
+     "low": -0.0928157,
      "high": 0.0108729,
      "fewest_sessions": 103
     }
@@ -395,100 +385,34 @@
    },
    "from_first_estimate": {
     "book": {
-     "sr": -0.362661,
-     "se": 0.346424,
-     "sessions": 2240
+     "sr": -0.370713,
+     "se": 0.346524,
+     "sessions": 2245
     },
     "USD outright": {
-     "sr": -0.940845,
-     "se": 0.355769,
-     "sessions": 2874
+     "sr": -0.944767,
+     "se": 0.355923,
+     "sessions": 2879
     },
     "GBP outright": {
-     "sr": 0.640723,
-     "se": 0.376465,
-     "sessions": 2149
+     "sr": 0.635755,
+     "se": 0.37554,
+     "sessions": 2154
     },
     "USD 2s10s": {
-     "sr": -0.0797484,
-     "se": 0.296674,
-     "sessions": 2874
+     "sr": -0.0773754,
+     "se": 0.296396,
+     "sessions": 2879
     },
     "GBP 2s10s": {
-     "sr": -0.362217,
-     "se": 0.354038,
-     "sessions": 2149
+     "sr": -0.372007,
+     "se": 0.35423,
+     "sessions": 2154
     },
     "GBP - USD 2y": {
-     "sr": -0.202412,
-     "se": 0.346769,
-     "sessions": 2098
-    }
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.10346,
-      "se": 1.35546,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.51413,
-      "se": 1.54929,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.528719,
-      "se": 0.81104,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.58402,
-      "se": 1.14384,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.1474,
-      "se": 0.41126,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.134069,
-      "se": 0.374909,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.409192,
-      "se": 0.388607,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.710164,
-      "se": 0.417846,
-      "sessions": 1773
-     }
+     "sr": -0.20216,
+     "se": 0.346328,
+     "sessions": 2103
     }
    }
   },
@@ -497,262 +421,262 @@
    "label": "HLW, real time",
    "net": {
     "book": {
-     "sr": -0.547749,
-     "se": 0.315506,
-     "sessions": 2914
+     "sr": -0.553787,
+     "se": 0.315699,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.733601,
-     "se": 0.33139,
-     "sessions": 2914
+     "sr": -0.737291,
+     "se": 0.331467,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.63566,
-     "se": 0.367262,
-     "sessions": 2252
+     "sr": 0.630834,
+     "se": 0.366395,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.160119,
-     "se": 0.296043,
-     "sessions": 2914
+     "sr": -0.157691,
+     "se": 0.29574,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.43444,
-     "se": 0.350484,
-     "sessions": 2252
+     "sr": -0.443805,
+     "se": 0.35076,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.177537,
-     "se": 0.337926,
-     "sessions": 2199
+     "sr": -0.177325,
+     "se": 0.337517,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.0936861,
-     "se": 0.294854,
-     "sessions": 2914
+     "sr": -0.100523,
+     "se": 0.294706,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.427106,
-     "se": 0.30729,
-     "sessions": 2914
+     "sr": -0.431153,
+     "se": 0.307278,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.858563,
-     "se": 0.391877,
-     "sessions": 2252
+     "sr": 0.853522,
+     "se": 0.390833,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.0262094,
-     "se": 0.294214,
-     "sessions": 2914
+     "sr": -0.0240018,
+     "se": 0.293961,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.174778,
-     "se": 0.337581,
-     "sessions": 2252
+     "sr": -0.184648,
+     "se": 0.337509,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.0778306,
-     "se": 0.335802,
-     "sessions": 2199
+     "sr": -0.0777379,
+     "se": 0.3354,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.546828,
-     "se": 0.309955,
-     "sessions": 3018
+     "sr": -0.552725,
+     "se": 0.310142,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.753153,
-     "se": 0.328909,
-     "sessions": 2992
+     "sr": -0.756753,
+     "se": 0.32899,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.585337,
-     "se": 0.355808,
-     "sessions": 2338
+     "sr": 0.580707,
+     "se": 0.355025,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.180193,
-     "se": 0.292651,
-     "sessions": 2992
+     "sr": -0.177774,
+     "se": 0.292351,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.532898,
-     "se": 0.351382,
-     "sessions": 2338
+     "sr": -0.5418,
+     "se": 0.351749,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.182387,
-     "se": 0.333625,
-     "sessions": 2258
+     "sr": -0.182175,
+     "se": 0.333231,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.0751421,
-     "se": 0.289504,
-     "sessions": 3018
+     "sr": -0.0818537,
+     "se": 0.289347,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.382012,
-     "se": 0.300712,
-     "sessions": 2992
+     "sr": -0.386043,
+     "se": 0.300685,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.827834,
-     "se": 0.380944,
-     "sessions": 2338
+     "sr": 0.822965,
+     "se": 0.379975,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.0476182,
-     "se": 0.290468,
-     "sessions": 2992
+     "sr": -0.0454133,
+     "se": 0.290218,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.269551,
-     "se": 0.334732,
-     "sessions": 2338
+     "sr": -0.278943,
+     "se": 0.334797,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.0764956,
-     "se": 0.331369,
-     "sessions": 2258
+     "sr": -0.0764067,
+     "se": 0.330982,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.138722,
-    "USD outright": 0.17932,
+    "book": 0.138486,
+    "USD outright": 0.179128,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.112014,
+    "USD 2s10s": 0.111823,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.0971488
+    "GBP - USD 2y": 0.097033
    },
    "change": {
-    "book": 0.0828876,
-    "USD outright": 0.204754,
+    "book": 0.0826885,
+    "USD outright": 0.204916,
     "GBP outright": 0.0,
-    "USD 2s10s": -0.0568001,
+    "USD 2s10s": -0.0567607,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.0752006
+    "GBP - USD 2y": 0.075111
    },
    "paired_se_newey_west": {
-    "book": 0.121002,
-    "USD outright": 0.162426,
+    "book": 0.120796,
+    "USD outright": 0.162253,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.0843635,
+    "USD 2s10s": 0.0842201,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.0873843
+    "GBP - USD 2y": 0.087281
    },
    "ic": {
     "USD outright": {
-     "ic": -0.108229,
-     "t": -1.5929,
-     "sessions": 2892
+     "ic": -0.111626,
+     "t": -1.64265,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.357465,
-     "t": 4.33712,
-     "sessions": 2230
+     "ic": 0.353212,
+     "t": 4.27812,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0994291,
-     "t": 1.49543,
-     "sessions": 2892
+     "ic": 0.0988356,
+     "t": 1.48789,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0624035,
-     "t": 0.863131,
-     "sessions": 2230
+     "ic": 0.0633592,
+     "t": 0.877239,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0321131,
-     "t": -0.41048,
-     "sessions": 2177
+     "ic": -0.0327281,
+     "t": -0.418913,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.109174,
+     "mean": -0.112382,
      "low": -0.178347,
      "high": -0.050725,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.356339,
+     "mean": 0.352143,
      "low": 0.294405,
      "high": 0.392831,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.101563,
-     "low": 0.0390855,
-     "high": 0.179996,
+     "mean": 0.101104,
+     "low": 0.0247381,
+     "high": 0.179603,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0632351,
+     "mean": 0.0641397,
      "low": -0.0437117,
-     "high": 0.131602,
+     "high": 0.135367,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0288363,
-     "low": -0.076699,
+     "mean": -0.0293508,
+     "low": -0.0792868,
      "high": 0.0177152,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3719,
-     "mean_change_bp": 3.88088,
-     "sd_change_bp": 7.95408,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 18.5191,
+     "sessions": 3974,
+     "z_sessions": 3724,
+     "mean_change_bp": 3.88268,
+     "sd_change_bp": 7.94923,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 18.5143,
      "latest_change_bp": 5.31001,
-     "corr_z": 0.962094,
-     "sign_changes": 0.0771713,
-     "rstar_offset_mean": -0.172159,
-     "rstar_offset_sd": 0.292283,
+     "corr_z": 0.962251,
+     "sign_changes": 0.0770677,
+     "rstar_offset_mean": -0.172183,
+     "rstar_offset_sd": 0.2921,
      "bp_per_pp": -27.75,
-     "floored_base": 0.246158,
-     "floored_row": 0.246158,
+     "floored_base": 0.245848,
+     "floored_row": 0.245848,
      "floored_differ": 0.0,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.09849,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 1981,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.0983213,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 1986,
      "floor_free_window": "730D",
      "floor_free_max_dz": 2.40133
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.115085,
-     "counted": 0.146877
+     "all": 0.11493,
+     "counted": 0.146626
     },
     "GBP outright": {
      "all": 0.0,
      "counted": 0.0
     },
     "USD 2s10s": {
-     "all": 0.0965696,
-     "counted": 0.114962
+     "all": 0.0964306,
+     "counted": 0.114765
     },
     "GBP 2s10s": {
      "all": 0.0,
      "counted": 0.0
     },
     "GBP - USD 2y": {
-     "all": 0.0360088,
-     "counted": 0.0591178
+     "all": 0.0359594,
+     "counted": 0.0589837
     }
    },
    "elb_sessions": {
@@ -762,72 +686,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.28896,
-      "se": 1.43885,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.51327,
-      "se": 1.10747,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.51413,
-      "se": 1.54929,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.497519,
-      "se": 0.801589,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.528719,
-      "se": 0.81104,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.40632,
-      "se": 1.07433,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.08353,
-      "se": 0.402328,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.24939,
-      "se": 0.426085,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.134069,
-      "se": 0.374909,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.302698,
-      "se": 0.326549,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.409192,
-      "se": 0.388607,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.58531,
-      "se": 0.404127,
-      "sessions": 1773
-     }
-    }
    }
   },
   "usd_rstar_constant": {
@@ -835,262 +693,262 @@
    "label": "constant 1.1",
    "net": {
     "book": {
-     "sr": -0.517571,
-     "se": 0.313294,
-     "sessions": 2914
+     "sr": -0.523584,
+     "se": 0.313464,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.701068,
-     "se": 0.328329,
-     "sessions": 2914
+     "sr": -0.705045,
+     "se": 0.328423,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.63566,
-     "se": 0.367262,
-     "sessions": 2252
+     "sr": 0.630834,
+     "se": 0.366395,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.0837895,
-     "se": 0.294679,
-     "sessions": 2914
+     "sr": -0.0814628,
+     "se": 0.294406,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.43444,
-     "se": 0.350484,
-     "sessions": 2252
+     "sr": -0.443805,
+     "se": 0.35076,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.148447,
-     "se": 0.337137,
-     "sessions": 2199
+     "sr": -0.14827,
+     "se": 0.33673,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.0576912,
-     "se": 0.294454,
-     "sessions": 2914
+     "sr": -0.0644979,
+     "se": 0.29427,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.362474,
-     "se": 0.303676,
-     "sessions": 2914
+     "sr": -0.36686,
+     "se": 0.30365,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.858563,
-     "se": 0.391877,
-     "sessions": 2252
+     "sr": 0.853522,
+     "se": 0.390833,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0323713,
-     "se": 0.294241,
-     "sessions": 2914
+     "sr": 0.0345056,
+     "se": 0.294006,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.174778,
-     "se": 0.337581,
-     "sessions": 2252
+     "sr": -0.184648,
+     "se": 0.337509,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.0490533,
-     "se": 0.335496,
-     "sessions": 2199
+     "sr": -0.0489949,
+     "se": 0.335096,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.504889,
-     "se": 0.311012,
-     "sessions": 2940
+     "sr": -0.510877,
+     "se": 0.311174,
+     "sessions": 2945
     },
     "USD outright": {
-     "sr": -0.701068,
-     "se": 0.328329,
-     "sessions": 2914
+     "sr": -0.705045,
+     "se": 0.328423,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.585337,
-     "se": 0.355808,
-     "sessions": 2338
+     "sr": 0.580707,
+     "se": 0.355025,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.0837895,
-     "se": 0.294679,
-     "sessions": 2914
+     "sr": -0.0814628,
+     "se": 0.294406,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.532898,
-     "se": 0.351382,
-     "sessions": 2338
+     "sr": -0.5418,
+     "se": 0.351749,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.153796,
-     "se": 0.332836,
-     "sessions": 2258
+     "sr": -0.153618,
+     "se": 0.332445,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.0433228,
-     "se": 0.293043,
-     "sessions": 2940
+     "sr": -0.0501034,
+     "se": 0.292847,
+     "sessions": 2945
     },
     "USD outright": {
-     "sr": -0.362474,
-     "se": 0.303676,
-     "sessions": 2914
+     "sr": -0.36686,
+     "se": 0.30365,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.827834,
-     "se": 0.380944,
-     "sessions": 2338
+     "sr": 0.822965,
+     "se": 0.379975,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": 0.0323713,
-     "se": 0.294241,
-     "sessions": 2914
+     "sr": 0.0345056,
+     "se": 0.294006,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.269551,
-     "se": 0.334732,
-     "sessions": 2338
+     "sr": -0.278943,
+     "se": 0.334797,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.0481112,
-     "se": 0.331076,
-     "sessions": 2258
+     "sr": -0.0480553,
+     "se": 0.330691,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.146556,
-    "USD outright": 0.142367,
+    "book": 0.146306,
+    "USD outright": 0.142214,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.203602,
+    "USD 2s10s": 0.203255,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.115222
+    "GBP - USD 2y": 0.115085
    },
    "change": {
-    "book": 0.113066,
-    "USD outright": 0.237287,
+    "book": 0.112892,
+    "USD outright": 0.237162,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.0195292,
+    "USD 2s10s": 0.0194675,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.104291
+    "GBP - USD 2y": 0.104166
    },
    "paired_se_newey_west": {
-    "book": 0.114576,
-    "USD outright": 0.141688,
+    "book": 0.114382,
+    "USD outright": 0.141538,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.15153,
+    "USD 2s10s": 0.151272,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.122077
+    "GBP - USD 2y": 0.121932
    },
    "ic": {
     "USD outright": {
-     "ic": -0.0588925,
-     "t": -0.843298,
-     "sessions": 2892
+     "ic": -0.0627099,
+     "t": -0.897853,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.357465,
-     "t": 4.33712,
-     "sessions": 2230
+     "ic": 0.353212,
+     "t": 4.27812,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.135864,
-     "t": 2.06336,
-     "sessions": 2892
+     "ic": 0.135339,
+     "t": 2.05746,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0624035,
-     "t": 0.863131,
-     "sessions": 2230
+     "ic": 0.0633592,
+     "t": 0.877239,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0118008,
-     "t": -0.153795,
-     "sessions": 2177
+     "ic": -0.0125654,
+     "t": -0.16401,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.0583124,
+     "mean": -0.0621098,
      "low": -0.158152,
      "high": -0.00134935,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.356339,
+     "mean": 0.352143,
      "low": 0.294405,
      "high": 0.392831,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.135566,
-     "low": 0.048136,
-     "high": 0.221403,
+     "mean": 0.135174,
+     "low": 0.0340214,
+     "high": 0.22096,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0632351,
+     "mean": 0.0641397,
      "low": -0.0437117,
-     "high": 0.131602,
+     "high": 0.135367,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0115302,
-     "low": -0.0682172,
+     "mean": -0.0124772,
+     "low": -0.0722165,
      "high": 0.023493,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3719,
-     "mean_change_bp": -3.31042,
-     "sd_change_bp": 10.4151,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 15.9841,
+     "sessions": 3974,
+     "z_sessions": 3724,
+     "mean_change_bp": -3.30276,
+     "sd_change_bp": 10.4108,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 15.9793,
      "latest_change_bp": 2.775,
-     "corr_z": 0.912132,
-     "sign_changes": 0.0930358,
-     "rstar_offset_mean": -0.0317712,
-     "rstar_offset_sd": 0.604324,
+     "corr_z": 0.912516,
+     "sign_changes": 0.0929108,
+     "rstar_offset_mean": -0.0318571,
+     "rstar_offset_sd": 0.603949,
      "bp_per_pp": -27.75,
-     "floored_base": 0.246158,
-     "floored_row": 0.26581,
-     "floored_differ": 0.0196523,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.0929993,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 1904,
+     "floored_base": 0.245848,
+     "floored_row": 0.265476,
+     "floored_differ": 0.0196276,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.09284,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 1909,
      "floor_free_window": "730D",
      "floor_free_max_dz": 1.90679
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.153536,
-     "counted": 0.181537
+     "all": 0.15333,
+     "counted": 0.181226
     },
     "GBP outright": {
      "all": 0.0,
      "counted": 0.0
     },
     "USD 2s10s": {
-     "all": 0.196887,
-     "counted": 0.223747
+     "all": 0.196603,
+     "counted": 0.223364
     },
     "GBP 2s10s": {
      "all": 0.0,
      "counted": 0.0
     },
     "GBP - USD 2y": {
-     "all": 0.0604728,
-     "counted": 0.0995907
+     "all": 0.0603898,
+     "counted": 0.0993648
     }
    },
    "elb_sessions": {
@@ -1100,72 +958,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.09049,
-      "se": 1.34972,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.74283,
-      "se": 1.20008,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.51413,
-      "se": 1.54929,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.492995,
-      "se": 0.800789,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.528719,
-      "se": 0.81104,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.51793,
-      "se": 1.11754,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.00733,
-      "se": 0.3921,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.0748,
-      "se": 0.401074,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.134069,
-      "se": 0.374909,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.210785,
-      "se": 0.322844,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.409192,
-      "se": 0.388607,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.576085,
-      "se": 0.403202,
-      "sessions": 1773
-     }
-    }
    }
   },
   "gbp_rstar_low": {
@@ -1173,237 +965,237 @@
    "label": "constant -2.6",
    "net": {
     "book": {
-     "sr": -0.607576,
-     "se": 0.320212,
-     "sessions": 2914
+     "sr": -0.610263,
+     "se": 0.320166,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
+     "sr": -0.942207,
+     "se": 0.35318,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.437301,
-     "se": 0.350628,
-     "sessions": 2252
+     "sr": 0.432712,
+     "se": 0.349927,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
+     "sr": -0.10093,
+     "se": 0.294666,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.512408,
-     "se": 0.356346,
-     "sessions": 2252
+     "sr": -0.511851,
+     "se": 0.355914,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.1374,
-     "se": 0.336873,
-     "sessions": 2199
+     "sr": -0.137237,
+     "se": 0.336468,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.138489,
-     "se": 0.295617,
-     "sessions": 2914
+     "sr": -0.141703,
+     "se": 0.295436,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
+     "sr": -0.626604,
+     "se": 0.32148,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.692956,
-     "se": 0.373031,
-     "sessions": 2252
+     "sr": 0.688093,
+     "se": 0.37212,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
+     "sr": 0.0190707,
+     "se": 0.293945,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.237518,
-     "se": 0.339724,
-     "sessions": 2252
+     "sr": -0.23726,
+     "se": 0.339345,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.0280617,
-     "se": 0.335361,
-     "sessions": 2199
+     "sr": -0.0280283,
+     "se": 0.334961,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.618801,
-     "se": 0.316927,
-     "sessions": 2992
+     "sr": -0.621432,
+     "se": 0.316887,
+     "sessions": 2997
     },
     "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
+     "sr": -0.959412,
+     "se": 0.350523,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.437301,
-     "se": 0.350628,
-     "sessions": 2252
+     "sr": 0.432712,
+     "se": 0.349927,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
+     "sr": -0.122496,
+     "se": 0.291155,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.512408,
-     "se": 0.356346,
-     "sessions": 2252
+     "sr": -0.511851,
+     "se": 0.355914,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.1374,
-     "se": 0.336873,
-     "sessions": 2199
+     "sr": -0.137237,
+     "se": 0.336468,
+     "sessions": 2204
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.133802,
-     "se": 0.291646,
-     "sessions": 2992
+     "sr": -0.136972,
+     "se": 0.291471,
+     "sessions": 2997
     },
     "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
+     "sr": -0.574408,
+     "se": 0.313086,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.692956,
-     "se": 0.373031,
-     "sessions": 2252
+     "sr": 0.688093,
+     "se": 0.37212,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
+     "sr": -0.00356877,
+     "se": 0.29007,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.237518,
-     "se": 0.339724,
-     "sessions": 2252
+     "sr": -0.23726,
+     "se": 0.339345,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.0280617,
-     "se": 0.335361,
-     "sessions": 2199
+     "sr": -0.0280283,
+     "se": 0.334961,
+     "sessions": 2204
     }
    },
    "paired_se": {
-    "book": 0.118468,
+    "book": 0.118286,
     "USD outright": 0.0,
-    "GBP outright": 0.250633,
+    "GBP outright": 0.250317,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.164578,
-    "GBP - USD 2y": 0.1718
+    "GBP 2s10s": 0.164706,
+    "GBP - USD 2y": 0.171595
    },
    "change": {
-    "book": 0.0230603,
+    "book": 0.0262124,
     "USD outright": 0.0,
-    "GBP outright": -0.198359,
+    "GBP outright": -0.198122,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": -0.077968,
-    "GBP - USD 2y": 0.115337
+    "GBP 2s10s": -0.0680462,
+    "GBP - USD 2y": 0.1152
    },
    "paired_se_newey_west": {
-    "book": 0.145805,
+    "book": 0.145688,
     "USD outright": 0.0,
-    "GBP outright": 0.320384,
+    "GBP outright": 0.319981,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.163199,
-    "GBP - USD 2y": 0.182612
+    "GBP 2s10s": 0.162788,
+    "GBP - USD 2y": 0.18238
    },
    "ic": {
     "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
+     "ic": -0.117553,
+     "t": -1.70443,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.309463,
-     "t": 3.76186,
-     "sessions": 2230
+     "ic": 0.305812,
+     "t": 3.71184,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
+     "ic": 0.0884669,
+     "t": 1.31001,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": -0.0289361,
-     "t": -0.406616,
-     "sessions": 2230
+     "ic": -0.0291508,
+     "t": -0.409918,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.00315812,
-     "t": -0.040239,
-     "sessions": 2177
+     "ic": -0.00390398,
+     "t": -0.0498192,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.113104,
+     "mean": -0.116484,
      "low": -0.200441,
      "high": -0.0541726,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.308745,
-     "low": 0.24351,
+     "mean": 0.304967,
+     "low": 0.23194,
      "high": 0.362733,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
+     "mean": 0.0890202,
+     "low": 0.0126327,
      "high": 0.177262,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": -0.0273526,
+     "mean": -0.0274857,
      "low": -0.160779,
      "high": 0.0498123,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.00286179,
-     "low": -0.0721754,
+     "mean": -0.00348714,
+     "low": -0.0757309,
      "high": 0.0419431,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": 13.5153,
-     "sd_change_bp": 13.3966,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 132.436,
+     "sessions": 4112,
+     "z_sessions": 3862,
+     "mean_change_bp": 13.5327,
+     "sd_change_bp": 13.3976,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 134.897,
      "latest_change_bp": 27.75,
-     "corr_z": 0.883198,
-     "sign_changes": 0.123671,
+     "corr_z": 0.883277,
+     "sign_changes": 0.123511,
      "rstar_offset_mean": -1.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": -27.75,
-     "floored_base": 0.469929,
-     "floored_row": 0.575359,
-     "floored_differ": 0.10543,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.123446,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.226021,
+     "floored_base": 0.469358,
+     "floored_row": 0.57466,
+     "floored_differ": 0.105302,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.123172,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.225521,
      "floor_free": 185,
      "floor_free_window": "730D",
      "floor_free_max_dz": 5.32907e-15
@@ -1415,20 +1207,20 @@
      "counted": 0.0
     },
     "GBP outright": {
-     "all": 0.104745,
-     "counted": 0.164742
+     "all": 0.104609,
+     "counted": 0.164377
     },
     "USD 2s10s": {
      "all": 0.0,
      "counted": 0.0
     },
     "GBP 2s10s": {
-     "all": 0.124203,
-     "counted": 0.178064
+     "all": 0.125415,
+     "counted": 0.179885
     },
     "GBP - USD 2y": {
-     "all": 0.0860363,
-     "counted": 0.13779
+     "all": 0.0859182,
+     "counted": 0.137477
     }
    },
    "elb_sessions": {
@@ -1438,72 +1230,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.14346,
-      "se": 1.37327,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.67567,
-      "se": 1.62547,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.551195,
-      "se": 0.815347,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.44316,
-      "se": 1.08841,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.14378,
-      "se": 0.410745,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": -0.16016,
-      "se": 0.375622,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.502509,
-      "se": 0.39616,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.546781,
-      "se": 0.400347,
-      "sessions": 1773
-     }
-    }
    }
   },
   "gbp_rstar_high": {
@@ -1511,240 +1237,240 @@
    "label": "constant -0.6",
    "net": {
     "book": {
-     "sr": -0.636987,
-     "se": 0.322676,
-     "sessions": 2914
+     "sr": -0.642883,
+     "se": 0.322912,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
+     "sr": -0.942207,
+     "se": 0.35318,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.44591,
-     "se": 0.351236,
-     "sessions": 2252
+     "sr": 0.441504,
+     "se": 0.350542,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
+     "sr": -0.10093,
+     "se": 0.294666,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.350795,
-     "se": 0.345185,
-     "sessions": 2252
+     "sr": -0.360053,
+     "se": 0.345344,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.265285,
-     "se": 0.341143,
-     "sessions": 2199
+     "sr": -0.264969,
+     "se": 0.340722,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.184725,
-     "se": 0.296709,
-     "sessions": 2914
+     "sr": -0.191373,
+     "se": 0.296643,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
+     "sr": -0.626604,
+     "se": 0.32148,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.67153,
-     "se": 0.370826,
-     "sessions": 2252
+     "sr": 0.666898,
+     "se": 0.369954,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
+     "sr": 0.0190707,
+     "se": 0.293945,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.0725762,
-     "se": 0.335473,
-     "sessions": 2252
+     "sr": -0.082315,
+     "se": 0.335234,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.162184,
-     "se": 0.337492,
-     "sessions": 2199
+     "sr": -0.161991,
+     "se": 0.337085,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.638142,
-     "se": 0.313957,
-     "sessions": 3080
+     "sr": -0.64382,
+     "se": 0.314183,
+     "sessions": 3085
     },
     "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
+     "sr": -0.959412,
+     "se": 0.350523,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.374957,
-     "se": 0.334307,
-     "sessions": 2420
+     "sr": 0.370851,
+     "se": 0.33373,
+     "sessions": 2425
     },
     "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
+     "sr": -0.122496,
+     "se": 0.291155,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.406663,
-     "se": 0.33629,
-     "sessions": 2420
+     "sr": -0.415366,
+     "se": 0.336505,
+     "sessions": 2425
     },
     "GBP - USD 2y": {
-     "sr": -0.301334,
-     "se": 0.337047,
-     "sessions": 2275
+     "sr": -0.300986,
+     "se": 0.336641,
+     "sessions": 2280
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.16755,
-     "se": 0.288173,
-     "sessions": 3080
+     "sr": -0.173987,
+     "se": 0.288102,
+     "sessions": 3085
     },
     "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
+     "sr": -0.574408,
+     "se": 0.313086,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.626514,
-     "se": 0.353433,
-     "sessions": 2420
+     "sr": 0.622158,
+     "se": 0.352674,
+     "sessions": 2425
     },
     "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
+     "sr": -0.00356877,
+     "se": 0.29007,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.138455,
-     "se": 0.324739,
-     "sessions": 2420
+     "sr": -0.147593,
+     "se": 0.324621,
+     "sessions": 2425
     },
     "GBP - USD 2y": {
-     "sr": -0.197718,
-     "se": 0.332852,
-     "sessions": 2275
+     "sr": -0.19749,
+     "se": 0.332461,
+     "sessions": 2280
     }
    },
    "paired_se": {
-    "book": 0.0826197,
+    "book": 0.0824798,
     "USD outright": 0.0,
-    "GBP outright": 0.146094,
+    "GBP outright": 0.14591,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.186612,
-    "GBP - USD 2y": 0.0792375
+    "GBP 2s10s": 0.186296,
+    "GBP - USD 2y": 0.079143
    },
    "change": {
-    "book": -0.00635032,
+    "book": -0.00640772,
     "USD outright": 0.0,
-    "GBP outright": -0.18975,
+    "GBP outright": -0.18933,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.0836449,
-    "GBP - USD 2y": -0.0125474
+    "GBP 2s10s": 0.0837519,
+    "GBP - USD 2y": -0.0125324
    },
    "paired_se_newey_west": {
-    "book": 0.0693324,
+    "book": 0.069215,
     "USD outright": 0.0,
-    "GBP outright": 0.125676,
+    "GBP outright": 0.12552,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.171669,
-    "GBP - USD 2y": 0.0496638
+    "GBP 2s10s": 0.171376,
+    "GBP - USD 2y": 0.0496047
    },
    "ic": {
     "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
+     "ic": -0.117553,
+     "t": -1.70443,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.341455,
-     "t": 4.20952,
-     "sessions": 2230
+     "ic": 0.336988,
+     "t": 4.14616,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
+     "ic": 0.0884669,
+     "t": 1.31001,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0926342,
-     "t": 1.29228,
-     "sessions": 2230
+     "ic": 0.0942387,
+     "t": 1.31598,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0358777,
-     "t": -0.4707,
-     "sessions": 2177
+     "ic": -0.0359797,
+     "t": -0.472684,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.113104,
+     "mean": -0.116484,
      "low": -0.200441,
      "high": -0.0541726,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.340868,
+     "mean": 0.336486,
      "low": 0.292924,
      "high": 0.368466,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
+     "mean": 0.0890202,
+     "low": 0.0126327,
      "high": 0.177262,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0947003,
+     "mean": 0.0960412,
      "low": 0.000195929,
-     "high": 0.176341,
+     "high": 0.183272,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0341181,
-     "low": -0.0979942,
+     "mean": -0.0340168,
+     "low": -0.0976778,
      "high": -0.00254988,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": -15.0959,
-     "sd_change_bp": 13.6579,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 76.9365,
+     "sessions": 4112,
+     "z_sessions": 3862,
+     "mean_change_bp": -15.1113,
+     "sd_change_bp": 13.6567,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 79.3965,
      "latest_change_bp": -27.75,
-     "corr_z": 0.960311,
-     "sign_changes": 0.0342235,
+     "corr_z": 0.960337,
+     "sign_changes": 0.0341792,
      "rstar_offset_mean": 1.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": -27.75,
-     "floored_base": 0.469929,
-     "floored_row": 0.43852,
-     "floored_differ": 0.0314098,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.0479574,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0501776,
-     "floor_free": 1087,
+     "floored_base": 0.469358,
+     "floored_row": 0.437986,
+     "floored_differ": 0.0313716,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.0478511,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0500665,
+     "floor_free": 1092,
      "floor_free_window": "730D",
-     "floor_free_max_dz": 1.42109e-13
+     "floor_free_max_dz": 8.52651e-14
     }
    },
    "side_changes": {
@@ -1753,20 +1479,20 @@
      "counted": 0.0
     },
     "GBP outright": {
-     "all": 0.0697433,
-     "counted": 0.0870337
+     "all": 0.069653,
+     "counted": 0.0868409
     },
     "USD 2s10s": {
      "all": 0.0,
      "counted": 0.0
     },
     "GBP 2s10s": {
-     "all": 0.131688,
-     "counted": 0.202487
+     "all": 0.131506,
+     "counted": 0.202038
     },
     "GBP - USD 2y": {
-     "all": 0.0398571,
-     "counted": 0.0409277
+     "all": 0.0398024,
+     "counted": 0.0408348
     }
    },
    "elb_sessions": {
@@ -1776,1762 +1502,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.9583,
-      "se": 1.29177,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.43574,
-      "se": 1.51274,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.620881,
-      "se": 0.829674,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.49897,
-      "se": 1.11008,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.12316,
-      "se": 0.407832,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": -0.0530154,
-      "se": 0.373498,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.276829,
-      "se": 0.380379,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.682334,
-      "se": 0.4146,
-      "sessions": 1773
-     }
-    }
-   }
-  },
-  "gbp_rstar_average": {
-   "choice": "r* (GBP)",
-   "label": "average real Bank Rate, real time",
-   "net": {
-    "book": {
-     "sr": -0.61547,
-     "se": 0.320864,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.639487,
-     "se": 0.367634,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.444085,
-     "se": 0.351162,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.196512,
-     "se": 0.338516,
-     "sessions": 2199
-    }
-   },
-   "gross": {
-    "book": {
-     "sr": -0.168616,
-     "se": 0.296293,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.872863,
-     "se": 0.393646,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.190329,
-     "se": 0.338053,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.0983627,
-     "se": 0.336105,
-     "sessions": 2199
-    }
-   },
-   "own": {
-    "book": {
-     "sr": -0.625468,
-     "se": 0.317055,
-     "sessions": 3000
-    },
-    "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.623749,
-     "se": 0.360786,
-     "sessions": 2319
-    },
-    "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.527831,
-     "se": 0.352403,
-     "sessions": 2319
-    },
-    "GBP - USD 2y": {
-     "sr": -0.201051,
-     "se": 0.334212,
-     "sessions": 2258
-    }
-   },
-   "own_gross": {
-    "book": {
-     "sr": -0.163284,
-     "se": 0.291888,
-     "sessions": 3000
-    },
-    "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.86013,
-     "se": 0.386365,
-     "sessions": 2319
-    },
-    "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.268463,
-     "se": 0.336053,
-     "sessions": 2319
-    },
-    "GBP - USD 2y": {
-     "sr": -0.0967465,
-     "se": 0.331658,
-     "sessions": 2258
-    }
-   },
-   "paired_se": {
-    "book": 0.0481958,
-    "USD outright": 0.0,
-    "GBP outright": 0.0694598,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.0879562,
-    "GBP - USD 2y": 0.0693683
-   },
-   "change": {
-    "book": 0.0151657,
-    "USD outright": 0.0,
-    "GBP outright": 0.00382666,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": -0.00964461,
-    "GBP - USD 2y": 0.0562259
-   },
-   "paired_se_newey_west": {
-    "book": 0.0361768,
-    "USD outright": 0.0,
-    "GBP outright": 0.0619844,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.0741176,
-    "GBP - USD 2y": 0.0635104
-   },
-   "ic": {
-    "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
-    },
-    "GBP outright": {
-     "ic": 0.36023,
-     "t": 4.34115,
-     "sessions": 2230
-    },
-    "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
-    },
-    "GBP 2s10s": {
-     "ic": 0.0641664,
-     "t": 0.885409,
-     "sessions": 2230
-    },
-    "GBP - USD 2y": {
-     "ic": -0.0229902,
-     "t": -0.296928,
-     "sessions": 2177
-    }
-   },
-   "ic_offsets": {
-    "USD outright": {
-     "mean": -0.113104,
-     "low": -0.200441,
-     "high": -0.0541726,
-     "fewest_sessions": 137
-    },
-    "GBP outright": {
-     "mean": 0.359386,
-     "low": 0.295775,
-     "high": 0.396648,
-     "fewest_sessions": 106
-    },
-    "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
-     "high": 0.177262,
-     "fewest_sessions": 137
-    },
-    "GBP 2s10s": {
-     "mean": 0.0636386,
-     "low": -0.043359,
-     "high": 0.129637,
-     "fewest_sessions": 106
-    },
-    "GBP - USD 2y": {
-     "mean": -0.0215906,
-     "low": -0.08772,
-     "high": 0.0290823,
-     "fewest_sessions": 103
-    }
-   },
-   "moves": {
-    "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": 3.39132,
-     "sd_change_bp": 4.91779,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 104.02,
-     "latest_change_bp": -0.666457,
-     "corr_z": 0.997134,
-     "sign_changes": 0.0181488,
-     "rstar_offset_mean": -0.464257,
-     "rstar_offset_sd": 0.433444,
-     "bp_per_pp": -27.75,
-     "floored_base": 0.469929,
-     "floored_row": 0.475773,
-     "floored_differ": 0.00584368,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.0310835,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0728242,
-     "floor_free": 575,
-     "floor_free_window": "730D",
-     "floor_free_max_dz": 0.150839
-    }
-   },
-   "side_changes": {
-    "USD outright": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP outright": {
-     "all": 0.0357791,
-     "counted": 0.0470693
-    },
-    "USD 2s10s": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP 2s10s": {
-     "all": 0.0196839,
-     "counted": 0.0310835
-    },
-    "GBP - USD 2y": {
-     "all": 0.0145684,
-     "counted": 0.0241019
-    }
-   },
-   "elb_sessions": {
-    "USD": 977,
-    "GBP": 1789
-   },
-   "first_estimate": {
-    "USD": null,
-    "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.0417,
-      "se": 1.32818,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.58463,
-      "se": 1.5824,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.747115,
-      "se": 0.85918,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.56679,
-      "se": 1.13693,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.12329,
-      "se": 0.407852,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.119696,
-      "se": 0.37457,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.364496,
-      "se": 0.385494,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.645185,
-      "se": 0.410433,
-      "sessions": 1773
-     }
-    }
-   }
-  },
-  "gbp_rstar_bank": {
-   "choice": "r* (GBP)",
-   "label": "the Bank's own, SEP before",
-   "net": {
-    "book": {
-     "sr": -0.588773,
-     "se": 0.318688,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.547203,
-     "se": 0.35918,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.312627,
-     "se": 0.343121,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.15034,
-     "se": 0.337184,
-     "sessions": 2199
-    }
-   },
-   "gross": {
-    "book": {
-     "sr": -0.131308,
-     "se": 0.295475,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.792933,
-     "se": 0.38404,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.0371522,
-     "se": 0.335148,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.0527837,
-     "se": 0.335528,
-     "sessions": 2199
-    }
-   },
-   "own": {
-    "book": {
-     "sr": -0.654259,
-     "se": 0.313586,
-     "sessions": 3114
-    },
-    "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.404556,
-     "se": 0.325579,
-     "sessions": 2579
-    },
-    "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.441947,
-     "se": 0.335027,
-     "sessions": 2472
-    },
-    "GBP - USD 2y": {
-     "sr": -0.180481,
-     "se": 0.331013,
-     "sessions": 2293
-    }
-   },
-   "own_gross": {
-    "book": {
-     "sr": -0.165921,
-     "se": 0.286557,
-     "sessions": 3114
-    },
-    "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.694003,
-     "se": 0.348683,
-     "sessions": 2579
-    },
-    "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.16087,
-     "se": 0.321839,
-     "sessions": 2472
-    },
-    "GBP - USD 2y": {
-     "sr": -0.0769852,
-     "se": 0.328836,
-     "sessions": 2293
-    }
-   },
-   "paired_se": {
-    "book": 0.120634,
-    "USD outright": 0.0,
-    "GBP outright": 0.193671,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.288697,
-    "GBP - USD 2y": 0.126131
-   },
-   "change": {
-    "book": 0.0418636,
-    "USD outright": 0.0,
-    "GBP outright": -0.0884571,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.121813,
-    "GBP - USD 2y": 0.102397
-   },
-   "paired_se_newey_west": {
-    "book": 0.108451,
-    "USD outright": 0.0,
-    "GBP outright": 0.171842,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.251192,
-    "GBP - USD 2y": 0.10237
-   },
-   "ic": {
-    "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
-    },
-    "GBP outright": {
-     "ic": 0.33306,
-     "t": 4.28461,
-     "sessions": 2230
-    },
-    "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
-    },
-    "GBP 2s10s": {
-     "ic": 0.0978326,
-     "t": 1.36236,
-     "sessions": 2230
-    },
-    "GBP - USD 2y": {
-     "ic": -0.0650037,
-     "t": -0.847688,
-     "sessions": 2177
-    }
-   },
-   "ic_offsets": {
-    "USD outright": {
-     "mean": -0.113104,
-     "low": -0.200441,
-     "high": -0.0541726,
-     "fewest_sessions": 137
-    },
-    "GBP outright": {
-     "mean": 0.33061,
-     "low": 0.280873,
-     "high": 0.355052,
-     "fewest_sessions": 106
-    },
-    "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
-     "high": 0.177262,
-     "fewest_sessions": 137
-    },
-    "GBP 2s10s": {
-     "mean": 0.0999307,
-     "low": 0.0166008,
-     "high": 0.16176,
-     "fewest_sessions": 106
-    },
-    "GBP - USD 2y": {
-     "mean": -0.0644235,
-     "low": -0.112099,
-     "high": -0.0294886,
-     "fewest_sessions": 103
-    }
-   },
-   "moves": {
-    "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": -35.849,
-     "sd_change_bp": 30.4566,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 32.5365,
-     "latest_change_bp": -72.15,
-     "corr_z": 0.848146,
-     "sign_changes": 0.123153,
-     "rstar_offset_mean": 2.71682,
-     "rstar_offset_sd": 0.638142,
-     "bp_per_pp": -27.75,
-     "floored_base": 0.469929,
-     "floored_row": 0.364987,
-     "floored_differ": 0.104943,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.12833,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0226465,
-     "floor_free": 1087,
-     "floor_free_window": "730D",
-     "floor_free_max_dz": 0.813885
-    }
-   },
-   "side_changes": {
-    "USD outright": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP outright": {
-     "all": 0.180192,
-     "counted": 0.202931
-    },
-    "USD 2s10s": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP 2s10s": {
-     "all": 0.256169,
-     "counted": 0.349023
-    },
-    "GBP - USD 2y": {
-     "all": 0.0645959,
-     "counted": 0.0968622
-    }
-   },
-   "elb_sessions": {
-    "USD": 977,
-    "GBP": 1447
-   },
-   "first_estimate": {
-    "USD": null,
-    "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.91087,
-      "se": 1.27129,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.43574,
-      "se": 1.51274,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.741307,
-      "se": 0.857727,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.50296,
-      "se": 1.11165,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.0568,
-      "se": 0.398685,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.0711261,
-      "se": 0.373707,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.199702,
-      "se": 0.376998,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.547462,
-      "se": 0.400412,
-      "sessions": 1773
-     }
-    }
-   }
-  },
-  "gbp_rstar_bank_taylor": {
-   "choice": "r* (GBP)",
-   "label": "the Bank's own, Taylor's 2% before",
-   "net": {
-    "book": {
-     "sr": -0.569083,
-     "se": 0.317136,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.669009,
-     "se": 0.37057,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.602727,
-     "se": 0.364191,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.233646,
-     "se": 0.33984,
-     "sessions": 2199
-    }
-   },
-   "gross": {
-    "book": {
-     "sr": -0.106794,
-     "se": 0.295047,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.902048,
-     "se": 0.39732,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.354454,
-     "se": 0.345395,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.136027,
-     "se": 0.336842,
-     "sessions": 2199
-    }
-   },
-   "own": {
-    "book": {
-     "sr": -0.628953,
-     "se": 0.311482,
-     "sessions": 3114
-    },
-    "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.475651,
-     "se": 0.32791,
-     "sessions": 2616
-    },
-    "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.68573,
-     "se": 0.352755,
-     "sessions": 2509
-    },
-    "GBP - USD 2y": {
-     "sr": -0.277855,
-     "se": 0.33196,
-     "sessions": 2330
-    }
-   },
-   "own_gross": {
-    "book": {
-     "sr": -0.13616,
-     "se": 0.285921,
-     "sessions": 3114
-    },
-    "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.773831,
-     "se": 0.354287,
-     "sessions": 2616
-    },
-    "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.427444,
-     "se": 0.331591,
-     "sessions": 2509
-    },
-    "GBP - USD 2y": {
-     "sr": -0.170777,
-     "se": 0.328099,
-     "sessions": 2330
-    }
-   },
-   "paired_se": {
-    "book": 0.14409,
-    "USD outright": 0.0,
-    "GBP outright": 0.263155,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.277567,
-    "GBP - USD 2y": 0.143112
-   },
-   "change": {
-    "book": 0.0615536,
-    "USD outright": 0.0,
-    "GBP outright": 0.0333489,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": -0.168287,
-    "GBP - USD 2y": 0.0190914
-   },
-   "paired_se_newey_west": {
-    "book": 0.144311,
-    "USD outright": 0.0,
-    "GBP outright": 0.218171,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.304899,
-    "GBP - USD 2y": 0.114701
-   },
-   "ic": {
-    "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
-    },
-    "GBP outright": {
-     "ic": 0.32829,
-     "t": 4.49486,
-     "sessions": 2230
-    },
-    "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
-    },
-    "GBP 2s10s": {
-     "ic": 0.028408,
-     "t": 0.374507,
-     "sessions": 2230
-    },
-    "GBP - USD 2y": {
-     "ic": -0.0712926,
-     "t": -0.939244,
-     "sessions": 2177
-    }
-   },
-   "ic_offsets": {
-    "USD outright": {
-     "mean": -0.113104,
-     "low": -0.200441,
-     "high": -0.0541726,
-     "fewest_sessions": 137
-    },
-    "GBP outright": {
-     "mean": 0.32617,
-     "low": 0.264781,
-     "high": 0.350634,
-     "fewest_sessions": 106
-    },
-    "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
-     "high": 0.177262,
-     "fewest_sessions": 137
-    },
-    "GBP 2s10s": {
-     "mean": 0.0281557,
-     "low": -0.0619543,
-     "high": 0.100537,
-     "fewest_sessions": 106
-    },
-    "GBP - USD 2y": {
-     "mean": -0.0693763,
-     "low": -0.110477,
-     "high": -0.0320366,
-     "fewest_sessions": 103
-    }
-   },
-   "moves": {
-    "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": -39.5496,
-     "sd_change_bp": 34.1058,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 32.5365,
-     "latest_change_bp": -72.15,
-     "corr_z": 0.803942,
-     "sign_changes": 0.16671,
-     "rstar_offset_mean": 2.88768,
-     "rstar_offset_sd": 0.710946,
-     "bp_per_pp": -27.75,
-     "floored_base": 0.469929,
-     "floored_row": 0.34356,
-     "floored_differ": 0.12637,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.203375,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0,
-     "floor_free": 1087,
-     "floor_free_window": "730D",
-     "floor_free_max_dz": 2.05533
-    }
-   },
-   "side_changes": {
-    "USD outright": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP outright": {
-     "all": 0.268343,
-     "counted": 0.337478
-    },
-    "USD 2s10s": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP 2s10s": {
-     "all": 0.289437,
-     "counted": 0.377886
-    },
-    "GBP - USD 2y": {
-     "all": 0.0835624,
-     "counted": 0.114598
-    }
-   },
-   "elb_sessions": {
-    "USD": 977,
-    "GBP": 1411
-   },
-   "first_estimate": {
-    "USD": null,
-    "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.80167,
-      "se": 1.22485,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.43574,
-      "se": 1.51274,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.969816,
-      "se": 0.921154,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.50296,
-      "se": 1.11165,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.0256,
-      "se": 0.394509,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.228429,
-      "se": 0.378073,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.506667,
-      "se": 0.396529,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.639158,
-      "se": 0.409775,
-      "sessions": 1773
-     }
-    }
-   }
-  },
-  "gbp_rstar_hlw": {
-   "choice": "r* (GBP)",
-   "label": "HLW, real time",
-   "net": {
-    "book": {
-     "sr": -0.582779,
-     "se": 0.318211,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.448278,
-     "se": 0.351405,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.256349,
-     "se": 0.340492,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.189635,
-     "se": 0.338295,
-     "sessions": 2199
-    }
-   },
-   "gross": {
-    "book": {
-     "sr": -0.127591,
-     "se": 0.295404,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.688018,
-     "se": 0.372518,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": 0.0258556,
-     "se": 0.335088,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.0884869,
-     "se": 0.33595,
-     "sessions": 2199
-    }
-   },
-   "own": {
-    "book": {
-     "sr": -0.56702,
-     "se": 0.300607,
-     "sessions": 3240
-    },
-    "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.244502,
-     "se": 0.309722,
-     "sessions": 2713
-    },
-    "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.19859,
-     "se": 0.314502,
-     "sessions": 2606
-    },
-    "GBP - USD 2y": {
-     "sr": -0.203848,
-     "se": 0.331382,
-     "sessions": 2298
-    }
-   },
-   "own_gross": {
-    "book": {
-     "sr": -0.0783887,
-     "se": 0.279444,
-     "sessions": 3240
-    },
-    "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.539333,
-     "se": 0.326635,
-     "sessions": 2713
-    },
-    "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": 0.0806514,
-     "se": 0.311952,
-     "sessions": 2606
-    },
-    "GBP - USD 2y": {
-     "sr": -0.0972355,
-     "se": 0.328767,
-     "sessions": 2298
-    }
-   },
-   "paired_se": {
-    "book": 0.128446,
-    "USD outright": 0.0,
-    "GBP outright": 0.198204,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.346369,
-    "GBP - USD 2y": 0.112677
-   },
-   "change": {
-    "book": 0.047857,
-    "USD outright": 0.0,
-    "GBP outright": -0.187382,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.178092,
-    "GBP - USD 2y": 0.0631026
-   },
-   "paired_se_newey_west": {
-    "book": 0.117139,
-    "USD outright": 0.0,
-    "GBP outright": 0.166585,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.31747,
-    "GBP - USD 2y": 0.090473
-   },
-   "ic": {
-    "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
-    },
-    "GBP outright": {
-     "ic": 0.32299,
-     "t": 4.2234,
-     "sessions": 2230
-    },
-    "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
-    },
-    "GBP 2s10s": {
-     "ic": 0.0744012,
-     "t": 1.02484,
-     "sessions": 2230
-    },
-    "GBP - USD 2y": {
-     "ic": -0.0657954,
-     "t": -0.859794,
-     "sessions": 2177
-    }
-   },
-   "ic_offsets": {
-    "USD outright": {
-     "mean": -0.113104,
-     "low": -0.200441,
-     "high": -0.0541726,
-     "fewest_sessions": 137
-    },
-    "GBP outright": {
-     "mean": 0.320835,
-     "low": 0.263783,
-     "high": 0.351692,
-     "fewest_sessions": 106
-    },
-    "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
-     "high": 0.177262,
-     "fewest_sessions": 137
-    },
-    "GBP 2s10s": {
-     "mean": 0.0761254,
-     "low": -0.00916442,
-     "high": 0.13929,
-     "fewest_sessions": 106
-    },
-    "GBP - USD 2y": {
-     "mean": -0.063697,
-     "low": -0.125008,
-     "high": -0.0284672,
-     "fewest_sessions": 103
-    }
-   },
-   "moves": {
-    "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": -50.2038,
-     "sd_change_bp": 40.9296,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 17.3733,
-     "latest_change_bp": -87.3132,
-     "corr_z": 0.835655,
-     "sign_changes": 0.117708,
-     "rstar_offset_mean": 3.27979,
-     "rstar_offset_sd": 0.235627,
-     "bp_per_pp": -27.75,
-     "floored_base": 0.469929,
-     "floored_row": 0.319211,
-     "floored_differ": 0.150718,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.112789,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0,
-     "floor_free": 1087,
-     "floor_free_window": "730D",
-     "floor_free_max_dz": 0.399084
-    }
-   },
-   "side_changes": {
-    "USD outright": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP outright": {
-     "all": 0.213119,
-     "counted": 0.190053
-    },
-    "USD 2s10s": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP 2s10s": {
-     "all": 0.35847,
-     "counted": 0.466252
-    },
-    "GBP - USD 2y": {
-     "all": 0.0574491,
-     "counted": 0.0809459
-    }
-   },
-   "elb_sessions": {
-    "USD": 977,
-    "GBP": 1311
-   },
-   "first_estimate": {
-    "USD": null,
-    "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.88566,
-      "se": 1.26048,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.33968,
-      "se": 1.46835,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.480436,
-      "se": 0.802326,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.50683,
-      "se": 1.11317,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.04387,
-      "se": 0.396945,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": -0.0113508,
-      "se": 0.373248,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.198831,
-      "se": 0.376966,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.585518,
-      "se": 0.404148,
-      "sessions": 1773
-     }
-    }
-   }
-  },
-  "gbp_rstar_sep": {
-   "choice": "r* (GBP)",
-   "label": "the FOMC's longer-run dot",
-   "net": {
-    "book": {
-     "sr": -0.543734,
-     "se": 0.315206,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.511307,
-     "se": 0.356201,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": -0.121698,
-     "se": 0.33627,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.213821,
-     "se": 0.339105,
-     "sessions": 2199
-    }
-   },
-   "gross": {
-    "book": {
-     "sr": -0.0857148,
-     "se": 0.294749,
-     "sessions": 2914
-    },
-    "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
-    },
-    "GBP outright": {
-     "sr": 0.760866,
-     "se": 0.380383,
-     "sessions": 2252
-    },
-    "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
-    },
-    "GBP 2s10s": {
-     "sr": 0.159298,
-     "se": 0.337151,
-     "sessions": 2252
-    },
-    "GBP - USD 2y": {
-     "sr": -0.11258,
-     "se": 0.336355,
-     "sessions": 2199
-    }
-   },
-   "own": {
-    "book": {
-     "sr": -0.568688,
-     "se": 0.306754,
-     "sessions": 3114
-    },
-    "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.373012,
-     "se": 0.323728,
-     "sessions": 2579
-    },
-    "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": -0.200661,
-     "se": 0.322979,
-     "sessions": 2472
-    },
-    "GBP - USD 2y": {
-     "sr": -0.2415,
-     "se": 0.333103,
-     "sessions": 2293
-    }
-   },
-   "own_gross": {
-    "book": {
-     "sr": -0.081186,
-     "se": 0.285073,
-     "sessions": 3114
-    },
-    "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
-    },
-    "GBP outright": {
-     "sr": 0.665446,
-     "se": 0.345945,
-     "sessions": 2579
-    },
-    "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
-    },
-    "GBP 2s10s": {
-     "sr": 0.0796458,
-     "se": 0.320283,
-     "sessions": 2472
-    },
-    "GBP - USD 2y": {
-     "sr": -0.134595,
-     "se": 0.329834,
-     "sessions": 2293
-    }
-   },
-   "paired_se": {
-    "book": 0.118679,
-    "USD outright": 0.0,
-    "GBP outright": 0.204817,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.271635,
-    "GBP - USD 2y": 0.118607
-   },
-   "change": {
-    "book": 0.0869026,
-    "USD outright": 0.0,
-    "GBP outright": -0.124353,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.312742,
-    "GBP - USD 2y": 0.0389169
-   },
-   "paired_se_newey_west": {
-    "book": 0.107715,
-    "USD outright": 0.0,
-    "GBP outright": 0.172107,
-    "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.255836,
-    "GBP - USD 2y": 0.0951053
-   },
-   "ic": {
-    "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
-    },
-    "GBP outright": {
-     "ic": 0.336667,
-     "t": 4.32922,
-     "sessions": 2230
-    },
-    "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
-    },
-    "GBP 2s10s": {
-     "ic": 0.100038,
-     "t": 1.39743,
-     "sessions": 2230
-    },
-    "GBP - USD 2y": {
-     "ic": -0.0587205,
-     "t": -0.762953,
-     "sessions": 2177
-    }
-   },
-   "ic_offsets": {
-    "USD outright": {
-     "mean": -0.113104,
-     "low": -0.200441,
-     "high": -0.0541726,
-     "fewest_sessions": 137
-    },
-    "GBP outright": {
-     "mean": 0.335727,
-     "low": 0.282858,
-     "high": 0.358775,
-     "fewest_sessions": 106
-    },
-    "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
-     "high": 0.177262,
-     "fewest_sessions": 137
-    },
-    "GBP 2s10s": {
-     "mean": 0.102045,
-     "low": 0.0312719,
-     "high": 0.160491,
-     "fewest_sessions": 106
-    },
-    "GBP - USD 2y": {
-     "mean": -0.0581681,
-     "low": -0.0973968,
-     "high": -0.0227995,
-     "fewest_sessions": 103
-    }
-   },
-   "moves": {
-    "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": -36.9828,
-     "sd_change_bp": 31.5121,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 26.9865,
-     "latest_change_bp": -77.7,
-     "corr_z": 0.846749,
-     "sign_changes": 0.122893,
-     "rstar_offset_mean": 2.75768,
-     "rstar_offset_sd": 0.61294,
-     "bp_per_pp": -27.75,
-     "floored_base": 0.469929,
-     "floored_row": 0.364987,
-     "floored_differ": 0.104943,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.127886,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0226465,
-     "floor_free": 1087,
-     "floor_free_window": "730D",
-     "floor_free_max_dz": 0.951825
-    }
-   },
-   "side_changes": {
-    "USD outright": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP outright": {
-     "all": 0.1916,
-     "counted": 0.222469
-    },
-    "USD 2s10s": {
-     "all": 0.0,
-     "counted": 0.0
-    },
-    "GBP 2s10s": {
-     "all": 0.247297,
-     "counted": 0.376554
-    },
-    "GBP - USD 2y": {
-     "all": 0.0568994,
-     "counted": 0.0841291
-    }
-   },
-   "elb_sessions": {
-    "USD": 977,
-    "GBP": 1447
-   },
-   "first_estimate": {
-    "USD": null,
-    "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.90581,
-      "se": 1.26912,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.43574,
-      "se": 1.51274,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.746085,
-      "se": 0.858922,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.50296,
-      "se": 1.11165,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.00359,
-      "se": 0.391611,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.0303961,
-      "se": 0.373322,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": 0.0533946,
-      "se": 0.373561,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.615449,
-      "se": 0.407236,
-      "sessions": 1773
-     }
-    }
    }
   },
   "estimated": {
@@ -3539,287 +1509,287 @@
    "label": "estimated",
    "net": {
     "book": {
-     "sr": -0.528553,
-     "se": 0.314086,
-     "sessions": 2914
+     "sr": -0.531726,
+     "se": 0.314056,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -1.02139,
-     "se": 0.362867,
-     "sessions": 2914
+     "sr": -1.02489,
+     "se": 0.36299,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.119896,
-     "se": 0.336181,
-     "sessions": 2252
+     "sr": 0.115713,
+     "se": 0.335733,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.0452779,
-     "se": 0.294314,
-     "sessions": 2914
+     "sr": -0.0419055,
+     "se": 0.294048,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.234345,
-     "se": 0.339601,
-     "sessions": 2252
+     "sr": -0.23409,
+     "se": 0.339222,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": 0.181178,
-     "se": 0.338035,
-     "sessions": 2199
+     "sr": 0.180962,
+     "se": 0.337625,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.0547479,
-     "se": 0.29443,
-     "sessions": 2914
+     "sr": -0.0587392,
+     "se": 0.294217,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.714274,
-     "se": 0.329558,
-     "sessions": 2914
+     "sr": -0.718139,
+     "se": 0.329646,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.37593,
-     "se": 0.346612,
-     "sessions": 2252
+     "sr": 0.371495,
+     "se": 0.345967,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0896049,
-     "se": 0.294753,
-     "sessions": 2914
+     "sr": 0.0925588,
+     "se": 0.294547,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": 0.0206072,
-     "se": 0.335068,
-     "sessions": 2252
+     "sr": 0.0205848,
+     "se": 0.334703,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": 0.304917,
-     "se": 0.342999,
-     "sessions": 2199
+     "sr": 0.304553,
+     "se": 0.342572,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.550666,
-     "se": 0.309267,
-     "sessions": 3037
+     "sr": -0.553738,
+     "se": 0.309247,
+     "sessions": 3042
     },
     "USD outright": {
-     "sr": -1.03566,
-     "se": 0.359829,
-     "sessions": 2992
+     "sr": -1.03908,
+     "se": 0.359951,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.0703874,
-     "se": 0.326662,
-     "sessions": 2374
+     "sr": 0.0663974,
+     "se": 0.326281,
+     "sessions": 2379
     },
     "USD 2s10s": {
-     "sr": -0.0666923,
-     "se": 0.290627,
-     "sessions": 2992
+     "sr": -0.0633115,
+     "se": 0.290359,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.278779,
-     "se": 0.332589,
-     "sessions": 2374
+     "sr": -0.278492,
+     "se": 0.332234,
+     "sessions": 2379
     },
     "GBP - USD 2y": {
-     "sr": 0.133814,
-     "se": 0.331192,
-     "sessions": 2274
+     "sr": 0.13366,
+     "se": 0.330806,
+     "sessions": 2279
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.0622986,
-     "se": 0.28847,
-     "sessions": 3037
+     "sr": -0.0661869,
+     "se": 0.288275,
+     "sessions": 3042
     },
     "USD outright": {
-     "sr": -0.663373,
-     "se": 0.320659,
-     "sessions": 2992
+     "sr": -0.667232,
+     "se": 0.320736,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.329206,
-     "se": 0.334981,
-     "sessions": 2374
+     "sr": 0.324973,
+     "se": 0.334416,
+     "sessions": 2379
     },
     "USD 2s10s": {
-     "sr": 0.0668358,
-     "se": 0.290628,
-     "sessions": 2992
+     "sr": 0.0698098,
+     "se": 0.290422,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.0297542,
-     "se": 0.326382,
-     "sessions": 2374
+     "sr": -0.0297236,
+     "se": 0.326046,
+     "sessions": 2379
     },
     "GBP - USD 2y": {
-     "sr": 0.258664,
-     "se": 0.335189,
-     "sessions": 2274
+     "sr": 0.258365,
+     "se": 0.334789,
+     "sessions": 2279
     }
    },
    "paired_se": {
-    "book": 0.210273,
-    "USD outright": 0.233503,
-    "GBP outright": 0.3236,
-    "USD 2s10s": 0.147403,
-    "GBP 2s10s": 0.263353,
-    "GBP - USD 2y": 0.240321
+    "book": 0.210001,
+    "USD outright": 0.233253,
+    "GBP outright": 0.323192,
+    "USD 2s10s": 0.148086,
+    "GBP 2s10s": 0.263163,
+    "GBP - USD 2y": 0.240035
    },
    "change": {
-    "book": 0.102083,
-    "USD outright": -0.0830352,
-    "GBP outright": -0.515764,
-    "USD 2s10s": 0.0580408,
-    "GBP 2s10s": 0.200095,
-    "GBP - USD 2y": 0.433916
+    "book": 0.10475,
+    "USD outright": -0.0826797,
+    "GBP outright": -0.515121,
+    "USD 2s10s": 0.0590248,
+    "GBP 2s10s": 0.209714,
+    "GBP - USD 2y": 0.433399
    },
    "paired_se_newey_west": {
-    "book": 0.225437,
-    "USD outright": 0.225654,
-    "GBP outright": 0.432284,
-    "USD 2s10s": 0.130726,
-    "GBP 2s10s": 0.251853,
-    "GBP - USD 2y": 0.227223
+    "book": 0.225033,
+    "USD outright": 0.225413,
+    "GBP outright": 0.431745,
+    "USD 2s10s": 0.130598,
+    "GBP 2s10s": 0.251295,
+    "GBP - USD 2y": 0.226961
    },
    "ic": {
     "USD outright": {
-     "ic": -0.186412,
-     "t": -2.90149,
-     "sessions": 2892
+     "ic": -0.189781,
+     "t": -2.95614,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.110009,
-     "t": 1.44165,
-     "sessions": 2230
+     "ic": 0.105873,
+     "t": 1.38534,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0838156,
-     "t": 1.28549,
-     "sessions": 2892
+     "ic": 0.0829075,
+     "t": 1.27258,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.132862,
-     "t": 1.8497,
-     "sessions": 2230
+     "ic": 0.132926,
+     "t": 1.85163,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": 0.0611628,
-     "t": 0.839754,
-     "sessions": 2177
+     "ic": 0.0608446,
+     "t": 0.836771,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.188482,
+     "mean": -0.191875,
      "low": -0.291807,
-     "high": -0.124153,
+     "high": -0.128412,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.108626,
-     "low": 0.0489155,
+     "mean": 0.104586,
+     "low": 0.0308979,
      "high": 0.186417,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0859967,
-     "low": 0.00460638,
+     "mean": 0.0853319,
+     "low": -0.0105779,
      "high": 0.196048,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.130527,
+     "mean": 0.130583,
      "low": 0.0431216,
-     "high": 0.21193,
+     "high": 0.214307,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": 0.0636421,
-     "low": 0.000970874,
-     "high": 0.0982296,
+     "mean": 0.0634956,
+     "low": 0.000124404,
+     "high": 0.0981756,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3719,
-     "mean_change_bp": 9.11843,
-     "sd_change_bp": 28.6021,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 23.9914,
-     "latest_change_bp": 10.7823,
-     "corr_z": 0.88351,
-     "sign_changes": 0.132025,
+     "sessions": 3974,
+     "z_sessions": 3724,
+     "mean_change_bp": 9.12091,
+     "sd_change_bp": 28.5842,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 25.5032,
+     "latest_change_bp": 12.2989,
+     "corr_z": 0.884017,
+     "sign_changes": 0.131847,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.246158,
-     "floored_row": 0.246158,
+     "floored_base": 0.245848,
+     "floored_row": 0.245848,
      "floored_differ": 0.0,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.168154,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 1981,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.167866,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 1986,
      "floor_free_window": "730D",
      "floor_free_max_dz": 1.8423
     },
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": 20.1708,
-     "sd_change_bp": 43.3066,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 115.042,
+     "sessions": 4112,
+     "z_sessions": 3862,
+     "mean_change_bp": 20.1589,
+     "sd_change_bp": 43.2816,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 117.502,
      "latest_change_bp": 10.3558,
-     "corr_z": 0.711335,
-     "sign_changes": 0.126005,
+     "corr_z": 0.711557,
+     "sign_changes": 0.125842,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.469929,
-     "floored_row": 0.46092,
-     "floored_differ": 0.00900901,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.206483,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0701599,
-     "floor_free": 1087,
+     "floored_base": 0.469358,
+     "floored_row": 0.46036,
+     "floored_differ": 0.00899805,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.206026,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0700044,
+     "floor_free": 1092,
      "floor_free_window": "730D",
      "floor_free_max_dz": 1.16962
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.21296,
-     "counted": 0.271448
+     "all": 0.212675,
+     "counted": 0.270983
     },
     "GBP outright": {
-     "all": 0.24812,
-     "counted": 0.391208
+     "all": 0.247799,
+     "counted": 0.390341
     },
     "USD 2s10s": {
-     "all": 0.158835,
-     "counted": 0.188744
+     "all": 0.159758,
+     "counted": 0.189791
     },
     "GBP 2s10s": {
-     "all": 0.181314,
-     "counted": 0.281972
+     "all": 0.182447,
+     "counted": 0.283562
     },
     "GBP - USD 2y": {
-     "all": 0.204783,
-     "counted": 0.309686
+     "all": 0.204502,
+     "counted": 0.308984
     }
    },
    "elb_sessions": {
@@ -3832,100 +1802,34 @@
    },
    "from_first_estimate": {
     "book": {
-     "sr": -0.21954,
-     "se": 0.339585,
-     "sessions": 2240
+     "sr": -0.22413,
+     "se": 0.339383,
+     "sessions": 2245
     },
     "USD outright": {
-     "sr": -1.02492,
-     "se": 0.365816,
-     "sessions": 2874
+     "sr": -1.02847,
+     "se": 0.365944,
+     "sessions": 2879
     },
     "GBP outright": {
-     "sr": 0.111906,
-     "se": 0.343985,
-     "sessions": 2149
+     "sr": 0.107625,
+     "se": 0.343512,
+     "sessions": 2154
     },
     "USD 2s10s": {
-     "sr": -0.0223294,
-     "se": 0.29624,
-     "sessions": 2874
+     "sr": -0.0189937,
+     "se": 0.29598,
+     "sessions": 2879
     },
     "GBP 2s10s": {
-     "sr": -0.161839,
-     "se": 0.345205,
-     "sessions": 2149
+     "sr": -0.161654,
+     "se": 0.344807,
+     "sessions": 2154
     },
     "GBP - USD 2y": {
-     "sr": 0.253923,
-     "se": 0.34876,
-     "sessions": 2098
-    }
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.64799,
-      "se": 1.16131,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 0.0154701,
-      "se": 0.756215,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 0.669981,
-      "se": 0.840491,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.411642,
-      "se": 0.787543,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": 0.49623,
-      "se": 0.805095,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.83503,
-      "se": 1.24795,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -0.925859,
-      "se": 0.381721,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.27881,
-      "se": 0.430512,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": -0.0138952,
-      "se": 0.373254,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.143251,
-      "se": 0.320951,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.422993,
-      "se": 0.389635,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.238849,
-      "se": 0.378697,
-      "sessions": 1773
-     }
+     "sr": 0.253607,
+     "se": 0.348311,
+     "sessions": 2103
     }
    }
   },
@@ -3934,287 +1838,287 @@
    "label": "estimated, 2020Q1 cuts kept",
    "net": {
     "book": {
-     "sr": -0.627462,
-     "se": 0.321868,
-     "sessions": 2914
+     "sr": -0.629718,
+     "se": 0.32179,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -1.0422,
-     "se": 0.365418,
-     "sessions": 2914
+     "sr": -1.04568,
+     "se": 0.365542,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.0988272,
-     "se": 0.335796,
-     "sessions": 2252
+     "sr": 0.0947554,
+     "se": 0.335365,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.0527546,
-     "se": 0.294368,
-     "sessions": 2914
+     "sr": -0.0478566,
+     "se": 0.294087,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.286868,
-     "se": 0.341855,
-     "sessions": 2252
+     "sr": -0.286556,
+     "se": 0.341469,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": 0.062662,
-     "se": 0.335623,
-     "sessions": 2199
+     "sr": 0.0625874,
+     "se": 0.335223,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.146665,
-     "se": 0.295787,
-     "sessions": 2914
+     "sr": -0.149718,
+     "se": 0.295607,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.731109,
-     "se": 0.331152,
-     "sessions": 2914
+     "sr": -0.734963,
+     "se": 0.331244,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.359785,
-     "se": 0.345649,
-     "sessions": 2252
+     "sr": 0.355446,
+     "se": 0.345022,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0817917,
-     "se": 0.294655,
-     "sessions": 2914
+     "sr": 0.08621,
+     "se": 0.294464,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.0281754,
-     "se": 0.335099,
-     "sessions": 2252
+     "sr": -0.0281448,
+     "se": 0.334734,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": 0.186684,
-     "se": 0.338203,
-     "sessions": 2199
+     "sr": 0.186462,
+     "se": 0.337793,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.635578,
-     "se": 0.316792,
-     "sessions": 3021
+     "sr": -0.63778,
+     "se": 0.316722,
+     "sessions": 3026
     },
     "USD outright": {
-     "sr": -1.05237,
-     "se": 0.360602,
-     "sessions": 3013
+     "sr": -1.05576,
+     "se": 0.360726,
+     "sessions": 3018
     },
     "GBP outright": {
-     "sr": 0.061834,
-     "se": 0.329215,
-     "sessions": 2336
+     "sr": 0.0578973,
+     "se": 0.328832,
+     "sessions": 2341
     },
     "USD 2s10s": {
-     "sr": -0.0739431,
-     "se": 0.289686,
-     "sessions": 3013
+     "sr": -0.0690773,
+     "se": 0.289402,
+     "sessions": 3018
     },
     "GBP 2s10s": {
-     "sr": -0.332216,
-     "se": 0.337908,
-     "sessions": 2336
+     "sr": -0.331869,
+     "se": 0.337536,
+     "sessions": 2341
     },
     "GBP - USD 2y": {
-     "sr": 0.0233292,
-     "se": 0.329764,
-     "sessions": 2274
+     "sr": 0.0233023,
+     "se": 0.329383,
+     "sessions": 2279
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.141105,
-     "se": 0.290387,
-     "sessions": 3021
+     "sr": -0.144103,
+     "se": 0.290215,
+     "sessions": 3026
     },
     "USD outright": {
-     "sr": -0.677498,
-     "se": 0.320778,
-     "sessions": 3013
+     "sr": -0.681336,
+     "se": 0.320859,
+     "sessions": 3018
     },
     "GBP outright": {
-     "sr": 0.323462,
-     "se": 0.337394,
-     "sessions": 2336
+     "sr": 0.319266,
+     "se": 0.336825,
+     "sessions": 2341
     },
     "USD 2s10s": {
-     "sr": 0.0587787,
-     "se": 0.28954,
-     "sessions": 3013
+     "sr": 0.0631799,
+     "se": 0.289346,
+     "sessions": 3018
     },
     "GBP 2s10s": {
-     "sr": -0.0774492,
-     "se": 0.329446,
-     "sessions": 2336
+     "sr": -0.0773681,
+     "se": 0.3291,
+     "sessions": 2341
     },
     "GBP - USD 2y": {
-     "sr": 0.147191,
-     "se": 0.3315,
-     "sessions": 2274
+     "sr": 0.147022,
+     "se": 0.331113,
+     "sessions": 2279
     }
    },
    "paired_se": {
-    "book": 0.219451,
-    "USD outright": 0.236659,
-    "GBP outright": 0.334687,
-    "USD 2s10s": 0.145852,
-    "GBP 2s10s": 0.266476,
-    "GBP - USD 2y": 0.243548
+    "book": 0.219155,
+    "USD outright": 0.236405,
+    "GBP outright": 0.334265,
+    "USD 2s10s": 0.146522,
+    "GBP 2s10s": 0.266279,
+    "GBP - USD 2y": 0.243258
    },
    "change": {
-    "book": 0.00317391,
-    "USD outright": -0.103843,
-    "GBP outright": -0.536833,
-    "USD 2s10s": 0.0505641,
-    "GBP 2s10s": 0.147572,
-    "GBP - USD 2y": 0.3154
+    "book": 0.00675735,
+    "USD outright": -0.103472,
+    "GBP outright": -0.536078,
+    "USD 2s10s": 0.0530736,
+    "GBP 2s10s": 0.157248,
+    "GBP - USD 2y": 0.315024
    },
    "paired_se_newey_west": {
-    "book": 0.240068,
-    "USD outright": 0.231335,
-    "GBP outright": 0.424244,
-    "USD 2s10s": 0.130855,
-    "GBP 2s10s": 0.252172,
-    "GBP - USD 2y": 0.224008
+    "book": 0.239637,
+    "USD outright": 0.231089,
+    "GBP outright": 0.423716,
+    "USD 2s10s": 0.130715,
+    "GBP 2s10s": 0.251623,
+    "GBP - USD 2y": 0.223746
    },
    "ic": {
     "USD outright": {
-     "ic": -0.214197,
-     "t": -3.33941,
-     "sessions": 2892
+     "ic": -0.217466,
+     "t": -3.39366,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.108879,
-     "t": 1.40703,
-     "sessions": 2230
+     "ic": 0.10474,
+     "t": 1.35145,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0778769,
-     "t": 1.1974,
-     "sessions": 2892
+     "ic": 0.0768537,
+     "t": 1.18252,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.141338,
-     "t": 1.98202,
-     "sessions": 2230
+     "ic": 0.141373,
+     "t": 1.98373,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": 0.0562671,
-     "t": 0.764207,
-     "sessions": 2177
+     "ic": 0.0558923,
+     "t": 0.760386,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.215815,
+     "mean": -0.219133,
      "low": -0.322115,
-     "high": -0.14809,
+     "high": -0.161426,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.107073,
-     "low": 0.0523314,
+     "mean": 0.103013,
+     "low": 0.033592,
      "high": 0.184079,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.079787,
-     "low": 0.000630052,
+     "mean": 0.0790214,
+     "low": -0.0144912,
      "high": 0.190537,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.139455,
+     "mean": 0.139507,
      "low": 0.0487845,
-     "high": 0.213694,
+     "high": 0.213582,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": 0.0598746,
-     "low": -0.00764963,
+     "mean": 0.0596031,
+     "low": -0.00919552,
      "high": 0.0927451,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3719,
-     "mean_change_bp": 9.70021,
-     "sd_change_bp": 34.6318,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 25.1302,
-     "latest_change_bp": 11.9211,
-     "corr_z": 0.859388,
-     "sign_changes": 0.154343,
+     "sessions": 3974,
+     "z_sessions": 3724,
+     "mean_change_bp": 9.70393,
+     "sd_change_bp": 34.6102,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 28.8069,
+     "latest_change_bp": 15.6026,
+     "corr_z": 0.860004,
+     "sign_changes": 0.154135,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.246158,
-     "floored_row": 0.240867,
-     "floored_differ": 0.00529101,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.196637,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 1981,
+     "floored_base": 0.245848,
+     "floored_row": 0.240564,
+     "floored_differ": 0.00528435,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.1963,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 1986,
      "floor_free_window": "730D",
      "floor_free_max_dz": 1.8423
     },
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": 20.097,
-     "sd_change_bp": 44.2399,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 112.935,
+     "sessions": 4112,
+     "z_sessions": 3862,
+     "mean_change_bp": 20.0826,
+     "sd_change_bp": 44.2149,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 115.395,
      "latest_change_bp": 8.24823,
-     "corr_z": 0.698066,
-     "sign_changes": 0.130931,
+     "corr_z": 0.698304,
+     "sign_changes": 0.130761,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.469929,
-     "floored_row": 0.469929,
-     "floored_differ": 0.00876552,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.216696,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0701599,
-     "floor_free": 1087,
+     "floored_base": 0.469358,
+     "floored_row": 0.469358,
+     "floored_differ": 0.00875486,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.216216,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0700044,
+     "floor_free": 1092,
      "floor_free_window": "730D",
      "floor_free_max_dz": 1.37713
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.227212,
-     "counted": 0.289636
+     "all": 0.226907,
+     "counted": 0.28914
     },
     "GBP outright": {
-     "all": 0.26238,
-     "counted": 0.427176
+     "all": 0.26204,
+     "counted": 0.42623
     },
     "USD 2s10s": {
-     "all": 0.159124,
-     "counted": 0.189087
+     "all": 0.159758,
+     "counted": 0.189791
     },
     "GBP 2s10s": {
-     "all": 0.17466,
-     "counted": 0.27087
+     "all": 0.175803,
+     "counted": 0.272486
     },
     "GBP - USD 2y": {
-     "all": 0.204508,
-     "counted": 0.314234
+     "all": 0.204227,
+     "counted": 0.313521
     }
    },
    "elb_sessions": {
@@ -4227,100 +2131,34 @@
    },
    "from_first_estimate": {
     "book": {
-     "sr": -0.347036,
-     "se": 0.345521,
-     "sessions": 2240
+     "sr": -0.350385,
+     "se": 0.345334,
+     "sessions": 2245
     },
     "USD outright": {
-     "sr": -1.04609,
-     "se": 0.368436,
-     "sessions": 2874
+     "sr": -1.04963,
+     "se": 0.368565,
+     "sessions": 2879
     },
     "GBP outright": {
-     "sr": 0.0905313,
-     "se": 0.343615,
-     "sessions": 2149
+     "sr": 0.0863658,
+     "se": 0.34316,
+     "sessions": 2154
     },
     "USD 2s10s": {
-     "sr": -0.0297115,
-     "se": 0.296269,
-     "sessions": 2874
+     "sr": -0.0248375,
+     "se": 0.295999,
+     "sessions": 2879
     },
     "GBP 2s10s": {
-     "sr": -0.21544,
-     "se": 0.346924,
-     "sessions": 2149
+     "sr": -0.215195,
+     "se": 0.346519,
+     "sessions": 2154
     },
     "GBP - USD 2y": {
-     "sr": 0.131448,
-     "se": 0.34475,
-     "sessions": 2098
-    }
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 0.983857,
-      "se": 0.921292,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": -0.104058,
-      "se": 0.758214,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 0.27725,
-      "se": 0.774023,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.34111,
-      "se": 0.777846,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": 0.562889,
-      "se": 0.817649,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.39912,
-      "se": 1.0716,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -0.928065,
-      "se": 0.381994,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.27028,
-      "se": 0.429222,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.0527163,
-      "se": 0.373495,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.137236,
-      "se": 0.320817,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.507215,
-      "se": 0.396578,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.238075,
-      "se": 0.378663,
-      "sessions": 1773
-     }
+     "sr": 0.131285,
+     "se": 0.344317,
+     "sessions": 2103
     }
    }
   },
@@ -4329,287 +2167,287 @@
    "label": "365D",
    "net": {
     "book": {
-     "sr": -0.511604,
-     "se": 0.312869,
-     "sessions": 2914
+     "sr": -0.524427,
+     "se": 0.313525,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.961962,
-     "se": 0.35577,
-     "sessions": 2914
+     "sr": -0.965876,
+     "se": 0.355932,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.57164,
-     "se": 0.36131,
-     "sessions": 2252
+     "sr": 0.56703,
+     "se": 0.360509,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.0115068,
-     "se": 0.294173,
-     "sessions": 2914
+     "sr": -0.00929912,
+     "se": 0.293925,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.518332,
-     "se": 0.356826,
-     "sessions": 2252
+     "sr": -0.52705,
+     "se": 0.357154,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.10036,
-     "se": 0.336138,
-     "sessions": 2199
+     "sr": -0.118021,
+     "se": 0.336059,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": 0.0298455,
-     "se": 0.294275,
-     "sessions": 2914
+     "sr": 0.0159901,
+     "se": 0.293983,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.60161,
-     "se": 0.319678,
-     "sessions": 2914
+     "sr": -0.60597,
+     "se": 0.319767,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.840924,
-     "se": 0.389726,
-     "sessions": 2252
+     "sr": 0.836036,
+     "se": 0.388712,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.119647,
-     "se": 0.295214,
-     "sessions": 2914
+     "sr": 0.121641,
+     "se": 0.295004,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.202984,
-     "se": 0.338466,
-     "sessions": 2252
+     "sr": -0.212275,
+     "se": 0.338417,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": 0.0102051,
-     "se": 0.335303,
-     "sessions": 2199
+     "sr": -0.00764218,
+     "se": 0.3349,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.518484,
-     "se": 0.307913,
-     "sessions": 3018
+     "sr": -0.531003,
+     "se": 0.308554,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -1.03313,
-     "se": 0.359522,
-     "sessions": 2992
+     "sr": -1.03687,
+     "se": 0.359683,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.541355,
-     "se": 0.352024,
-     "sessions": 2338
+     "sr": 0.536906,
+     "se": 0.351288,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.0344033,
-     "se": 0.29039,
-     "sessions": 2992
+     "sr": -0.0321956,
+     "se": 0.290144,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.60159,
-     "se": 0.357326,
-     "sessions": 2338
+     "sr": -0.609903,
+     "se": 0.357713,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.120547,
-     "se": 0.332085,
-     "sessions": 2258
+     "sr": -0.137659,
+     "se": 0.332062,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": 0.0457066,
-     "se": 0.289247,
-     "sessions": 3018
+     "sr": 0.0321166,
+     "se": 0.288938,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.615159,
-     "se": 0.316583,
-     "sessions": 2992
+     "sr": -0.619418,
+     "se": 0.316675,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.854903,
-     "se": 0.384162,
-     "sessions": 2338
+     "sr": 0.85013,
+     "se": 0.383187,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": 0.0954093,
-     "se": 0.290964,
-     "sessions": 2992
+     "sr": 0.0974088,
+     "se": 0.290756,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.277847,
-     "se": 0.335098,
-     "sessions": 2338
+     "sr": -0.286723,
+     "se": 0.335151,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.00302548,
-     "se": 0.330886,
-     "sessions": 2258
+     "sr": -0.0203305,
+     "se": 0.330535,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.220838,
-    "USD outright": 0.185865,
-    "GBP outright": 0.21535,
-    "USD 2s10s": 0.297056,
-    "GBP 2s10s": 0.326327,
-    "GBP - USD 2y": 0.213622
+    "book": 0.220492,
+    "USD outright": 0.185666,
+    "GBP outright": 0.215078,
+    "USD 2s10s": 0.29655,
+    "GBP 2s10s": 0.325787,
+    "GBP - USD 2y": 0.213595
    },
    "change": {
-    "book": 0.119032,
-    "USD outright": -0.023607,
-    "GBP outright": -0.0640195,
-    "USD 2s10s": 0.0918119,
-    "GBP 2s10s": -0.0838919,
-    "GBP - USD 2y": 0.152377
+    "book": 0.112048,
+    "USD outright": -0.0236694,
+    "GBP outright": -0.0638035,
+    "USD 2s10s": 0.0916312,
+    "GBP 2s10s": -0.0832451,
+    "GBP - USD 2y": 0.134416
    },
    "paired_se_newey_west": {
-    "book": 0.220111,
-    "USD outright": 0.20754,
-    "GBP outright": 0.242097,
-    "USD 2s10s": 0.238637,
-    "GBP 2s10s": 0.365303,
-    "GBP - USD 2y": 0.168248
+    "book": 0.219862,
+    "USD outright": 0.207318,
+    "GBP outright": 0.241791,
+    "USD 2s10s": 0.238231,
+    "GBP 2s10s": 0.364699,
+    "GBP - USD 2y": 0.168898
    },
    "ic": {
     "USD outright": {
-     "ic": -0.0846688,
-     "t": -1.23404,
-     "sessions": 2892
+     "ic": -0.0880406,
+     "t": -1.28384,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.342968,
-     "t": 4.12274,
-     "sessions": 2230
+     "ic": 0.341445,
+     "t": 4.10778,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0878067,
-     "t": 1.25781,
-     "sessions": 2892
+     "ic": 0.0874761,
+     "t": 1.25458,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.131344,
-     "t": 1.80686,
-     "sessions": 2230
+     "ic": 0.131984,
+     "t": 1.81734,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.00308982,
-     "t": -0.0396651,
-     "sessions": 2177
+     "ic": -0.00429778,
+     "t": -0.0552777,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.0824237,
+     "mean": -0.0857551,
      "low": -0.185193,
      "high": -0.0105596,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.340565,
-     "low": 0.297388,
+     "mean": 0.339229,
+     "low": 0.292325,
      "high": 0.38448,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0852046,
-     "low": 0.0220028,
-     "high": 0.175815,
+     "mean": 0.0851193,
+     "low": 0.0251262,
+     "high": 0.175582,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.133069,
+     "mean": 0.13388,
      "low": 0.0515782,
-     "high": 0.211789,
+     "high": 0.217344,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": 0.000471824,
-     "low": -0.0824283,
+     "mean": -0.000672294,
+     "low": -0.0863778,
      "high": 0.0597567,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3719,
+     "sessions": 3974,
+     "z_sessions": 3724,
      "mean_change_bp": 0.0,
      "sd_change_bp": 0.0,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 13.2091,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 13.2043,
      "latest_change_bp": 0.0,
-     "corr_z": 0.838597,
-     "sign_changes": 0.12584,
+     "corr_z": 0.839092,
+     "sign_changes": 0.125671,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.246158,
-     "floored_row": 0.246158,
+     "floored_base": 0.245848,
+     "floored_row": 0.245848,
      "floored_differ": 0.0,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.145504,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 2486,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.145255,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 2491,
      "floor_free_window": "365D",
      "floor_free_max_dz": 2.28612
     },
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
+     "sessions": 4112,
+     "z_sessions": 3862,
      "mean_change_bp": 0.0,
      "sd_change_bp": 0.0,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 104.686,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 107.147,
      "latest_change_bp": 0.0,
-     "corr_z": 0.905271,
-     "sign_changes": 0.130931,
+     "corr_z": 0.905104,
+     "sign_changes": 0.130761,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.469929,
-     "floored_row": 0.469929,
+     "floored_base": 0.469358,
+     "floored_row": 0.469358,
      "floored_differ": 0.0,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.115009,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0701599,
-     "floor_free": 1591,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.114754,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0700044,
+     "floor_free": 1596,
      "floor_free_window": "365D",
      "floor_free_max_dz": 2.09622
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.219683,
-     "counted": 0.269046
+     "all": 0.219388,
+     "counted": 0.268585
     },
     "GBP outright": {
-     "all": 0.165414,
-     "counted": 0.261545
+     "all": 0.165199,
+     "counted": 0.260966
     },
     "USD 2s10s": {
-     "all": 0.310464,
-     "counted": 0.369595
+     "all": 0.310017,
+     "counted": 0.368962
     },
     "GBP 2s10s": {
-     "all": 0.282229,
-     "counted": 0.449822
+     "all": 0.281838,
+     "counted": 0.448826
     },
     "GBP - USD 2y": {
-     "all": 0.206157,
-     "counted": 0.319236
+     "all": 0.207247,
+     "counted": 0.32078
     }
    },
    "elb_sessions": {
@@ -4619,72 +2457,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.83965,
-      "se": 1.24089,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 0.612018,
-      "se": 0.823942,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.01808,
-      "se": 1.32354,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.656961,
-      "se": 0.833768,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": 0.722349,
-      "se": 0.853047,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.4306,
-      "se": 1.08359,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -0.960551,
-      "se": 0.386068,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.25451,
-      "se": 0.426851,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.225142,
-      "se": 0.377936,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.137727,
-      "se": 0.320827,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.853729,
-      "se": 0.436041,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.457668,
-      "se": 0.392476,
-      "sessions": 1773
-     }
-    }
    }
   },
   "window_548": {
@@ -4692,287 +2464,287 @@
    "label": "548D",
    "net": {
     "book": {
-     "sr": -0.382999,
-     "se": 0.304808,
-     "sessions": 2914
+     "sr": -0.382005,
+     "se": 0.3045,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.719294,
-     "se": 0.33003,
-     "sessions": 2914
+     "sr": -0.722978,
+     "se": 0.330103,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.630467,
-     "se": 0.366759,
-     "sessions": 2252
+     "sr": 0.625745,
+     "se": 0.365907,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.0632881,
-     "se": 0.294458,
-     "sessions": 2914
+     "sr": -0.0515372,
+     "se": 0.294114,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.118516,
-     "se": 0.336206,
-     "sessions": 2252
+     "sr": -0.127639,
+     "se": 0.336028,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.0795405,
-     "se": 0.335824,
-     "sessions": 2199
+     "sr": -0.0794457,
+     "se": 0.335423,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": 0.097984,
-     "se": 0.294915,
-     "sessions": 2914
+     "sr": 0.0981984,
+     "se": 0.294672,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.411682,
-     "se": 0.306378,
-     "sessions": 2914
+     "sr": -0.415721,
+     "se": 0.306358,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.871387,
-     "se": 0.393462,
-     "sessions": 2252
+     "sr": 0.866431,
+     "se": 0.39242,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0590667,
-     "se": 0.29442,
-     "sessions": 2914
+     "sr": 0.0706599,
+     "se": 0.294285,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": 0.154258,
-     "se": 0.337019,
-     "sessions": 2252
+     "sr": 0.144657,
+     "se": 0.336414,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": 0.0289497,
-     "se": 0.335365,
-     "sessions": 2199
+     "sr": 0.0289152,
+     "se": 0.334965,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.378868,
-     "se": 0.29929,
-     "sessions": 3018
+     "sr": -0.377905,
+     "se": 0.298999,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.739013,
-     "se": 0.327555,
-     "sessions": 2992
+     "sr": -0.742607,
+     "se": 0.327631,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.637391,
-     "se": 0.360609,
-     "sessions": 2338
+     "sr": 0.632779,
+     "se": 0.359793,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.0845548,
-     "se": 0.290822,
-     "sessions": 2992
+     "sr": -0.0729758,
+     "se": 0.290455,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.214373,
-     "se": 0.332569,
-     "sessions": 2338
+     "sr": -0.223085,
+     "se": 0.33253,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.0997596,
-     "se": 0.331707,
-     "sessions": 2258
+     "sr": -0.0996437,
+     "se": 0.33132,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": 0.121119,
-     "se": 0.290154,
-     "sessions": 3018
+     "sr": 0.121293,
+     "se": 0.289924,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.367075,
-     "se": 0.299927,
-     "sessions": 2992
+     "sr": -0.371097,
+     "se": 0.299892,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.891723,
-     "se": 0.388659,
-     "sessions": 2338
+     "sr": 0.886866,
+     "se": 0.387651,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": 0.0366608,
-     "se": 0.290401,
-     "sessions": 2992
+     "sr": 0.0480862,
+     "se": 0.290236,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": 0.0625914,
-     "se": 0.329134,
-     "sessions": 2338
+     "sr": 0.0534124,
+     "se": 0.328703,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": 0.0155493,
-     "se": 0.330905,
-     "sessions": 2258
+     "sr": 0.0155312,
+     "se": 0.33052,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.160222,
-    "USD outright": 0.170348,
-    "GBP outright": 0.125556,
-    "USD 2s10s": 0.169626,
-    "GBP 2s10s": 0.214993,
-    "GBP - USD 2y": 0.154133
+    "book": 0.159877,
+    "USD outright": 0.170165,
+    "GBP outright": 0.125398,
+    "USD 2s10s": 0.169616,
+    "GBP 2s10s": 0.214632,
+    "GBP - USD 2y": 0.153949
    },
    "change": {
-    "book": 0.247637,
-    "USD outright": 0.219061,
-    "GBP outright": -0.0051934,
-    "USD 2s10s": 0.0400306,
-    "GBP 2s10s": 0.315924,
-    "GBP - USD 2y": 0.173197
+    "book": 0.25447,
+    "USD outright": 0.219229,
+    "GBP outright": -0.00508869,
+    "USD 2s10s": 0.0493931,
+    "GBP 2s10s": 0.316166,
+    "GBP - USD 2y": 0.172991
    },
    "paired_se_newey_west": {
-    "book": 0.150067,
-    "USD outright": 0.170975,
-    "GBP outright": 0.123689,
-    "USD 2s10s": 0.127663,
-    "GBP 2s10s": 0.210787,
-    "GBP - USD 2y": 0.145055
+    "book": 0.14964,
+    "USD outright": 0.170793,
+    "GBP outright": 0.123533,
+    "USD 2s10s": 0.126257,
+    "GBP 2s10s": 0.210435,
+    "GBP - USD 2y": 0.144884
    },
    "ic": {
     "USD outright": {
-     "ic": -0.10183,
-     "t": -1.4734,
-     "sessions": 2892
+     "ic": -0.105154,
+     "t": -1.52213,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.356029,
-     "t": 4.24348,
-     "sessions": 2230
+     "ic": 0.352948,
+     "t": 4.20414,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0620615,
-     "t": 0.919719,
-     "sessions": 2892
+     "ic": 0.0607837,
+     "t": 0.901367,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.116573,
-     "t": 1.58375,
-     "sessions": 2230
+     "ic": 0.117976,
+     "t": 1.60435,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0044921,
-     "t": -0.0583253,
-     "sessions": 2177
+     "ic": -0.00515348,
+     "t": -0.0670214,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.100453,
+     "mean": -0.103746,
      "low": -0.195143,
      "high": -0.0400626,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.355089,
+     "mean": 0.351991,
      "low": 0.300572,
      "high": 0.401869,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0620599,
-     "low": -0.0183361,
+     "mean": 0.0608989,
+     "low": -0.0197507,
      "high": 0.157449,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.118404,
+     "mean": 0.119719,
      "low": 0.016409,
-     "high": 0.16968,
+     "high": 0.176904,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.00191751,
-     "low": -0.0643017,
+     "mean": -0.00268851,
+     "low": -0.0669189,
      "high": 0.0479036,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3719,
+     "sessions": 3974,
+     "z_sessions": 3724,
      "mean_change_bp": 0.0,
      "sd_change_bp": 0.0,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 13.2091,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 13.2043,
      "latest_change_bp": 0.0,
-     "corr_z": 0.97436,
-     "sign_changes": 0.0540468,
+     "corr_z": 0.97442,
+     "sign_changes": 0.0539742,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.246158,
-     "floored_row": 0.246158,
+     "floored_base": 0.245848,
+     "floored_row": 0.245848,
      "floored_differ": 0.0,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.0624571,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 2232,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.0623501,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 2237,
      "floor_free_window": "548D",
      "floor_free_max_dz": 1.78895
     },
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
+     "sessions": 4112,
+     "z_sessions": 3862,
      "mean_change_bp": 0.0,
      "sd_change_bp": 0.0,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 104.686,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 107.147,
      "latest_change_bp": 0.0,
-     "corr_z": 0.971256,
-     "sign_changes": 0.0627431,
+     "corr_z": 0.971253,
+     "sign_changes": 0.0626618,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.469929,
-     "floored_row": 0.469929,
+     "floored_base": 0.469358,
+     "floored_row": 0.469358,
      "floored_differ": 0.0,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.0528419,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0701599,
-     "floor_free": 1338,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.0527249,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0700044,
+     "floor_free": 1343,
      "floor_free_window": "548D",
      "floor_free_max_dz": 1.14789
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.103791,
-     "counted": 0.132464
+     "all": 0.103652,
+     "counted": 0.132237
     },
     "GBP outright": {
-     "all": 0.0852995,
-     "counted": 0.131883
+     "all": 0.085189,
+     "counted": 0.131591
     },
     "USD 2s10s": {
-     "all": 0.234073,
-     "counted": 0.278655
+     "all": 0.236039,
+     "counted": 0.280918
     },
     "GBP 2s10s": {
-     "all": 0.165512,
-     "counted": 0.261989
+     "all": 0.165282,
+     "counted": 0.261409
     },
     "GBP - USD 2y": {
-     "all": 0.113799,
-     "counted": 0.166894
+     "all": 0.113643,
+     "counted": 0.166515
     }
    },
    "elb_sessions": {
@@ -4982,72 +2754,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.4593,
-      "se": 1.5171,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.49361,
-      "se": 1.09982,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.58015,
-      "se": 1.58029,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.594306,
-      "se": 0.820217,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.359594,
-      "se": 0.783859,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.4939,
-      "se": 1.1081,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -0.924487,
-      "se": 0.381551,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.22562,
-      "se": 0.422551,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.110872,
-      "se": 0.374381,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.198294,
-      "se": 0.32244,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.0633347,
-      "se": 0.373669,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.480749,
-      "se": 0.394395,
-      "sessions": 1773
-     }
-    }
    }
   },
   "window_1095": {
@@ -5055,287 +2761,287 @@
    "label": "1095D",
    "net": {
     "book": {
-     "sr": -0.703109,
-     "se": 0.328565,
-     "sessions": 2914
+     "sr": -0.711124,
+     "se": 0.329036,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.840588,
-     "se": 0.342208,
-     "sessions": 2914
+     "sr": -0.844401,
+     "se": 0.342328,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.421979,
-     "se": 0.349573,
-     "sessions": 2252
+     "sr": 0.417618,
+     "se": 0.348899,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.106436,
-     "se": 0.294996,
-     "sessions": 2914
+     "sr": -0.106347,
+     "se": 0.294748,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.602919,
-     "se": 0.364209,
-     "sessions": 2252
+     "sr": -0.613033,
+     "se": 0.364758,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.208844,
-     "se": 0.338931,
-     "sessions": 2199
+     "sr": -0.208595,
+     "se": 0.338518,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.255723,
-     "se": 0.298981,
-     "sessions": 2914
+     "sr": -0.264329,
+     "se": 0.299055,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.531107,
-     "se": 0.314227,
-     "sessions": 2914
+     "sr": -0.535294,
+     "se": 0.314272,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.65176,
-     "se": 0.368842,
-     "sessions": 2252
+     "sr": 0.647167,
+     "se": 0.367987,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.00690959,
-     "se": 0.294167,
-     "sessions": 2914
+     "sr": 0.00690384,
+     "se": 0.293922,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.340159,
-     "se": 0.344587,
-     "sessions": 2252
+     "sr": -0.350816,
+     "se": 0.344811,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.108906,
-     "se": 0.336287,
-     "sessions": 2199
+     "sr": -0.108776,
+     "se": 0.335884,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.71711,
-     "se": 0.324139,
-     "sessions": 3018
+     "sr": -0.724928,
+     "se": 0.324603,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.920582,
-     "se": 0.346396,
-     "sessions": 2992
+     "sr": -0.924216,
+     "se": 0.346522,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.382791,
-     "se": 0.340591,
-     "sessions": 2338
+     "sr": 0.378615,
+     "se": 0.339982,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.127752,
-     "se": 0.29286,
-     "sessions": 2964
+     "sr": -0.127648,
+     "se": 0.292618,
+     "sessions": 2969
     },
     "GBP 2s10s": {
-     "sr": -0.685157,
-     "se": 0.36537,
-     "sessions": 2338
+     "sr": -0.694784,
+     "se": 0.365968,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.229116,
-     "se": 0.335199,
-     "sessions": 2258
+     "sr": -0.22885,
+     "se": 0.3348,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.248787,
-     "se": 0.293535,
-     "sessions": 3018
+     "sr": -0.257217,
+     "se": 0.293602,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.551979,
-     "se": 0.311637,
-     "sessions": 2992
+     "sr": -0.556063,
+     "se": 0.311689,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.650108,
-     "se": 0.361834,
-     "sessions": 2338
+     "sr": 0.64565,
+     "se": 0.361024,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.0148344,
-     "se": 0.291688,
-     "sessions": 2964
+     "sr": -0.0148223,
+     "se": 0.291449,
+     "sessions": 2969
     },
     "GBP 2s10s": {
-     "sr": -0.413036,
-     "se": 0.342549,
-     "sessions": 2338
+     "sr": -0.423199,
+     "se": 0.34286,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.121957,
-     "se": 0.332113,
-     "sessions": 2258
+     "sr": -0.121815,
+     "se": 0.331724,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.148337,
-    "USD outright": 0.129654,
-    "GBP outright": 0.135562,
-    "USD 2s10s": 0.207072,
-    "GBP 2s10s": 0.242144,
-    "GBP - USD 2y": 0.147495
+    "book": 0.148217,
+    "USD outright": 0.129516,
+    "GBP outright": 0.135391,
+    "USD 2s10s": 0.207082,
+    "GBP 2s10s": 0.241737,
+    "GBP - USD 2y": 0.14732
    },
    "change": {
-    "book": -0.0724727,
-    "USD outright": 0.0977671,
-    "GBP outright": -0.213681,
-    "USD 2s10s": -0.00311741,
-    "GBP 2s10s": -0.168479,
-    "GBP - USD 2y": 0.0438936
+    "book": -0.0746487,
+    "USD outright": 0.0978065,
+    "GBP outright": -0.213216,
+    "USD 2s10s": -0.0054172,
+    "GBP 2s10s": -0.169228,
+    "GBP - USD 2y": 0.0438412
    },
    "paired_se_newey_west": {
-    "book": 0.130867,
-    "USD outright": 0.149349,
-    "GBP outright": 0.135105,
-    "USD 2s10s": 0.164129,
-    "GBP 2s10s": 0.224654,
-    "GBP - USD 2y": 0.113853
+    "book": 0.130629,
+    "USD outright": 0.149189,
+    "GBP outright": 0.134937,
+    "USD 2s10s": 0.164051,
+    "GBP 2s10s": 0.22429,
+    "GBP - USD 2y": 0.113716
    },
    "ic": {
     "USD outright": {
-     "ic": -0.128813,
-     "t": -1.8638,
-     "sessions": 2892
+     "ic": -0.132165,
+     "t": -1.91333,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.354899,
-     "t": 4.33015,
-     "sessions": 2230
+     "ic": 0.349703,
+     "t": 4.25444,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0889226,
-     "t": 1.41468,
-     "sessions": 2892
+     "ic": 0.0872077,
+     "t": 1.38723,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0195716,
-     "t": 0.272214,
-     "sessions": 2230
+     "ic": 0.0198598,
+     "t": 0.276386,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0400837,
-     "t": -0.508849,
-     "sessions": 2177
+     "ic": -0.0404683,
+     "t": -0.514505,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.128507,
+     "mean": -0.131818,
      "low": -0.210358,
      "high": -0.0738078,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.354914,
+     "mean": 0.349959,
      "low": 0.28707,
      "high": 0.388605,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0892385,
-     "low": 0.0131798,
+     "mean": 0.0878049,
+     "low": -0.00195667,
      "high": 0.174358,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0210071,
+     "mean": 0.0213185,
      "low": -0.0221203,
-     "high": 0.10226,
+     "high": 0.104538,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0399417,
-     "low": -0.109719,
+     "mean": -0.0401911,
+     "low": -0.110782,
      "high": -0.00265782,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3594,
+     "sessions": 3974,
+     "z_sessions": 3599,
      "mean_change_bp": 0.0,
      "sd_change_bp": 0.0,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 13.2091,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 13.2043,
      "latest_change_bp": 0.0,
-     "corr_z": 0.959881,
-     "sign_changes": 0.0809683,
+     "corr_z": 0.960033,
+     "sign_changes": 0.0808558,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.246158,
-     "floored_row": 0.246158,
+     "floored_base": 0.245848,
+     "floored_row": 0.245848,
      "floored_differ": 0.0,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.0957447,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 1479,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.0955807,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 1484,
      "floor_free_window": "1095D",
      "floor_free_max_dz": 1.26228
     },
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3732,
+     "sessions": 4112,
+     "z_sessions": 3737,
      "mean_change_bp": 0.0,
      "sd_change_bp": 0.0,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 104.686,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 107.147,
      "latest_change_bp": 0.0,
-     "corr_z": 0.961381,
-     "sign_changes": 0.130493,
+     "corr_z": 0.961386,
+     "sign_changes": 0.130318,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.469929,
-     "floored_row": 0.469929,
+     "floored_base": 0.469358,
+     "floored_row": 0.469358,
      "floored_differ": 0.0,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.12167,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0701599,
-     "floor_free": 581,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.1214,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0700044,
+     "floor_free": 586,
      "floor_free_window": "1095D",
      "floor_free_max_dz": 2.62059
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.137173,
-     "counted": 0.157859
+     "all": 0.136982,
+     "counted": 0.157588
     },
     "GBP outright": {
-     "all": 0.122722,
-     "counted": 0.189165
+     "all": 0.122558,
+     "counted": 0.188746
     },
     "USD 2s10s": {
-     "all": 0.275862,
-     "counted": 0.304736
+     "all": 0.276985,
+     "counted": 0.305927
     },
     "GBP 2s10s": {
-     "all": 0.169497,
-     "counted": 0.251776
+     "all": 0.169244,
+     "counted": 0.251218
     },
     "GBP - USD 2y": {
-     "all": 0.138913,
-     "counted": 0.208276
+     "all": 0.138715,
+     "counted": 0.207804
     }
    },
    "elb_sessions": {
@@ -5345,72 +3051,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 1.78366,
-      "se": 1.21729,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.52018,
-      "se": 1.11018,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.52827,
-      "se": 1.55591,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.634296,
-      "se": 0.828735,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -1.05879,
-      "se": 0.949002,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.4228,
-      "se": 1.08061,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.17956,
-      "se": 0.415874,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.21214,
-      "se": 0.420564,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": -0.110979,
-      "se": 0.374383,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.261538,
-      "se": 0.324731,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.4654,
-      "se": 0.392989,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.604065,
-      "se": 0.406046,
-      "sessions": 1773
-     }
-    }
    }
   },
   "gbp_nss": {
@@ -5418,238 +3058,238 @@
    "label": "NSS",
    "net": {
     "book": {
-     "sr": -0.617379,
-     "se": 0.321023,
-     "sessions": 2914
+     "sr": -0.623261,
+     "se": 0.321246,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
+     "sr": -0.942207,
+     "se": 0.35318,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.637507,
-     "se": 0.367441,
-     "sessions": 2252
+     "sr": 0.632677,
+     "se": 0.366573,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.103319,
-     "se": 0.294948,
-     "sessions": 2914
+     "sr": -0.10093,
+     "se": 0.294666,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.470758,
-     "se": 0.353106,
-     "sessions": 2252
+     "sr": -0.480045,
+     "se": 0.353423,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.199241,
-     "se": 0.338606,
-     "sessions": 2199
+     "sr": -0.199003,
+     "se": 0.338194,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.167563,
-     "se": 0.296267,
-     "sessions": 2914
+     "sr": -0.174231,
+     "se": 0.296186,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
+     "sr": -0.626604,
+     "se": 0.32148,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.857979,
-     "se": 0.391806,
-     "sessions": 2252
+     "sr": 0.852938,
+     "se": 0.390762,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0168867,
-     "se": 0.294185,
-     "sessions": 2914
+     "sr": 0.0190707,
+     "se": 0.293945,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.207486,
-     "se": 0.338619,
-     "sessions": 2252
+     "sr": -0.217292,
+     "se": 0.338595,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.102299,
-     "se": 0.336171,
-     "sessions": 2199
+     "sr": -0.102177,
+     "se": 0.335768,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.614779,
-     "se": 0.315231,
-     "sessions": 3018
+     "sr": -0.620527,
+     "se": 0.315447,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
+     "sr": -0.959412,
+     "se": 0.350523,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.587125,
-     "se": 0.355967,
-     "sessions": 2338
+     "sr": 0.582492,
+     "se": 0.355183,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.124879,
-     "se": 0.291434,
-     "sessions": 2992
+     "sr": -0.122496,
+     "se": 0.291155,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.567843,
-     "se": 0.354329,
-     "sessions": 2338
+     "sr": -0.576673,
+     "se": 0.354727,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.203697,
-     "se": 0.3343,
-     "sessions": 2258
+     "sr": -0.203461,
+     "se": 0.333903,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.147435,
-     "se": 0.290663,
-     "sessions": 3018
+     "sr": -0.153984,
+     "se": 0.29057,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
+     "sr": -0.574408,
+     "se": 0.313086,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.827261,
-     "se": 0.380877,
-     "sessions": 2338
+     "sr": 0.822392,
+     "se": 0.379909,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.00575298,
-     "se": 0.290306,
-     "sessions": 2992
+     "sr": -0.00356877,
+     "se": 0.29007,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.301091,
-     "se": 0.336182,
-     "sessions": 2338
+     "sr": -0.310423,
+     "se": 0.336288,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.100631,
-     "se": 0.331722,
-     "sessions": 2258
+     "sr": -0.100514,
+     "se": 0.331334,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.0252686,
+    "book": 0.0252255,
     "USD outright": 0.0,
-    "GBP outright": 0.00585002,
+    "GBP outright": 0.00584264,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.046889,
-    "GBP - USD 2y": 0.0562728
+    "GBP 2s10s": 0.0468115,
+    "GBP - USD 2y": 0.0562057
    },
    "change": {
-    "book": 0.0132577,
+    "book": 0.0132139,
     "USD outright": 0.0,
-    "GBP outright": 0.00184678,
+    "GBP outright": 0.00184348,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": -0.036318,
-    "GBP - USD 2y": 0.0534969
+    "GBP 2s10s": -0.0362405,
+    "GBP - USD 2y": 0.0534332
    },
    "paired_se_newey_west": {
-    "book": 0.0237322,
+    "book": 0.0236919,
     "USD outright": 0.0,
-    "GBP outright": 0.00235142,
+    "GBP outright": 0.00234846,
     "USD 2s10s": 0.0,
-    "GBP 2s10s": 0.0626802,
-    "GBP - USD 2y": 0.0592472
+    "GBP 2s10s": 0.0625768,
+    "GBP - USD 2y": 0.0591773
    },
    "ic": {
     "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
+     "ic": -0.117553,
+     "t": -1.70443,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.356633,
-     "t": 4.325,
-     "sessions": 2230
+     "ic": 0.352373,
+     "t": 4.2659,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
+     "ic": 0.0884669,
+     "t": 1.31001,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0542591,
-     "t": 0.745653,
-     "sessions": 2230
+     "ic": 0.0550909,
+     "t": 0.757746,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0292767,
-     "t": -0.376814,
-     "sessions": 2177
+     "ic": -0.0296224,
+     "t": -0.381828,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.113104,
+     "mean": -0.116484,
      "low": -0.200441,
      "high": -0.0541726,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.355523,
+     "mean": 0.351301,
      "low": 0.290687,
      "high": 0.391803,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
+     "mean": 0.0890202,
+     "low": 0.0126327,
      "high": 0.177262,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0549547,
+     "mean": 0.0557299,
      "low": -0.036668,
-     "high": 0.113847,
+     "high": 0.116764,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0263615,
-     "low": -0.0873146,
+     "mean": -0.0265458,
+     "low": -0.0895397,
      "high": 0.00750121,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": -0.193227,
-     "sd_change_bp": 0.804901,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 104.754,
-     "latest_change_bp": 0.067989,
+     "sessions": 4112,
+     "z_sessions": 3862,
+     "mean_change_bp": -0.193118,
+     "sd_change_bp": 0.804429,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 107.096,
+     "latest_change_bp": -0.0508236,
      "corr_z": 0.999351,
-     "sign_changes": 0.0075188,
+     "sign_changes": 0.00750906,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.469929,
-     "floored_row": 0.469929,
+     "floored_base": 0.469358,
+     "floored_row": 0.469358,
      "floored_differ": 0.0,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.0035524,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0701599,
-     "floor_free": 1087,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.00354453,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0700044,
+     "floor_free": 1092,
      "floor_free_window": "730D",
      "floor_free_max_dz": 0.0950564
     }
@@ -5660,20 +3300,20 @@
      "counted": 0.0
     },
     "GBP outright": {
-     "all": 0.00440757,
-     "counted": 0.00754885
+     "all": 0.00440186,
+     "counted": 0.00753212
     },
     "USD 2s10s": {
      "all": 0.0,
      "counted": 0.0
     },
     "GBP 2s10s": {
-     "all": 0.00776268,
-     "counted": 0.0124334
+     "all": 0.00775194,
+     "counted": 0.0124058
     },
     "GBP - USD 2y": {
-     "all": 0.0104453,
-     "counted": 0.0172806
+     "all": 0.010431,
+     "counted": 0.0172414
     }
    },
    "elb_sessions": {
@@ -5683,72 +3323,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.08113,
-      "se": 1.34557,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.51413,
-      "se": 1.54929,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.577916,
-      "se": 0.820668,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.51871,
-      "se": 1.11784,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.13045,
-      "se": 0.408859,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.136276,
-      "se": 0.374964,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.237868,
-      "se": 0.323802,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.442156,
-      "se": 0.391114,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.634131,
-      "se": 0.40923,
-      "sessions": 1773
-     }
-    }
    }
   },
   "converge": {
@@ -5756,287 +3330,287 @@
    "label": "converge to target",
    "net": {
     "book": {
-     "sr": -0.456195,
-     "se": 0.309138,
-     "sessions": 2914
+     "sr": -0.467948,
+     "se": 0.309639,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.768839,
-     "se": 0.334828,
-     "sessions": 2914
+     "sr": -0.772561,
+     "se": 0.334919,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.703286,
-     "se": 0.374114,
-     "sessions": 2252
+     "sr": 0.698464,
+     "se": 0.3732,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.0994098,
-     "se": 0.294889,
-     "sessions": 2914
+     "sr": -0.103938,
+     "se": 0.294711,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.512264,
-     "se": 0.356334,
-     "sessions": 2252
+     "sr": -0.520883,
+     "se": 0.356647,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.223807,
-     "se": 0.339467,
-     "sessions": 2199
+     "sr": -0.22354,
+     "se": 0.339053,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.0246363,
-     "se": 0.294254,
-     "sessions": 2914
+     "sr": -0.0374241,
+     "se": 0.294067,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.459934,
-     "se": 0.309333,
-     "sessions": 2914
+     "sr": -0.464023,
+     "se": 0.309339,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.930655,
-     "se": 0.401005,
-     "sessions": 2252
+     "sr": 0.925611,
+     "se": 0.399914,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0133381,
-     "se": 0.294177,
-     "sessions": 2914
+     "sr": 0.00769451,
+     "se": 0.293923,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.24835,
-     "se": 0.340159,
-     "sessions": 2252
+     "sr": -0.257451,
+     "se": 0.340168,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.123446,
-     "se": 0.336569,
-     "sessions": 2199
+     "sr": -0.123298,
+     "se": 0.336165,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.531631,
-     "se": 0.284928,
-     "sessions": 3546
+     "sr": -0.541969,
+     "se": 0.285425,
+     "sessions": 3551
     },
     "USD outright": {
-     "sr": -0.981071,
-     "se": 0.325702,
-     "sessions": 3521
+     "sr": -0.984026,
+     "se": 0.325797,
+     "sessions": 3526
     },
     "GBP outright": {
-     "sr": 0.657066,
-     "se": 0.361201,
-     "sessions": 2355
+     "sr": 0.652453,
+     "se": 0.360378,
+     "sessions": 2360
     },
     "USD 2s10s": {
-     "sr": -0.0894699,
-     "se": 0.278202,
-     "sessions": 3271
+     "sr": -0.0936469,
+     "se": 0.27805,
+     "sessions": 3276
     },
     "GBP 2s10s": {
-     "sr": -0.555916,
-     "se": 0.352027,
-     "sessions": 2355
+     "sr": -0.564116,
+     "se": 0.35236,
+     "sessions": 2360
     },
     "GBP - USD 2y": {
-     "sr": -0.244202,
-     "se": 0.334598,
-     "sessions": 2274
+     "sr": -0.243921,
+     "se": 0.334201,
+     "sessions": 2279
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.0243282,
-     "se": 0.266745,
-     "sessions": 3546
+     "sr": -0.0356845,
+     "se": 0.266609,
+     "sessions": 3551
     },
     "USD outright": {
-     "sr": -0.451945,
-     "se": 0.280945,
-     "sessions": 3521
+     "sr": -0.455465,
+     "se": 0.280956,
+     "sessions": 3526
     },
     "GBP outright": {
-     "sr": 0.892554,
-     "se": 0.387356,
-     "sessions": 2355
+     "sr": 0.887717,
+     "se": 0.386357,
+     "sessions": 2360
     },
     "USD 2s10s": {
-     "sr": 0.0207954,
-     "se": 0.277677,
-     "sessions": 3271
+     "sr": 0.0155973,
+     "se": 0.277459,
+     "sessions": 3276
     },
     "GBP 2s10s": {
-     "sr": -0.287861,
-     "se": 0.334342,
-     "sessions": 2355
+     "sr": -0.296525,
+     "se": 0.3344,
+     "sessions": 2360
     },
     "GBP - USD 2y": {
-     "sr": -0.143546,
-     "se": 0.331413,
-     "sessions": 2274
+     "sr": -0.143381,
+     "se": 0.331027,
+     "sessions": 2279
     }
    },
    "paired_se": {
-    "book": 0.148856,
-    "USD outright": 0.15082,
-    "GBP outright": 0.13422,
-    "USD 2s10s": 0.20997,
-    "GBP 2s10s": 0.205713,
-    "GBP - USD 2y": 0.0783041
+    "book": 0.148869,
+    "USD outright": 0.150659,
+    "GBP outright": 0.134051,
+    "USD 2s10s": 0.210737,
+    "GBP 2s10s": 0.205373,
+    "GBP - USD 2y": 0.0782107
    },
    "change": {
-    "book": 0.174441,
-    "USD outright": 0.169516,
-    "GBP outright": 0.0676262,
-    "USD 2s10s": 0.00390891,
-    "GBP 2s10s": -0.0778243,
-    "GBP - USD 2y": 0.028931
+    "book": 0.168527,
+    "USD outright": 0.169646,
+    "GBP outright": 0.0676301,
+    "USD 2s10s": -0.003008,
+    "GBP 2s10s": -0.0770788,
+    "GBP - USD 2y": 0.0288965
    },
    "paired_se_newey_west": {
-    "book": 0.143318,
-    "USD outright": 0.154526,
-    "GBP outright": 0.1436,
-    "USD 2s10s": 0.192506,
-    "GBP 2s10s": 0.186045,
-    "GBP - USD 2y": 0.0640578
+    "book": 0.143281,
+    "USD outright": 0.154361,
+    "GBP outright": 0.143419,
+    "USD 2s10s": 0.192239,
+    "GBP 2s10s": 0.185714,
+    "GBP - USD 2y": 0.0639816
    },
    "ic": {
     "USD outright": {
-     "ic": -0.180363,
-     "t": -2.65704,
-     "sessions": 2892
+     "ic": -0.183447,
+     "t": -2.70393,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.359027,
-     "t": 4.33579,
-     "sessions": 2230
+     "ic": 0.35448,
+     "t": 4.27112,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0247528,
-     "t": 0.388555,
-     "sessions": 2892
+     "ic": 0.0241289,
+     "t": 0.379191,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0894522,
-     "t": 1.25056,
-     "sessions": 2230
+     "ic": 0.0897379,
+     "t": 1.25571,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0199248,
-     "t": -0.258621,
-     "sessions": 2177
+     "ic": -0.0201176,
+     "t": -0.261519,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.181474,
+     "mean": -0.184431,
      "low": -0.259357,
      "high": -0.128677,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.359041,
+     "mean": 0.354447,
      "low": 0.300068,
      "high": 0.400741,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0264681,
-     "low": -0.0195872,
+     "mean": 0.0260005,
+     "low": -0.0305784,
      "high": 0.0947079,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0902496,
+     "mean": 0.0905204,
      "low": -0.0154117,
-     "high": 0.182518,
+     "high": 0.186064,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0190055,
-     "low": -0.070351,
-     "high": 0.0136883,
+     "mean": -0.0191793,
+     "low": -0.0717499,
+     "high": 0.0116421,
      "fewest_sessions": 103
     }
    },
    "moves": {
     "USD": {
-     "sessions": 3969,
-     "z_sessions": 3719,
-     "mean_change_bp": 4.11679,
-     "sd_change_bp": 9.7957,
-     "latest": "2026-11-27",
-     "latest_base_bp": 13.2091,
-     "latest_row_bp": 23.6235,
-     "latest_change_bp": 10.4144,
-     "corr_z": 0.944898,
-     "sign_changes": 0.0637268,
+     "sessions": 3974,
+     "z_sessions": 3724,
+     "mean_change_bp": 4.12422,
+     "sd_change_bp": 9.79177,
+     "latest": "2026-12-04",
+     "latest_base_bp": 13.2043,
+     "latest_row_bp": 23.6228,
+     "latest_change_bp": 10.4185,
+     "corr_z": 0.945119,
+     "sign_changes": 0.0636412,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.246158,
-     "floored_row": 0.100025,
-     "floored_differ": 0.146133,
-     "traded_sessions": 2914,
-     "sign_changes_traded": 0.0631434,
-     "floored_base_traded": 0.000686342,
-     "floored_row_traded": 0.000686342,
-     "floor_free": 1981,
+     "floored_base": 0.245848,
+     "floored_row": 0.0998993,
+     "floored_differ": 0.145949,
+     "traded_sessions": 2919,
+     "sign_changes_traded": 0.0630353,
+     "floored_base_traded": 0.000685166,
+     "floored_row_traded": 0.000685166,
+     "floor_free": 1986,
      "floor_free_window": "730D",
      "floor_free_max_dz": 0.786974
     },
     "GBP": {
-     "sessions": 4107,
-     "z_sessions": 3857,
-     "mean_change_bp": 8.30651,
-     "sd_change_bp": 16.5807,
-     "latest": "2026-11-26",
-     "latest_base_bp": 104.686,
-     "latest_row_bp": 114.069,
-     "latest_change_bp": 9.38245,
-     "corr_z": 0.987488,
-     "sign_changes": 0.0251491,
+     "sessions": 4112,
+     "z_sessions": 3862,
+     "mean_change_bp": 8.30729,
+     "sd_change_bp": 16.5706,
+     "latest": "2026-12-03",
+     "latest_base_bp": 107.147,
+     "latest_row_bp": 115.867,
+     "latest_change_bp": 8.72014,
+     "corr_z": 0.987493,
+     "sign_changes": 0.0251165,
      "rstar_offset_mean": 0.0,
      "rstar_offset_sd": 0.0,
      "bp_per_pp": null,
-     "floored_base": 0.469929,
-     "floored_row": 0.465547,
-     "floored_differ": 0.00438276,
-     "traded_sessions": 2252,
-     "sign_changes_traded": 0.0430728,
-     "floored_base_traded": 0.0701599,
-     "floored_row_traded": 0.0701599,
-     "floor_free": 1087,
+     "floored_base": 0.469358,
+     "floored_row": 0.464981,
+     "floored_differ": 0.00437743,
+     "traded_sessions": 2257,
+     "sign_changes_traded": 0.0429774,
+     "floored_base_traded": 0.0700044,
+     "floored_row_traded": 0.0700044,
+     "floor_free": 1092,
      "floor_free_window": "730D",
      "floor_free_max_dz": 0.385892
     }
    },
    "side_changes": {
     "USD outright": {
-     "all": 0.222103,
-     "counted": 0.118051
+     "all": 0.221805,
+     "counted": 0.117849
     },
     "GBP outright": {
-     "all": 0.0554835,
-     "counted": 0.0808171
+     "all": 0.0554117,
+     "counted": 0.080638
     },
     "USD 2s10s": {
-     "all": 0.279908,
-     "counted": 0.277968
+     "all": 0.283247,
+     "counted": 0.281946
     },
     "GBP 2s10s": {
-     "all": 0.151095,
-     "counted": 0.222913
+     "all": 0.150886,
+     "counted": 0.222419
     },
     "GBP - USD 2y": {
-     "all": 0.0327103,
-     "counted": 0.0463847
+     "all": 0.0326654,
+     "counted": 0.0462795
     }
    },
    "elb_sessions": {
@@ -6046,72 +3620,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.37623,
-      "se": 1.47876,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.12719,
-      "se": 0.966977,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.56202,
-      "se": 1.57176,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.906326,
-      "se": 0.898119,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.753672,
-      "se": 0.860831,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.70413,
-      "se": 1.19288,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -0.985183,
-      "se": 0.38922,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.21738,
-      "se": 0.421335,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.225316,
-      "se": 0.377943,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.304112,
-      "se": 0.326616,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.455617,
-      "se": 0.392189,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.707035,
-      "se": 0.417475,
-      "sessions": 1773
-     }
-    }
    }
   },
   "slope_raw": {
@@ -6119,211 +3627,211 @@
    "label": "raw 8th minus 1st",
    "net": {
     "book": {
-     "sr": -0.328733,
-     "se": 0.302053,
-     "sessions": 2914
+     "sr": -0.329475,
+     "se": 0.301836,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.938355,
-     "se": 0.353032,
-     "sessions": 2914
+     "sr": -0.942207,
+     "se": 0.35318,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.63566,
-     "se": 0.367262,
-     "sessions": 2252
+     "sr": 0.630834,
+     "se": 0.366395,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.21625,
-     "se": 0.297583,
-     "sessions": 2914
+     "sr": 0.213577,
+     "se": 0.297251,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": 0.00804009,
-     "se": 0.335037,
-     "sessions": 2252
+     "sr": 0.0166016,
+     "se": 0.334691,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.252738,
-     "se": 0.340607,
-     "sessions": 2199
+     "sr": -0.252436,
+     "se": 0.340188,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": 0.0851332,
-     "se": 0.294742,
-     "sessions": 2914
+     "sr": 0.084092,
+     "se": 0.294483,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.622362,
-     "se": 0.321392,
-     "sessions": 2914
+     "sr": -0.626604,
+     "se": 0.32148,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.858563,
-     "se": 0.391877,
-     "sessions": 2252
+     "sr": 0.853522,
+     "se": 0.390833,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.334704,
-     "se": 0.30229,
-     "sessions": 2914
+     "sr": 0.331815,
+     "se": 0.3019,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": 0.254398,
-     "se": 0.34041,
-     "sessions": 2252
+     "sr": 0.262629,
+     "se": 0.34039,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.153315,
-     "se": 0.337259,
-     "sessions": 2199
+     "sr": -0.153132,
+     "se": 0.336852,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.341589,
-     "se": 0.297409,
-     "sessions": 3018
+     "sr": -0.342305,
+     "se": 0.297204,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.955657,
-     "se": 0.350376,
-     "sessions": 2992
+     "sr": -0.959412,
+     "se": 0.350523,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.585337,
-     "se": 0.355808,
-     "sessions": 2338
+     "sr": 0.580707,
+     "se": 0.355025,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": 0.200181,
-     "se": 0.293198,
-     "sessions": 2992
+     "sr": 0.197591,
+     "se": 0.292886,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.102052,
-     "se": 0.329667,
-     "sessions": 2338
+     "sr": -0.093625,
+     "se": 0.329188,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.256367,
-     "se": 0.336278,
-     "sessions": 2258
+     "sr": -0.256069,
+     "se": 0.335875,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": 0.0960262,
-     "se": 0.289762,
-     "sessions": 3018
+     "sr": 0.0950002,
+     "se": 0.289514,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.570177,
-     "se": 0.313014,
-     "sessions": 2992
+     "sr": -0.574408,
+     "se": 0.313086,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.827834,
-     "se": 0.380944,
-     "sessions": 2338
+     "sr": 0.822965,
+     "se": 0.379975,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": 0.32181,
-     "se": 0.297725,
-     "sessions": 2992
+     "sr": 0.319004,
+     "se": 0.297357,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": 0.153582,
-     "se": 0.330746,
-     "sessions": 2338
+     "sr": 0.161677,
+     "se": 0.330608,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.150949,
-     "se": 0.332765,
-     "sessions": 2258
+     "sr": -0.150773,
+     "se": 0.332373,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.168439,
+    "book": 0.168802,
     "USD outright": 0.0,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.331682,
-    "GBP 2s10s": 0.397258,
+    "USD 2s10s": 0.332081,
+    "GBP 2s10s": 0.397207,
     "GBP - USD 2y": 0.0
    },
    "change": {
-    "book": 0.301903,
+    "book": 0.307,
     "USD outright": 0.0,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.319569,
-    "GBP 2s10s": 0.44248,
+    "USD 2s10s": 0.314507,
+    "GBP 2s10s": 0.460406,
     "GBP - USD 2y": 0.0
    },
    "paired_se_newey_west": {
-    "book": 0.150041,
+    "book": 0.149614,
     "USD outright": 0.0,
     "GBP outright": 0.0,
-    "USD 2s10s": 0.285283,
-    "GBP 2s10s": 0.35739,
+    "USD 2s10s": 0.285152,
+    "GBP 2s10s": 0.355751,
     "GBP - USD 2y": 0.0
    },
    "ic": {
     "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
+     "ic": -0.117553,
+     "t": -1.70443,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.357465,
-     "t": 4.33712,
-     "sessions": 2230
+     "ic": 0.353212,
+     "t": 4.27812,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.127652,
-     "t": 1.91531,
-     "sessions": 2892
+     "ic": 0.124603,
+     "t": 1.86885,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.147047,
-     "t": 2.03674,
-     "sessions": 2230
+     "ic": 0.145546,
+     "t": 2.01485,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0294237,
-     "t": -0.378644,
-     "sessions": 2177
+     "ic": -0.0298512,
+     "t": -0.384718,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.113104,
+     "mean": -0.116484,
      "low": -0.200441,
      "high": -0.0541726,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.356339,
+     "mean": 0.352143,
      "low": 0.294405,
      "high": 0.392831,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.124057,
+     "mean": 0.121055,
      "low": 0.0911142,
      "high": 0.16365,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.145682,
+     "mean": 0.144259,
      "low": 0.0925863,
      "high": 0.195093,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0259846,
-     "low": -0.0906753,
+     "mean": -0.026288,
+     "low": -0.0928157,
      "high": 0.0108729,
      "fewest_sessions": 103
     }
@@ -6339,12 +3847,12 @@
      "counted": 0.0
     },
     "USD 2s10s": {
-     "all": 0.414529,
-     "counted": 0.479753
+     "all": 0.415371,
+     "counted": 0.480644
     },
     "GBP 2s10s": {
-     "all": 0.348489,
-     "counted": 0.549734
+     "all": 0.349391,
+     "counted": 0.550731
     },
     "GBP - USD 2y": {
      "all": 0.0,
@@ -6358,72 +3866,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.59765,
-      "se": 1.58167,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.51413,
-      "se": 1.54929,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 1.06015,
-      "se": 0.945036,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": 0.672006,
-      "se": 0.84109,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.58402,
-      "se": 1.14384,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -0.86396,
-      "se": 0.374247,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.35373,
-      "se": 0.442036,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.134069,
-      "se": 0.374909,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": 0.0864478,
-      "se": 0.319913,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.161765,
-      "se": 0.375729,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.710164,
-      "se": 0.417846,
-      "sessions": 1773
-     }
-    }
    }
   },
   "carry_filter": {
@@ -6431,211 +3873,211 @@
    "label": "on",
    "net": {
     "book": {
-     "sr": -0.531604,
-     "se": 0.314309,
-     "sessions": 2914
+     "sr": -0.539654,
+     "se": 0.314639,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.833925,
-     "se": 0.341502,
-     "sessions": 2914
+     "sr": -0.838005,
+     "se": 0.341648,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.711012,
-     "se": 0.374932,
-     "sessions": 2252
+     "sr": 0.706051,
+     "se": 0.373999,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": -0.101043,
-     "se": 0.294913,
-     "sessions": 2914
+     "sr": -0.100959,
+     "se": 0.294667,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.43444,
-     "se": 0.350484,
-     "sessions": 2252
+     "sr": -0.443805,
+     "se": 0.35076,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.206048,
-     "se": 0.338835,
-     "sessions": 2199
+     "sr": -0.205803,
+     "se": 0.338422,
+     "sessions": 2204
     }
    },
    "gross": {
     "book": {
-     "sr": -0.0976435,
-     "se": 0.29491,
-     "sessions": 2914
+     "sr": -0.106264,
+     "se": 0.294793,
+     "sessions": 2919
     },
     "USD outright": {
-     "sr": -0.526824,
-     "se": 0.313915,
-     "sessions": 2914
+     "sr": -0.531293,
+     "se": 0.313979,
+     "sessions": 2919
     },
     "GBP outright": {
-     "sr": 0.932501,
-     "se": 0.401245,
-     "sessions": 2252
+     "sr": 0.927327,
+     "se": 0.400136,
+     "sessions": 2257
     },
     "USD 2s10s": {
-     "sr": 0.0150815,
-     "se": 0.29418,
-     "sessions": 2914
+     "sr": 0.0150689,
+     "se": 0.293935,
+     "sessions": 2919
     },
     "GBP 2s10s": {
-     "sr": -0.174778,
-     "se": 0.337581,
-     "sessions": 2252
+     "sr": -0.184648,
+     "se": 0.337509,
+     "sessions": 2257
     },
     "GBP - USD 2y": {
-     "sr": -0.113268,
-     "se": 0.336368,
-     "sessions": 2199
+     "sr": -0.113133,
+     "se": 0.335965,
+     "sessions": 2204
     }
    },
    "own": {
     "book": {
-     "sr": -0.530987,
-     "se": 0.308802,
-     "sessions": 3018
+     "sr": -0.538851,
+     "se": 0.309121,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.854057,
-     "se": 0.339139,
-     "sessions": 2992
+     "sr": -0.858029,
+     "se": 0.339285,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.658293,
-     "se": 0.362633,
-     "sessions": 2338
+     "sr": 0.653537,
+     "se": 0.361788,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.123027,
-     "se": 0.2914,
-     "sessions": 2992
+     "sr": -0.122927,
+     "se": 0.291162,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.532898,
-     "se": 0.351382,
-     "sessions": 2338
+     "sr": -0.5418,
+     "se": 0.351749,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.21036,
-     "se": 0.334525,
-     "sessions": 2258
+     "sr": -0.210116,
+     "se": 0.334128,
+     "sessions": 2263
     }
    },
    "own_gross": {
     "book": {
-     "sr": -0.0792358,
-     "se": 0.289549,
-     "sessions": 3018
+     "sr": -0.0876839,
+     "se": 0.289418,
+     "sessions": 3023
     },
     "USD outright": {
-     "sr": -0.47504,
-     "se": 0.306248,
-     "sessions": 2992
+     "sr": -0.479492,
+     "se": 0.306291,
+     "sessions": 2997
     },
     "GBP outright": {
-     "sr": 0.899779,
-     "se": 0.389661,
-     "sessions": 2338
+     "sr": 0.894785,
+     "se": 0.388632,
+     "sessions": 2343
     },
     "USD 2s10s": {
-     "sr": -0.00792371,
-     "se": 0.290308,
-     "sessions": 2992
+     "sr": -0.00791729,
+     "se": 0.290073,
+     "sessions": 2997
     },
     "GBP 2s10s": {
-     "sr": -0.269551,
-     "se": 0.334732,
-     "sessions": 2338
+     "sr": -0.278943,
+     "se": 0.334797,
+     "sessions": 2343
     },
     "GBP - USD 2y": {
-     "sr": -0.111451,
-     "se": 0.331911,
-     "sessions": 2258
+     "sr": -0.111322,
+     "se": 0.331523,
+     "sessions": 2263
     }
    },
    "paired_se": {
-    "book": 0.0520622,
-    "USD outright": 0.066814,
-    "GBP outright": 0.0444208,
-    "USD 2s10s": 0.056303,
+    "book": 0.052336,
+    "USD outright": 0.0667425,
+    "GBP outright": 0.0443647,
+    "USD 2s10s": 0.0575293,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.0392922
+    "GBP - USD 2y": 0.0392454
    },
    "change": {
-    "book": 0.0990322,
-    "USD outright": 0.10443,
-    "GBP outright": 0.0753519,
-    "USD 2s10s": 0.00227546,
+    "book": 0.096821,
+    "USD outright": 0.104202,
+    "GBP outright": 0.0752175,
+    "USD 2s10s": -2.88221e-05,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.0466891
+    "GBP - USD 2y": 0.0466334
    },
    "paired_se_newey_west": {
-    "book": 0.0428771,
-    "USD outright": 0.0775803,
-    "GBP outright": 0.0562287,
-    "USD 2s10s": 0.0346327,
+    "book": 0.0429266,
+    "USD outright": 0.0774986,
+    "GBP outright": 0.0561586,
+    "USD 2s10s": 0.034803,
     "GBP 2s10s": 0.0,
-    "GBP - USD 2y": 0.0334773
+    "GBP - USD 2y": 0.0334382
    },
    "ic": {
     "USD outright": {
-     "ic": -0.114142,
-     "t": -1.65468,
-     "sessions": 2892
+     "ic": -0.117553,
+     "t": -1.70443,
+     "sessions": 2897
     },
     "GBP outright": {
-     "ic": 0.357465,
-     "t": 4.33712,
-     "sessions": 2230
+     "ic": 0.353212,
+     "t": 4.27812,
+     "sessions": 2235
     },
     "USD 2s10s": {
-     "ic": 0.0892123,
-     "t": 1.32,
-     "sessions": 2892
+     "ic": 0.0884669,
+     "t": 1.31001,
+     "sessions": 2897
     },
     "GBP 2s10s": {
-     "ic": 0.0624035,
-     "t": 0.863131,
-     "sessions": 2230
+     "ic": 0.0633592,
+     "t": 0.877239,
+     "sessions": 2235
     },
     "GBP - USD 2y": {
-     "ic": -0.0294237,
-     "t": -0.378644,
-     "sessions": 2177
+     "ic": -0.0298512,
+     "t": -0.384718,
+     "sessions": 2182
     }
    },
    "ic_offsets": {
     "USD outright": {
-     "mean": -0.113104,
+     "mean": -0.116484,
      "low": -0.200441,
      "high": -0.0541726,
      "fewest_sessions": 137
     },
     "GBP outright": {
-     "mean": 0.356339,
+     "mean": 0.352143,
      "low": 0.294405,
      "high": 0.392831,
      "fewest_sessions": 106
     },
     "USD 2s10s": {
-     "mean": 0.0895373,
-     "low": 0.0214549,
+     "mean": 0.0890202,
+     "low": 0.0126327,
      "high": 0.177262,
      "fewest_sessions": 137
     },
     "GBP 2s10s": {
-     "mean": 0.0632351,
+     "mean": 0.0641397,
      "low": -0.0437117,
-     "high": 0.131602,
+     "high": 0.135367,
      "fewest_sessions": 106
     },
     "GBP - USD 2y": {
-     "mean": -0.0259846,
-     "low": -0.0906753,
+     "mean": -0.026288,
+     "low": -0.0928157,
      "high": 0.0108729,
      "fewest_sessions": 103
     }
@@ -6643,24 +4085,24 @@
    "moves": {},
    "side_changes": {
     "USD outright": {
-     "all": 0.0225867,
-     "counted": 0.0288264
+     "all": 0.0225564,
+     "counted": 0.028777
     },
     "GBP outright": {
-     "all": 0.00362976,
-     "counted": 0.0062167
+     "all": 0.00362506,
+     "counted": 0.00620292
     },
     "USD 2s10s": {
-     "all": 0.029115,
-     "counted": 0.0346603
+     "all": 0.0305124,
+     "counted": 0.0363138
     },
     "GBP 2s10s": {
      "all": 0.0,
      "counted": 0.0
     },
     "GBP - USD 2y": {
-     "all": 0.0104453,
-     "counted": 0.0172806
+     "all": 0.010431,
+     "counted": 0.0172414
     }
    },
    "elb_sessions": {
@@ -6670,72 +4112,6 @@
    "first_estimate": {
     "USD": null,
     "GBP": null
-   },
-   "split": {
-    "inside": {
-     "book": {
-      "sr": 2.13114,
-      "se": 1.36777,
-      "sessions": 441
-     },
-     "USD outright": {
-      "sr": 1.66064,
-      "se": 1.16628,
-      "sessions": 441
-     },
-     "GBP outright": {
-      "sr": 2.57799,
-      "se": 1.57928,
-      "sessions": 438
-     },
-     "USD 2s10s": {
-      "sr": 0.499643,
-      "se": 0.801966,
-      "sessions": 441
-     },
-     "GBP 2s10s": {
-      "sr": -0.528719,
-      "se": 0.81104,
-      "sessions": 438
-     },
-     "GBP - USD 2y": {
-      "sr": 1.58402,
-      "se": 1.14384,
-      "sessions": 426
-     }
-    },
-    "without": {
-     "book": {
-      "sr": -1.03292,
-      "se": 0.395482,
-      "sessions": 2473
-     },
-     "USD outright": {
-      "sr": -1.24383,
-      "se": 0.425255,
-      "sessions": 2473
-     },
-     "GBP outright": {
-      "sr": 0.207125,
-      "se": 0.377217,
-      "sessions": 1814
-     },
-     "USD 2s10s": {
-      "sr": -0.23814,
-      "se": 0.323812,
-      "sessions": 2473
-     },
-     "GBP 2s10s": {
-      "sr": -0.409192,
-      "se": 0.388607,
-      "sessions": 1814
-     },
-     "GBP - USD 2y": {
-      "sr": -0.654986,
-      "se": 0.411513,
-      "sessions": 1773
-     }
-    }
    }
   }
  }

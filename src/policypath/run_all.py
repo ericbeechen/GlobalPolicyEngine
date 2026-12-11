@@ -12,6 +12,10 @@ give reports cut at different dates, so the run stops rather than build them.
 The sources' own lags are fine: updated together, the Bank's curve can end a
 session or two before CME's settles, and that is the data, not a stale cache.
 
+Warnings are not errors, so the run hides them, here and in every step. Set
+PYTHONWARNINGS to see them: `$env:PYTHONWARNINGS = "default"` first in
+PowerShell, or a PYTHONWARNINGS=default line in .env.
+
     uv run all
     uv run all --cache-only              # build from the cache as it is (the check still runs)
     uv run all --from build_portfolio    # resume at a step
@@ -23,6 +27,7 @@ from pathlib import Path
 import subprocess
 import sys
 import time
+import warnings
 from policypath import config
 from policypath.sources import cache
 
@@ -95,6 +100,9 @@ def main():
         todo = todo[names.index(args.start):]
 
     env = env_file()
+    if "PYTHONWARNINGS" not in env:   # warnings are not errors: hidden here and in every step unless asked for
+        env["PYTHONWARNINGS"] = "ignore"
+        warnings.simplefilter("ignore")
     t0 = time.perf_counter()
     checked = False
     for i, (script, *flags) in enumerate(todo, 1):
