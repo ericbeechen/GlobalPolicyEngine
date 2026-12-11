@@ -10,6 +10,7 @@ ALFRED's own ``realtime_start`` so the rule can be checked against it.
 """
 
 import os
+import time
 import numpy as np
 import pandas as pd
 import requests
@@ -19,6 +20,9 @@ from policypath.sources.base import VINTAGE_COLUMNS, Source, require_published
 BASE = "https://api.stlouisfed.org/fred/"
 PAGE = 100_000
 MAX_VINTAGES = 2000
+# FRED's API now and then times out or answers a 5xx (a read timeout cost the 7:30 run its USD pull on Dec 8, 2026),
+# so a request is tried again after a wait: TRIES in all, 10 s to connect and READ_WAIT s to answer each time.
+RETRY_STATUS, TRIES, WAITS, CONNECT_WAIT, READ_WAIT = {429, 500, 502, 503, 504}, 3, (5.0, 15.0), 10, 45
 
 
 def _key():
@@ -29,12 +33,23 @@ def _key():
 
 
 def _request(endpoint, params):
-    """One FRED request, as JSON.
+    """One FRED request, as JSON, tried again after a wait on a timeout, a lost connection, a 429, or a 5xx.
 
     Errors report FRED's own message, never the URL: it would carry the API key.
     """
     params = {"api_key": _key(), "file_type": "json", **params}
-    r = requests.get(BASE + endpoint, params=params, timeout=60)
+    for attempt in range(TRIES):
+        last = attempt + 1 == TRIES
+        try:
+            r = requests.get(BASE + endpoint, params=params, timeout=(CONNECT_WAIT, READ_WAIT))
+        except (requests.Timeout, requests.ConnectionError) as e:
+            if last:  # the exception's text carries the URL, and so the key: only its kind is said
+                raise RuntimeError(f"FRED {endpoint} {params.get('series_id')}: no answer "
+                                   f"({type(e).__name__}), {TRIES} tries") from None
+        else:
+            if r.status_code not in RETRY_STATUS or last:
+                break
+        time.sleep(WAITS[min(attempt, len(WAITS) - 1)])
     if not r.ok:
         try:
             msg = r.json()["error_message"]
