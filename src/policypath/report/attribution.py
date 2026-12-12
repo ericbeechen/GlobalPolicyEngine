@@ -969,8 +969,12 @@ def _level_year_table(n):
 
 
 def _num(x, spec):
-    """`x` formatted by `spec`, or n/a where there is no number."""
-    return "n/a" if x is None or pd.isna(x) else format(x, spec)
+    """`x` formatted by `spec`, or n/a where there is no number.
+
+    Rounded first to the six significant figures `results` writes, so a value on a rounding tie (-0.05450002 prints
+    -0.055, its stored -0.0545 prints -0.054) reads the same here as in metrics.json and build_numbers can find it.
+    """
+    return "n/a" if x is None or pd.isna(x) else format(float(f"{x:.6g}"), spec)
 
 
 def _ic_table(n):
