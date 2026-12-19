@@ -1,7 +1,7 @@
 {
  "sessions": [
   "2011-08-24",
-  "2026-12-11"
+  "2026-12-18"
  ],
  "horizon_days": 91,
  "enter": 1.0,
@@ -9,65 +9,65 @@
  "breakeven": {
   "USD outright": {
    "signals": {
-    "sessions": 1504,
-    "bleeding": 0.461436,
-    "no_pay": 0.257979,
+    "sessions": 1509,
+    "bleeding": 0.459907,
+    "no_pay": 0.257124,
     "shares": {
-     "earns": 0.538564,
-     "bleeds_pays": 0.203457,
-     "no_pay": 0.257979
+     "earns": 0.540093,
+     "bleeds_pays": 0.202783,
+     "no_pay": 0.257124
     },
-    "right": 0.386968,
+    "right": 0.385686,
     "right_sessions": 582,
     "right_but_lost": 0.362543,
     "right_but_lost_sessions": 211,
     "right_but_lost_rate_bp": 4.62069,
     "right_but_lost_carry_roll_bp": -9.99035,
-    "expected_bp": 11.362,
-    "next_bp": 2.13032,
+    "expected_bp": 11.4418,
+    "next_bp": 2.10205,
     "next_bleeding_bp": 10.2514,
-    "next_rest_bp": -4.82778,
+    "next_rest_bp": -4.83742,
     "next_no_pay_bp": 7.70361,
-    "next_pays_bp": 0.192652,
+    "next_pays_bp": 0.163247,
     "next_by_group_bp": {
-     "earns": -4.82778,
+     "earns": -4.83742,
      "bleeds_pays": 13.482,
      "no_pay": 7.70361
     },
     "count_by_group": {
-     "earns": 810,
+     "earns": 815,
      "bleeds_pays": 306,
      "no_pay": 388
     }
    },
    "all": {
-    "sessions": 3350,
-    "bleeding": 0.466269,
-    "no_pay": 0.327761,
+    "sessions": 3355,
+    "bleeding": 0.465574,
+    "no_pay": 0.327273,
     "shares": {
-     "earns": 0.533731,
-     "bleeds_pays": 0.138507,
-     "no_pay": 0.327761
+     "earns": 0.534426,
+     "bleeds_pays": 0.138301,
+     "no_pay": 0.327273
     },
-    "right": 0.468955,
+    "right": 0.468256,
     "right_sessions": 1571,
     "right_but_lost": 0.280713,
     "right_but_lost_sessions": 441,
     "right_but_lost_rate_bp": 5.74812,
     "right_but_lost_carry_roll_bp": -13.6982,
-    "expected_bp": 7.71238,
-    "next_bp": -0.738657,
+    "expected_bp": 7.75375,
+    "next_bp": -0.747094,
     "next_bleeding_bp": 6.31882,
-    "next_rest_bp": -6.90408,
+    "next_rest_bp": -6.90268,
     "next_no_pay_bp": 3.45674,
-    "next_pays_bp": -2.78419,
+    "next_pays_bp": -2.7922,
     "next_by_group_bp": {
-     "earns": -6.90408,
+     "earns": -6.90268,
      "bleeds_pays": 13.0916,
      "no_pay": 3.45674
     },
     "count_by_group": {
-     "earns": 1788,
+     "earns": 1793,
      "bleeds_pays": 464,
      "no_pay": 1098
     }
@@ -75,65 +75,65 @@
   },
   "GBP outright": {
    "signals": {
-    "sessions": 1715,
-    "bleeding": 0.571429,
-    "no_pay": 0.153936,
+    "sessions": 1720,
+    "bleeding": 0.569767,
+    "no_pay": 0.153488,
     "shares": {
-     "earns": 0.428571,
-     "bleeds_pays": 0.417493,
-     "no_pay": 0.153936
+     "earns": 0.430233,
+     "bleeds_pays": 0.416279,
+     "no_pay": 0.153488
     },
-    "right": 0.613411,
+    "right": 0.611628,
     "right_sessions": 1052,
     "right_but_lost": 0.206274,
     "right_but_lost_sessions": 217,
     "right_but_lost_rate_bp": 7.97759,
     "right_but_lost_carry_roll_bp": -19.3013,
-    "expected_bp": 6.1669,
-    "next_bp": 12.9649,
+    "expected_bp": 6.28117,
+    "next_bp": 12.9687,
     "next_bleeding_bp": 20.0223,
-    "next_rest_bp": 3.55506,
+    "next_rest_bp": 3.62737,
     "next_no_pay_bp": 37.212,
-    "next_pays_bp": 8.55335,
+    "next_pays_bp": 8.57294,
     "next_by_group_bp": {
-     "earns": 3.55506,
+     "earns": 3.62737,
      "bleeds_pays": 13.6843,
      "no_pay": 37.212
     },
     "count_by_group": {
-     "earns": 735,
+     "earns": 740,
      "bleeds_pays": 716,
      "no_pay": 264
     }
    },
    "all": {
-    "sessions": 3488,
-    "bleeding": 0.517775,
-    "no_pay": 0.25172,
+    "sessions": 3493,
+    "bleeding": 0.517034,
+    "no_pay": 0.25136,
     "shares": {
-     "earns": 0.482225,
-     "bleeds_pays": 0.266055,
-     "no_pay": 0.25172
+     "earns": 0.482966,
+     "bleeds_pays": 0.265674,
+     "no_pay": 0.25136
     },
-    "right": 0.573968,
+    "right": 0.573146,
     "right_sessions": 2002,
     "right_but_lost": 0.204795,
     "right_but_lost_sessions": 410,
     "right_but_lost_rate_bp": 8.08586,
     "right_but_lost_carry_roll_bp": -17.2092,
-    "expected_bp": 4.20879,
-    "next_bp": 7.07237,
+    "expected_bp": 4.26786,
+    "next_bp": 7.08266,
     "next_bleeding_bp": 8.43672,
-    "next_rest_bp": 5.60743,
+    "next_rest_bp": 5.63307,
     "next_no_pay_bp": 5.11529,
-    "next_pays_bp": 7.73073,
+    "next_pays_bp": 7.74321,
     "next_by_group_bp": {
-     "earns": 5.60743,
+     "earns": 5.63307,
      "bleeds_pays": 11.5792,
      "no_pay": 5.11529
     },
     "count_by_group": {
-     "earns": 1682,
+     "earns": 1687,
      "bleeds_pays": 928,
      "no_pay": 878
     }
@@ -173,33 +173,33 @@
     }
    },
    "all": {
-    "sessions": 3100,
-    "bleeding": 0.663226,
-    "no_pay": 0.337419,
+    "sessions": 3105,
+    "bleeding": 0.662158,
+    "no_pay": 0.336876,
     "shares": {
-     "earns": 0.336774,
-     "bleeds_pays": 0.325806,
-     "no_pay": 0.337419
+     "earns": 0.337842,
+     "bleeds_pays": 0.325282,
+     "no_pay": 0.336876
     },
-    "right": 0.57,
+    "right": 0.569082,
     "right_sessions": 1767,
     "right_but_lost": 0.186757,
     "right_but_lost_sessions": 330,
     "right_but_lost_rate_bp": 6.50591,
     "right_but_lost_carry_roll_bp": -14.1872,
-    "expected_bp": 3.10685,
-    "next_bp": 0.585555,
+    "expected_bp": 3.12445,
+    "next_bp": 0.583777,
     "next_bleeding_bp": 2.71401,
-    "next_rest_bp": -3.60612,
+    "next_rest_bp": -3.59141,
     "next_no_pay_bp": 0.141022,
-    "next_pays_bp": 0.811934,
+    "next_pays_bp": 0.808702,
     "next_by_group_bp": {
-     "earns": -3.60612,
+     "earns": -3.59141,
      "bleeds_pays": 5.37872,
      "no_pay": 0.141022
     },
     "count_by_group": {
-     "earns": 1044,
+     "earns": 1049,
      "bleeds_pays": 1010,
      "no_pay": 1046
     }
@@ -207,65 +207,65 @@
   },
   "GBP 2s10s": {
    "signals": {
-    "sessions": 990,
-    "bleeding": 0.639394,
-    "no_pay": 0.00606061,
+    "sessions": 995,
+    "bleeding": 0.636181,
+    "no_pay": 0.00603015,
     "shares": {
-     "earns": 0.360606,
-     "bleeds_pays": 0.633333,
-     "no_pay": 0.00606061
+     "earns": 0.363819,
+     "bleeds_pays": 0.630151,
+     "no_pay": 0.00603015
     },
-    "right": 0.521212,
+    "right": 0.518593,
     "right_sessions": 516,
     "right_but_lost": 0.125969,
     "right_but_lost_sessions": 65,
     "right_but_lost_rate_bp": 3.70345,
     "right_but_lost_carry_roll_bp": -6.97348,
-    "expected_bp": 21.2,
-    "next_bp": -2.5149,
+    "expected_bp": 21.1835,
+    "next_bp": -2.55,
     "next_bleeding_bp": -5.535,
-    "next_rest_bp": 2.84007,
+    "next_rest_bp": 2.66963,
     "next_no_pay_bp": 26.6849,
-    "next_pays_bp": -2.69295,
+    "next_pays_bp": -2.72736,
     "next_by_group_bp": {
-     "earns": 2.84007,
+     "earns": 2.66963,
      "bleeds_pays": -5.84333,
      "no_pay": 26.6849
     },
     "count_by_group": {
-     "earns": 357,
+     "earns": 362,
      "bleeds_pays": 627,
      "no_pay": 6
     }
    },
    "all": {
-    "sessions": 3238,
-    "bleeding": 0.586782,
-    "no_pay": 0.0673255,
+    "sessions": 3243,
+    "bleeding": 0.585877,
+    "no_pay": 0.0672217,
     "shares": {
-     "earns": 0.413218,
-     "bleeds_pays": 0.519456,
-     "no_pay": 0.0673255
+     "earns": 0.414123,
+     "bleeds_pays": 0.518656,
+     "no_pay": 0.0672217
     },
-    "right": 0.455528,
+    "right": 0.454826,
     "right_sessions": 1475,
     "right_but_lost": 0.132881,
     "right_but_lost_sessions": 196,
     "right_but_lost_rate_bp": 4.31238,
     "right_but_lost_carry_roll_bp": -9.43367,
-    "expected_bp": 10.3774,
-    "next_bp": -4.58845,
+    "expected_bp": 10.389,
+    "next_bp": -4.59602,
     "next_bleeding_bp": -5.22419,
-    "next_rest_bp": -3.68567,
+    "next_rest_bp": -3.70732,
     "next_no_pay_bp": 2.74226,
-    "next_pays_bp": -5.11762,
+    "next_pays_bp": -5.12486,
     "next_by_group_bp": {
-     "earns": -3.68567,
+     "earns": -3.70732,
      "bleeds_pays": -6.25671,
      "no_pay": 2.74226
     },
     "count_by_group": {
-     "earns": 1338,
+     "earns": 1343,
      "bleeds_pays": 1682,
      "no_pay": 218
     }
@@ -273,133 +273,133 @@
   },
   "GBP - USD 2y": {
    "signals": {
-    "sessions": 1864,
-    "bleeding": 0.304185,
-    "no_pay": 0.108369,
+    "sessions": 1868,
+    "bleeding": 0.305675,
+    "no_pay": 0.108137,
     "shares": {
-     "earns": 0.695815,
-     "bleeds_pays": 0.195815,
-     "no_pay": 0.108369
+     "earns": 0.694325,
+     "bleeds_pays": 0.197537,
+     "no_pay": 0.108137
     },
-    "right": 0.475322,
-    "right_sessions": 886,
-    "right_but_lost": 0.0756208,
+    "right": 0.476445,
+    "right_sessions": 890,
+    "right_but_lost": 0.0752809,
     "right_but_lost_sessions": 67,
     "right_but_lost_rate_bp": 3.37133,
     "right_but_lost_carry_roll_bp": -7.3303,
-    "expected_bp": 13.4202,
-    "next_bp": 2.98583,
-    "next_bleeding_bp": 5.31775,
+    "expected_bp": 13.4049,
+    "next_bp": 3.0169,
+    "next_bleeding_bp": 5.40305,
     "next_rest_bp": 1.9664,
     "next_no_pay_bp": 5.21349,
-    "next_pays_bp": 2.71508,
+    "next_pays_bp": 2.75057,
     "next_by_group_bp": {
      "earns": 1.9664,
-     "bleeds_pays": 5.37545,
+     "bleeds_pays": 5.50682,
      "no_pay": 5.21349
     },
     "count_by_group": {
      "earns": 1297,
-     "bleeds_pays": 365,
+     "bleeds_pays": 369,
      "no_pay": 202
     }
    },
    "all": {
-    "sessions": 3273,
-    "bleeding": 0.403911,
-    "no_pay": 0.226092,
+    "sessions": 3278,
+    "bleeding": 0.40482,
+    "no_pay": 0.226052,
     "shares": {
-     "earns": 0.596089,
-     "bleeds_pays": 0.177819,
-     "no_pay": 0.226092
+     "earns": 0.59518,
+     "bleeds_pays": 0.178768,
+     "no_pay": 0.226052
     },
-    "right": 0.501375,
-    "right_sessions": 1641,
-    "right_but_lost": 0.0999391,
+    "right": 0.502135,
+    "right_sessions": 1646,
+    "right_but_lost": 0.0996355,
     "right_but_lost_sessions": 164,
     "right_but_lost_rate_bp": 4.54109,
     "right_but_lost_carry_roll_bp": -9.91143,
-    "expected_bp": 8.67143,
-    "next_bp": 2.52092,
-    "next_bleeding_bp": 0.142646,
+    "expected_bp": 8.66585,
+    "next_bp": 2.54443,
+    "next_bleeding_bp": 0.209681,
     "next_rest_bp": 4.13244,
-    "next_no_pay_bp": -0.732578,
-    "next_pays_bp": 3.4714,
+    "next_no_pay_bp": -0.705016,
+    "next_pays_bp": 3.49351,
     "next_by_group_bp": {
      "earns": 4.13244,
-     "bleeds_pays": 1.25547,
-     "no_pay": -0.732578
+     "bleeds_pays": 1.36632,
+     "no_pay": -0.705016
     },
     "count_by_group": {
      "earns": 1951,
-     "bleeds_pays": 582,
-     "no_pay": 740
+     "bleeds_pays": 586,
+     "no_pay": 741
     }
    }
   },
   "pooled": {
    "signals": {
-    "sessions": 7560,
-    "bleeding": 0.52037,
-    "no_pay": 0.171429,
+    "sessions": 7579,
+    "bleeding": 0.519594,
+    "no_pay": 0.170999,
     "shares": {
-     "earns": 0.47963,
-     "bleeds_pays": 0.348942,
-     "no_pay": 0.171429
+     "earns": 0.480406,
+     "bleeds_pays": 0.348595,
+     "no_pay": 0.170999
     },
-    "right": 0.524471,
-    "right_sessions": 3965,
-    "right_but_lost": 0.185876,
+    "right": 0.523684,
+    "right_sessions": 3969,
+    "right_but_lost": 0.185689,
     "right_but_lost_sessions": 737,
     "right_but_lost_rate_bp": 6.09691,
     "right_but_lost_carry_roll_bp": -13.5281,
-    "expected_bp": 10.7069,
-    "next_bp": 4.20796,
-    "next_bleeding_bp": 7.38116,
-    "next_rest_bp": 0.765208,
+    "expected_bp": 10.7486,
+    "next_bp": 4.20556,
+    "next_bleeding_bp": 7.39144,
+    "next_rest_bp": 0.759801,
     "next_no_pay_bp": 11.5891,
-    "next_pays_bp": 2.68082,
+    "next_pays_bp": 2.68254,
     "next_by_group_bp": {
-     "earns": 0.765208,
-     "bleeds_pays": 5.31387,
+     "earns": 0.759801,
+     "bleeds_pays": 5.33231,
      "no_pay": 11.5891
     },
     "count_by_group": {
-     "earns": 3626,
-     "bleeds_pays": 2638,
+     "earns": 3641,
+     "bleeds_pays": 2642,
      "no_pay": 1296
     }
    },
    "all": {
-    "sessions": 16449,
-    "bleeding": 0.525625,
-    "no_pay": 0.24196,
+    "sessions": 16474,
+    "bleeding": 0.525131,
+    "no_pay": 0.241654,
     "shares": {
-     "earns": 0.474375,
-     "bleeds_pays": 0.283665,
-     "no_pay": 0.24196
+     "earns": 0.474869,
+     "bleeds_pays": 0.283477,
+     "no_pay": 0.241654
     },
-    "right": 0.514074,
-    "right_sessions": 8456,
-    "right_but_lost": 0.182237,
+    "right": 0.513597,
+    "right_sessions": 8461,
+    "right_but_lost": 0.18213,
     "right_but_lost_sessions": 1541,
     "right_but_lost_rate_bp": 6.22131,
     "right_but_lost_carry_roll_bp": -13.7917,
-    "expected_bp": 6.81692,
-    "next_bp": 1.05798,
-    "next_bleeding_bp": 2.42301,
-    "next_rest_bp": -0.454523,
-    "next_no_pay_bp": 2.13315,
-    "next_pays_bp": 0.714794,
+    "expected_bp": 6.84236,
+    "next_bp": 1.06116,
+    "next_bleeding_bp": 2.43198,
+    "next_rest_bp": -0.454742,
+    "next_no_pay_bp": 2.13756,
+    "next_pays_bp": 0.718157,
     "next_by_group_bp": {
-     "earns": -0.454523,
-     "bleeds_pays": 2.67025,
-     "no_pay": 2.13315
+     "earns": -0.454742,
+     "bleeds_pays": 2.68295,
+     "no_pay": 2.13756
     },
     "count_by_group": {
-     "earns": 7803,
-     "bleeds_pays": 4666,
-     "no_pay": 3980
+     "earns": 7823,
+     "bleeds_pays": 4670,
+     "no_pay": 3981
     }
    }
   }
@@ -411,98 +411,98 @@
     "2022-12-31"
    ],
    "signals": {
-    "sessions": 6450,
-    "bleeding": 0.473643,
-    "no_pay": 0.156744,
+    "sessions": 6469,
+    "bleeding": 0.472871,
+    "no_pay": 0.156284,
     "shares": {
-     "earns": 0.526357,
-     "bleeds_pays": 0.316899,
-     "no_pay": 0.156744
+     "earns": 0.527129,
+     "bleeds_pays": 0.316587,
+     "no_pay": 0.156284
     },
-    "right": 0.484031,
-    "right_sessions": 3122,
-    "right_but_lost": 0.199872,
+    "right": 0.483228,
+    "right_sessions": 3126,
+    "right_but_lost": 0.199616,
     "right_but_lost_sessions": 624,
     "right_but_lost_rate_bp": 5.07242,
     "right_but_lost_carry_roll_bp": -12.0478,
-    "expected_bp": 9.98799,
-    "next_bp": 0.818606,
-    "next_bleeding_bp": 0.882457,
-    "next_rest_bp": 0.761151,
+    "expected_bp": 10.039,
+    "next_bp": 0.825751,
+    "next_bleeding_bp": 0.904179,
+    "next_rest_bp": 0.755395,
     "next_no_pay_bp": -0.744014,
-    "next_pays_bp": 1.10907,
+    "next_pays_bp": 1.11652,
     "next_by_group_bp": {
-     "earns": 0.761151,
-     "bleeds_pays": 1.68694,
+     "earns": 0.755395,
+     "bleeds_pays": 1.71781,
      "no_pay": -0.744014
     },
     "count_by_group": {
-     "earns": 3395,
-     "bleeds_pays": 2044,
+     "earns": 3410,
+     "bleeds_pays": 2048,
      "no_pay": 1011
     }
    },
    "per_sleeve": {
     "USD outright": {
-     "sessions": 1345,
-     "bleeding": 0.430483,
-     "no_pay": 0.252788,
+     "sessions": 1350,
+     "bleeding": 0.428889,
+     "no_pay": 0.251852,
      "shares": {
-      "earns": 0.569517,
-      "bleeds_pays": 0.177695,
-      "no_pay": 0.252788
+      "earns": 0.571111,
+      "bleeds_pays": 0.177037,
+      "no_pay": 0.251852
      },
-     "right": 0.337546,
+     "right": 0.336296,
      "right_sessions": 454,
      "right_but_lost": 0.464758,
      "right_but_lost_sessions": 211,
      "right_but_lost_rate_bp": 4.62069,
      "right_but_lost_carry_roll_bp": -9.99035,
-     "expected_bp": 11.0885,
-     "next_bp": -3.12045,
+     "expected_bp": 11.1788,
+     "next_bp": -3.13259,
      "next_bleeding_bp": -3.79102,
-     "next_rest_bp": -2.61358,
+     "next_rest_bp": -2.63813,
      "next_no_pay_bp": -5.57794,
-     "next_pays_bp": -2.28905,
+     "next_pays_bp": -2.30941,
      "next_by_group_bp": {
-      "earns": -2.61358,
+      "earns": -2.63813,
       "bleeds_pays": -1.24895,
       "no_pay": -5.57794
      },
      "count_by_group": {
-      "earns": 766,
+      "earns": 771,
       "bleeds_pays": 239,
       "no_pay": 340
      }
     },
     "GBP outright": {
-     "sessions": 1456,
-     "bleeding": 0.507555,
-     "no_pay": 0.0892857,
+     "sessions": 1461,
+     "bleeding": 0.505818,
+     "no_pay": 0.0889802,
      "shares": {
-      "earns": 0.492445,
-      "bleeds_pays": 0.418269,
-      "no_pay": 0.0892857
+      "earns": 0.494182,
+      "bleeds_pays": 0.416838,
+      "no_pay": 0.0889802
      },
-     "right": 0.567308,
+     "right": 0.565366,
      "right_sessions": 826,
      "right_but_lost": 0.239709,
      "right_but_lost_sessions": 198,
      "right_but_lost_rate_bp": 6.2406,
      "right_but_lost_carry_roll_bp": -17.563,
-     "expected_bp": 9.25456,
-     "next_bp": 5.6622,
+     "expected_bp": 9.37852,
+     "next_bp": 5.69162,
      "next_bleeding_bp": 8.09678,
-     "next_rest_bp": 3.15292,
+     "next_rest_bp": 3.22982,
      "next_no_pay_bp": 12.85,
-     "next_pays_bp": 4.95752,
+     "next_pays_bp": 4.99246,
      "next_by_group_bp": {
-      "earns": 3.15292,
+      "earns": 3.22982,
       "bleeds_pays": 7.08215,
       "no_pay": 12.85
      },
      "count_by_group": {
-      "earns": 717,
+      "earns": 722,
       "bleeds_pays": 609,
       "no_pay": 130
      }
@@ -540,66 +540,66 @@
      }
     },
     "GBP 2s10s": {
-     "sessions": 779,
-     "bleeding": 0.578947,
+     "sessions": 784,
+     "bleeding": 0.575255,
      "no_pay": 0.0,
      "shares": {
-      "earns": 0.421053,
-      "bleeds_pays": 0.578947,
+      "earns": 0.424745,
+      "bleeds_pays": 0.575255,
       "no_pay": 0.0
      },
-     "right": 0.521181,
+     "right": 0.517857,
      "right_sessions": 406,
      "right_but_lost": 0.0985222,
      "right_but_lost_sessions": 40,
      "right_but_lost_rate_bp": 3.10943,
      "right_but_lost_carry_roll_bp": -6.30564,
-     "expected_bp": 17.256,
-     "next_bp": -1.43089,
+     "expected_bp": 17.2601,
+     "next_bp": -1.48235,
      "next_bleeding_bp": -6.14497,
-     "next_rest_bp": 5.05096,
+     "next_rest_bp": 4.83249,
      "next_no_pay_bp": null,
-     "next_pays_bp": -1.43089,
+     "next_pays_bp": -1.48235,
      "next_by_group_bp": {
-      "earns": 5.05096,
+      "earns": 4.83249,
       "bleeds_pays": -6.14497,
       "no_pay": null
      },
      "count_by_group": {
-      "earns": 328,
+      "earns": 333,
       "bleeds_pays": 451,
       "no_pay": 0
      }
     },
     "GBP - USD 2y": {
-     "sessions": 1629,
-     "bleeding": 0.267649,
-     "no_pay": 0.112953,
+     "sessions": 1633,
+     "bleeding": 0.269443,
+     "no_pay": 0.112676,
      "shares": {
-      "earns": 0.732351,
-      "bleeds_pays": 0.154696,
-      "no_pay": 0.112953
+      "earns": 0.730557,
+      "bleeds_pays": 0.156767,
+      "no_pay": 0.112676
      },
-     "right": 0.442603,
-     "right_sessions": 721,
-     "right_but_lost": 0.0651872,
+     "right": 0.443968,
+     "right_sessions": 725,
+     "right_but_lost": 0.0648276,
      "right_but_lost_sessions": 47,
      "right_but_lost_rate_bp": 2.64582,
      "right_but_lost_carry_roll_bp": -6.44894,
-     "expected_bp": 10.7037,
-     "next_bp": 1.08125,
-     "next_bleeding_bp": 4.58447,
+     "expected_bp": 10.6929,
+     "next_bp": 1.12145,
+     "next_bleeding_bp": 4.70184,
      "next_rest_bp": -0.199062,
      "next_no_pay_bp": 2.10349,
-     "next_pays_bp": 0.951077,
+     "next_pays_bp": 0.996746,
      "next_by_group_bp": {
       "earns": -0.199062,
-      "bleeds_pays": 6.39598,
+      "bleeds_pays": 6.5694,
       "no_pay": 2.10349
      },
      "count_by_group": {
       "earns": 1193,
-      "bleeds_pays": 252,
+      "bleeds_pays": 256,
       "no_pay": 184
      }
     }
@@ -611,98 +611,98 @@
     "2023-08-31"
    ],
    "signals": {
-    "sessions": 6089,
-    "bleeding": 0.468878,
-    "no_pay": 0.160289,
+    "sessions": 6108,
+    "bleeding": 0.468075,
+    "no_pay": 0.15979,
     "shares": {
-     "earns": 0.531122,
-     "bleeds_pays": 0.308589,
-     "no_pay": 0.160289
+     "earns": 0.531925,
+     "bleeds_pays": 0.308284,
+     "no_pay": 0.15979
     },
-    "right": 0.465922,
-    "right_sessions": 2837,
-    "right_but_lost": 0.219598,
+    "right": 0.465128,
+    "right_sessions": 2841,
+    "right_but_lost": 0.219289,
     "right_but_lost_sessions": 623,
     "right_but_lost_rate_bp": 5.0765,
     "right_but_lost_carry_roll_bp": -12.0617,
-    "expected_bp": 9.40405,
-    "next_bp": -2.05504,
-    "next_bleeding_bp": -2.70123,
-    "next_rest_bp": -1.48458,
+    "expected_bp": 9.45984,
+    "next_bp": -2.03853,
+    "next_bleeding_bp": -2.67298,
+    "next_rest_bp": -1.48025,
     "next_no_pay_bp": -3.50985,
-    "next_pays_bp": -1.77734,
+    "next_pays_bp": -1.75872,
     "next_by_group_bp": {
-     "earns": -1.48458,
-     "bleeds_pays": -2.28121,
+     "earns": -1.48025,
+     "bleeds_pays": -2.2392,
      "no_pay": -3.50985
     },
     "count_by_group": {
-     "earns": 3234,
-     "bleeds_pays": 1879,
+     "earns": 3249,
+     "bleeds_pays": 1883,
      "no_pay": 976
     }
    },
    "per_sleeve": {
     "USD outright": {
-     "sessions": 1302,
-     "bleeding": 0.436252,
-     "no_pay": 0.261137,
+     "sessions": 1307,
+     "bleeding": 0.434583,
+     "no_pay": 0.260138,
      "shares": {
-      "earns": 0.563748,
-      "bleeds_pays": 0.175115,
-      "no_pay": 0.261137
+      "earns": 0.565417,
+      "bleeds_pays": 0.174445,
+      "no_pay": 0.260138
      },
-     "right": 0.315668,
+     "right": 0.314461,
      "right_sessions": 411,
      "right_but_lost": 0.513382,
      "right_but_lost_sessions": 211,
      "right_but_lost_rate_bp": 4.62069,
      "right_but_lost_carry_roll_bp": -9.99035,
-     "expected_bp": 10.3126,
-     "next_bp": -5.47696,
+     "expected_bp": 10.4089,
+     "next_bp": -5.48049,
      "next_bleeding_bp": -4.25264,
-     "next_rest_bp": -6.42439,
+     "next_rest_bp": -6.42422,
      "next_no_pay_bp": -5.57794,
-     "next_pays_bp": -5.44127,
+     "next_pays_bp": -5.44623,
      "next_by_group_bp": {
-      "earns": -6.42439,
+      "earns": -6.42422,
       "bleeds_pays": -2.27632,
       "no_pay": -5.57794
      },
      "count_by_group": {
-      "earns": 734,
+      "earns": 739,
       "bleeds_pays": 228,
       "no_pay": 340
      }
     },
     "GBP outright": {
-     "sessions": 1327,
-     "bleeding": 0.476262,
-     "no_pay": 0.0715901,
+     "sessions": 1332,
+     "bleeding": 0.474474,
+     "no_pay": 0.0713213,
      "shares": {
-      "earns": 0.523738,
-      "bleeds_pays": 0.404672,
-      "no_pay": 0.0715901
+      "earns": 0.525526,
+      "bleeds_pays": 0.403153,
+      "no_pay": 0.0713213
      },
-     "right": 0.533534,
+     "right": 0.531532,
      "right_sessions": 708,
      "right_but_lost": 0.279661,
      "right_but_lost_sessions": 198,
      "right_but_lost_rate_bp": 6.2406,
      "right_but_lost_carry_roll_bp": -17.563,
-     "expected_bp": 9.25381,
-     "next_bp": -0.22649,
+     "expected_bp": 9.38978,
+     "next_bp": -0.172121,
      "next_bleeding_bp": -3.08475,
-     "next_rest_bp": 2.37267,
+     "next_rest_bp": 2.45756,
      "next_no_pay_bp": -10.5571,
-     "next_pays_bp": 0.570107,
+     "next_pays_bp": 0.625432,
      "next_by_group_bp": {
-      "earns": 2.37267,
+      "earns": 2.45756,
       "bleeds_pays": -1.76282,
       "no_pay": -10.5571
      },
      "count_by_group": {
-      "earns": 695,
+      "earns": 700,
       "bleeds_pays": 537,
       "no_pay": 95
      }
@@ -740,66 +740,66 @@
      }
     },
     "GBP 2s10s": {
-     "sessions": 749,
-     "bleeding": 0.563418,
+     "sessions": 754,
+     "bleeding": 0.559682,
      "no_pay": 0.0,
      "shares": {
-      "earns": 0.436582,
-      "bleeds_pays": 0.563418,
+      "earns": 0.440318,
+      "bleeds_pays": 0.559682,
       "no_pay": 0.0
      },
-     "right": 0.542056,
+     "right": 0.538462,
      "right_sessions": 406,
      "right_but_lost": 0.0985222,
      "right_but_lost_sessions": 40,
      "right_but_lost_rate_bp": 3.10943,
      "right_but_lost_carry_roll_bp": -6.30564,
-     "expected_bp": 16.5048,
-     "next_bp": -0.0507122,
+     "expected_bp": 16.5141,
+     "next_bp": -0.11337,
      "next_bleeding_bp": -4.06488,
-     "next_rest_bp": 5.12965,
+     "next_rest_bp": 4.90934,
      "next_no_pay_bp": null,
-     "next_pays_bp": -0.0507122,
+     "next_pays_bp": -0.11337,
      "next_by_group_bp": {
-      "earns": 5.12965,
+      "earns": 4.90934,
       "bleeds_pays": -4.06488,
       "no_pay": null
      },
      "count_by_group": {
-      "earns": 327,
+      "earns": 332,
       "bleeds_pays": 422,
       "no_pay": 0
      }
     },
     "GBP - USD 2y": {
-     "sessions": 1562,
-     "bleeding": 0.245198,
-     "no_pay": 0.117798,
+     "sessions": 1566,
+     "bleeding": 0.247126,
+     "no_pay": 0.117497,
      "shares": {
-      "earns": 0.754802,
-      "bleeds_pays": 0.127401,
-      "no_pay": 0.117798
+      "earns": 0.752874,
+      "bleeds_pays": 0.12963,
+      "no_pay": 0.117497
      },
-     "right": 0.418694,
-     "right_sessions": 654,
-     "right_but_lost": 0.0703364,
+     "right": 0.420179,
+     "right_sessions": 658,
+     "right_but_lost": 0.0699088,
      "right_but_lost_sessions": 46,
      "right_but_lost_rate_bp": 2.64836,
      "right_but_lost_carry_roll_bp": -6.5168,
-     "expected_bp": 10.2327,
-     "next_bp": -1.77748,
-     "next_bleeding_bp": -3.4243,
+     "expected_bp": 10.2227,
+     "next_bp": -1.72825,
+     "next_bleeding_bp": -3.20808,
      "next_rest_bp": -1.24251,
      "next_no_pay_bp": 2.10349,
-     "next_pays_bp": -2.29569,
+     "next_pays_bp": -2.23841,
      "next_by_group_bp": {
       "earns": -1.24251,
-      "bleeds_pays": -8.53542,
+      "bleeds_pays": -8.02251,
       "no_pay": 2.10349
      },
      "count_by_group": {
       "earns": 1179,
-      "bleeds_pays": 199,
+      "bleeds_pays": 203,
       "no_pay": 184
      }
     }
@@ -808,14 +808,14 @@
  },
  "closure_split": {
   "USD outright": {
-   "phi": 0.419752,
-   "market": 0.227946,
-   "rule": 0.191806
+   "phi": 0.419034,
+   "market": 0.225562,
+   "rule": 0.193472
   },
   "GBP outright": {
-   "phi": 0.126412,
-   "market": 0.425147,
-   "rule": -0.298735
+   "phi": 0.127868,
+   "market": 0.423231,
+   "rule": -0.295362
   }
  },
  "carry_filter": {
@@ -873,7 +873,7 @@
    {
     "sleeve": "USD outright",
     "leg": "USD outright",
-    "sessions": 3978,
+    "sessions": 3983,
     "identity_max_bp": 8.88178e-16,
     "full_residual_max_bp": 7.10543e-15,
     "bound_at_max_bp": 0.0,
@@ -883,7 +883,7 @@
    {
     "sleeve": "GBP outright",
     "leg": "GBP outright",
-    "sessions": 4116,
+    "sessions": 4121,
     "identity_max_bp": 7.10543e-15,
     "full_residual_max_bp": 0.252429,
     "bound_at_max_bp": 0.253836,
@@ -893,7 +893,7 @@
    {
     "sleeve": "USD 2s10s",
     "leg": "USD 2y",
-    "sessions": 3978,
+    "sessions": 3983,
     "identity_max_bp": 3.55271e-15,
     "full_residual_max_bp": 0.27021,
     "bound_at_max_bp": 0.272026,
@@ -903,7 +903,7 @@
    {
     "sleeve": "USD 2s10s",
     "leg": "USD 10y",
-    "sessions": 3978,
+    "sessions": 3983,
     "identity_max_bp": 3.55271e-15,
     "full_residual_max_bp": 0.437439,
     "bound_at_max_bp": 0.446316,
@@ -913,7 +913,7 @@
    {
     "sleeve": "GBP 2s10s",
     "leg": "GBP 2y",
-    "sessions": 4116,
+    "sessions": 4121,
     "identity_max_bp": 7.10543e-15,
     "full_residual_max_bp": 0.410908,
     "bound_at_max_bp": 0.414326,
@@ -923,7 +923,7 @@
    {
     "sleeve": "GBP 2s10s",
     "leg": "GBP 10y",
-    "sessions": 4116,
+    "sessions": 4121,
     "identity_max_bp": 7.10543e-15,
     "full_residual_max_bp": 0.691171,
     "bound_at_max_bp": 0.733525,
@@ -933,7 +933,7 @@
    {
     "sleeve": "GBP - USD 2y",
     "leg": "GBP 2y",
-    "sessions": 3897,
+    "sessions": 3902,
     "identity_max_bp": 7.10543e-15,
     "full_residual_max_bp": 0.410908,
     "bound_at_max_bp": 0.414326,
@@ -943,7 +943,7 @@
    {
     "sleeve": "GBP - USD 2y",
     "leg": "USD 2y",
-    "sessions": 3897,
+    "sessions": 3902,
     "identity_max_bp": 3.55271e-15,
     "full_residual_max_bp": 0.27021,
     "bound_at_max_bp": 0.272026,
@@ -955,17 +955,17 @@
    {
     "sleeve": "GBP outright",
     "backtest": "GBP",
-    "sessions": 3867,
-    "max_bp": 7.10543e-15
+    "sessions": 3872,
+    "max_bp": 1.42109e-14
    }
   ]
  },
  "convexity_bp_per_year": {
-  "USD outright": 2.85882e-15,
-  "GBP outright": 0.112783,
-  "USD 2s10s": -2.6244,
-  "GBP 2s10s": -2.68691,
-  "GBP - USD 2y": -0.0143757
+  "USD outright": 2.94903e-15,
+  "GBP outright": 0.113292,
+  "USD 2s10s": -2.62774,
+  "GBP 2s10s": -2.69046,
+  "GBP - USD 2y": -0.0156513
  },
  "contracts": [
   {
@@ -994,74 +994,74 @@
  ],
  "correlations": {
   "USD": {
-   "level_raw_slope_z": 0.853106,
-   "level_orthogonal_slope_z": -0.0591383,
-   "curve_outright_pnl": -0.0134164,
-   "curve_outright_unit": 0.310438
+   "level_raw_slope_z": 0.852418,
+   "level_orthogonal_slope_z": -0.0611656,
+   "curve_outright_pnl": -0.0136188,
+   "curve_outright_unit": 0.310484
   },
   "GBP": {
-   "level_raw_slope_z": 0.936111,
-   "level_orthogonal_slope_z": 0.166086,
-   "curve_outright_pnl": 0.106931,
-   "curve_outright_unit": 0.216836
+   "level_raw_slope_z": 0.936043,
+   "level_orthogonal_slope_z": 0.165284,
+   "curve_outright_pnl": 0.106478,
+   "curve_outright_unit": 0.217932
   }
  },
  "episodes": 129,
  "now": {
   "USD outright": {
-   "session": "2026-12-11",
-   "z": 1.2101,
+   "session": "2026-12-18",
+   "z": 1.25718,
    "side": "receive",
    "instrument": "ZQ Jul 2027",
-   "gap_bp": -3.99257,
-   "edge_bp": 30.8814,
-   "cr_h_bp": 16.3689,
-   "expected_bp": 22.4605,
+   "gap_bp": -2.17174,
+   "edge_bp": 32.2322,
+   "cr_h_bp": 16.377,
+   "expected_bp": 23.0209,
    "verdict": "earns carry and roll"
   },
   "GBP outright": {
-   "session": "2026-12-10",
-   "z": 0.863671,
+   "session": "2026-12-17",
+   "z": 0.607384,
    "side": "receive",
-   "instrument": "OIS forward 29 Apr-17 Jun 2027",
-   "gap_bp": 103.39,
-   "edge_bp": 42.618,
-   "cr_h_bp": 27.8942,
-   "expected_bp": 29.7554,
+   "instrument": "OIS forward 17 Jun-29 Jul 2027",
+   "gap_bp": 91.2261,
+   "edge_bp": 30.0343,
+   "cr_h_bp": 18.2581,
+   "expected_bp": 19.7639,
    "verdict": "earns carry and roll"
   },
   "USD 2s10s": {
-   "session": "2026-12-11",
-   "z": -2.29484,
+   "session": "2026-12-18",
+   "z": -1.95441,
    "side": "pay",
    "instrument": "2y vs 10y Treasury",
-   "gap_bp": -61.8139,
-   "edge_bp": 35.698,
-   "cr_h_bp": -6.61805,
-   "expected_bp": -3.32043,
+   "gap_bp": -57.3099,
+   "edge_bp": 30.4549,
+   "cr_h_bp": -6.76213,
+   "expected_bp": -3.85351,
    "verdict": "bleeds, does not pay"
   },
   "GBP 2s10s": {
-   "session": "2026-12-10",
-   "z": -1.27262,
+   "session": "2026-12-17",
+   "z": -1.22407,
    "side": "pay",
    "instrument": "2y vs 10y gilt",
-   "gap_bp": -7.34585,
-   "edge_bp": 19.0294,
-   "cr_h_bp": -7.59724,
-   "expected_bp": 11.4101,
+   "gap_bp": -6.41168,
+   "edge_bp": 18.1658,
+   "cr_h_bp": -5.466,
+   "expected_bp": 11.423,
    "verdict": "bleeds, pays"
   },
   "GBP - USD 2y": {
-   "session": "2026-12-10",
-   "z": 0.282733,
-   "side": "receive",
+   "session": "2026-12-17",
+   "z": -0.0360474,
+   "side": "pay",
    "instrument": "2y gilt vs 2y Treasury",
-   "gap_bp": 106.021,
-   "edge_bp": 9.96026,
-   "cr_h_bp": 3.05327,
-   "expected_bp": 4.28993,
-   "verdict": "earns carry and roll"
+   "gap_bp": 94.727,
+   "edge_bp": 1.26953,
+   "cr_h_bp": -0.47529,
+   "expected_bp": -0.161929,
+   "verdict": "bleeds, does not pay"
   }
  }
 }
