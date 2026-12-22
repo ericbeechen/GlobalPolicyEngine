@@ -51,6 +51,7 @@ SCRIPT_BACKENDS = {
     "pull_fred.py": "audits the EFFR publication-lag rule against ALFRED",
     "show_databento.py": "prints the CME archive's contracts",
     "file_databento.py": "files Databento downloads",
+    "update_note.py": "brings the research note's docx up to date: its phrases name the note's two currencies",
 }
 
 
